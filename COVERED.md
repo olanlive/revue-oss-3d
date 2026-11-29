@@ -7,6 +7,9 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-11-29 | Topology Patches 1.5.0 | blender-addon, modeling, open-source | https://github.com/mttfntn/topology-patches-blender/releases/tag/v1.5.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-29-topology-patches-1-5-0 |
+| 2026-11-29 | Light Data Extractor 1.0.0 | blender-addon, vfx, compositing, open-source | https://github.com/graphteam-dev/Light-Data-Extractor/releases/tag/v1.0.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-29-light-data-extractor-1-0-0 |
+| 2026-11-29 | GSplatKit 0.9.9 | gaussian-splat, open-source, emerging | https://github.com/Hesekiel2517/GSplatKit/releases/tag/v0.9.9 | https://olanlive.github.io/revue-oss-3d/#2026-11-29-gsplatkit-0-9-9 |
 | 2026-11-28 | Industrial CG Platform 5.3.0 | vfx, compositing, rendering, open-source | https://github.com/RolandVyens/industrial-cg-platform/releases/tag/industrial-cg-platform-5.3.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-28-industrial-cg-platform-5-3-0 |
 | 2026-11-28 | Better Gaussian Splat Importer 0.9.0 (KIRI Engine) | blender-addon, gaussian-splat, free | https://kiriinnov.gumroad.com/l/novzan | https://olanlive.github.io/revue-oss-3d/#2026-11-28-better-gaussian-splat-importer-0-9-0-kiri-engine |
 | 2026-11-28 | Shape Draw 0.1.0 | blender-addon, modeling, open-source | https://extensions.blender.org/add-ons/shape-draw/ | https://olanlive.github.io/revue-oss-3d/#2026-11-28-shape-draw-0-1-0 |

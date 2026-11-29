@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-11-29",
+    "name": "Topology Patches 1.5.0",
+    "name_en": "Topology Patches 1.5.0",
+    "summary": "Topology Patches 1.5.0 (23 nov. 2026, GPL) : add-on Blender 5.3 qui remplace des faces d’un mesh par un « patch » étiré pour que son bord tombe sur les vertices existants, puis soudé. Pour kitbasher trous, grilles et panneaux sans booléens ni casser le flux d’arêtes.",
+    "summary_en": "Topology Patches 1.5.0 (Nov 23, 2026, GPL): Blender 5.3 add-on that replaces faces of a mesh with a patch stretched so its open border lands on existing vertices, then welded. Kitbash holes, vents and panels without booleans or broken edge flow.",
+    "url": "https://github.com/mttfntn/topology-patches-blender/releases/tag/v1.5.0",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic « blender-extension »",
+      "label_en": "GitHub — “blender-extension” topic",
+      "url": "https://github.com/topics/blender-extension"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "name": "Light Data Extractor 1.0.0",
+    "name_en": "Light Data Extractor 1.0.0",
+    "summary": "Light Data Extractor 1.0.0 (27 nov. 2026, GPL) : add-on Blender gratuit dont les lumières prennent couleur et intensité d’une zone de votre plan (fenêtre, écran, feu), image par image, en live ou bakées en keyframes. Panneau After Effects et pont LDE Bridge en option.",
+    "summary_en": "Light Data Extractor 1.0.0 (Nov 27, 2026, GPL): free Blender add-on whose lights take their color and brightness from a sample area of your footage (window, screen, fire), frame by frame, live or baked to keyframes. Optional After Effects panel and LDE Bridge.",
+    "url": "https://github.com/graphteam-dev/Light-Data-Extractor/releases/tag/v1.0.0",
+    "tags": [
+      "blender-addon",
+      "vfx",
+      "compositing",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic « compositing »",
+      "label_en": "GitHub — “compositing” topic",
+      "url": "https://github.com/topics/compositing"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "name": "GSplatKit 0.9.9",
+    "name_en": "GSplatKit 0.9.9",
+    "summary": "GSplatKit 0.9.9 (28 nov. 2026, MIT) : plugin gratuit qui amène les splats 3DGS (.ply) dans Foundry Modo : vrais gaussiens dans le viewport, nettoyage live puis bake en PLY, déformation via les déformeurs Modo et lien vers le nœud Gaussian Splat d’Octane.",
+    "summary_en": "GSplatKit 0.9.9 (Nov 28, 2026, MIT): free plugin that brings 3DGS splats (.ply) into Foundry Modo: true Gaussians in the viewport, live cleanup baked back to PLY, deformation through Modo deformers and a link to Octane's Gaussian Splat node.",
+    "url": "https://github.com/Hesekiel2517/GSplatKit/releases/tag/v0.9.9",
+    "tags": [
+      "gaussian-splat",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "Radiance Fields — « GSplatKit Brings Gaussian Splats Into Modo » (28 nov. 2026)",
+      "label_en": "Radiance Fields — “GSplatKit Brings Gaussian Splats Into Modo” (Nov 28, 2026)",
+      "url": "https://radiancefields.com/gsplatkit-brings-gaussian-splats-into-modo"
+    }
+  },
+  {
     "date": "2026-11-28",
     "name": "Industrial CG Platform 5.3.0",
     "name_en": "Industrial CG Platform 5.3.0",

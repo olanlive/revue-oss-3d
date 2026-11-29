@@ -5,8 +5,39 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Topology Patches 1.5.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-29-topology-patches-1-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-29-topology-patches-1-5-0</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Topology Patches 1.5.0 (23 nov. 2026, GPL) : add-on Blender 5.3 qui remplace des faces d’un mesh par un « patch » étiré pour que son bord tombe sur les vertices existants, puis soudé. Pour kitbasher trous, grilles et panneaux sans booléens ni casser le flux d’arêtes.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Light Data Extractor 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-29-light-data-extractor-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-29-light-data-extractor-1-0-0</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Light Data Extractor 1.0.0 (27 nov. 2026, GPL) : add-on Blender gratuit dont les lumières prennent couleur et intensité d’une zone de votre plan (fenêtre, écran, feu), image par image, en live ou bakées en keyframes. Panneau After Effects et pont LDE Bridge en option.</description>
+      <category>blender-addon</category>
+      <category>vfx</category>
+      <category>compositing</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>GSplatKit 0.9.9</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-29-gsplatkit-0-9-9</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-29-gsplatkit-0-9-9</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
+      <description>GSplatKit 0.9.9 (28 nov. 2026, MIT) : plugin gratuit qui amène les splats 3DGS (.ply) dans Foundry Modo : vrais gaussiens dans le viewport, nettoyage live puis bake en PLY, déformation via les déformeurs Modo et lien vers le nœud Gaussian Splat d’Octane.</description>
+      <category>gaussian-splat</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Industrial CG Platform 5.3.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-11-28-industrial-cg-platform-5-3-0</link>
@@ -970,35 +1001,6 @@
       <description>Extension GPL qui sort en un clic des plans techniques PDF/SVG depuis la scène : vues projetées et isométrique, cotes automatiques, cartouche, nomenclature, une feuille par collection. La 1.0.4 (31 oct. 2026) range chaque plan dans son dossier.</description>
       <category>blender-addon</category>
       <category>modeling</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Black Hole Studio 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-01-black-hole-studio-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-01-black-hole-studio-1-0-0</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Extension GPL qui ajoute un trou noir physiquement juste : lumière courbée par la relativité, disque d’accrétion avec effet Doppler et redshift, jets, objets de la scène déformés derrière. Mode rapide Cycles/EEVEE ou exact en OSL, six presets. Publiée le 28 oct. 2026.</description>
-      <category>blender-addon</category>
-      <category>shading</category>
-    </item>
-    <item>
-      <title>PlateLock</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-01-platelock</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-01-platelock</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Pack de nœuds ComfyUI sous MIT : LTX-2.3 génère l’effet (explosion, portail…) et PlateLock le composite sur la plaque d’origine comme en VFX, en gardant intacts au pixel près tous les pixels que l’effet ne touche pas. Publié le 29 oct. 2026.</description>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>noodlebin 0.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-10-31-noodlebin-0-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-10-31-noodlebin-0-1-1</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Extension GPL qui copie des arbres de nœuds Blender (shader, Geometry Nodes, compositor) en texte : on les colle sur noodlebin.art pour les voir et les partager par lien, puis on les recolle dans n’importe quel .blend avec valeurs, frames et groupes. Publiée le 25 oct. 2026.</description>
-      <category>blender-addon</category>
-      <category>geometry-nodes</category>
       <category>pipeline</category>
     </item>
   </channel>
