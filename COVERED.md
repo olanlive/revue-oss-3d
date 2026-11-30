@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-11-30 | NURBS Proto 0.13.0 | blender-addon, modeling, cad-retopo, open-source | https://github.com/cekuhnen/blender-nurbs/releases/tag/v0.13.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-30-nurbs-proto-0-13-0 |
+| 2026-11-30 | ZOZO's Contact Solver — add-on Blender 1.0.16 | blender-addon, sim, open-source | https://github.com/st-tech/ppf-contact-solver/releases/tag/addon-2026-11-28-1138 | https://olanlive.github.io/revue-oss-3d/#2026-11-30-zozo-s-contact-solver-add-on-blender-1-0-16 |
+| 2026-11-30 | openclare 0.26.0 | blender-addon, modeling, retopology, open-source | https://github.com/marcgardent/openclare/releases/tag/v0.26.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-30-openclare-0-26-0 |
+| 2026-11-30 | Smart Anchor UV 1.1.0 | blender-addon, uv, modeling, open-source | https://extensions.blender.org/add-ons/smart-anchor-uv/ | https://olanlive.github.io/revue-oss-3d/#2026-11-30-smart-anchor-uv-1-1-0 |
 | 2026-11-29 | Topology Patches 1.5.0 | blender-addon, modeling, open-source | https://github.com/mttfntn/topology-patches-blender/releases/tag/v1.5.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-29-topology-patches-1-5-0 |
 | 2026-11-29 | Light Data Extractor 1.0.0 | blender-addon, vfx, compositing, open-source | https://github.com/graphteam-dev/Light-Data-Extractor/releases/tag/v1.0.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-29-light-data-extractor-1-0-0 |
 | 2026-11-29 | GSplatKit 0.9.9 | gaussian-splat, open-source, emerging | https://github.com/Hesekiel2517/GSplatKit/releases/tag/v0.9.9 | https://olanlive.github.io/revue-oss-3d/#2026-11-29-gsplatkit-0-9-9 |

@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-11-30",
+    "name": "NURBS Proto 0.13.0",
+    "name_en": "NURBS Proto 0.13.0",
+    "summary": "NURBS Proto 0.13.0 (28 nov. 2026, GPL) : add-on Blender 5.0+ de modélisation NURBS Class-A sur le noyau USD BRep open source de NVIDIA : historique, booléens, congés, zébras, export STEP. La 0.13.0 ajoute des mesures (longueurs, aires, volume, masse) et un menu d’outils F.",
+    "summary_en": "NURBS Proto 0.13.0 (Nov 28, 2026, GPL): Blender 5.0+ add-on for Class-A NURBS surface modeling on NVIDIA’s open-source USD BRep kernel: construction history, booleans, fillets, zebra, STEP export. 0.13.0 adds measuring (length, area, volume, mass) and an F tool menu.",
+    "url": "https://github.com/cekuhnen/blender-nurbs/releases/tag/v0.13.0",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "cad-retopo",
+      "open-source"
+    ],
+    "source": {
+      "label": "Mastodon — @pafurijaz@mastodon.social (29 nov. 2026)",
+      "label_en": "Mastodon — @pafurijaz@mastodon.social (29 Nov 2026)",
+      "url": "https://mastodon.social/@pafurijaz/117696985767303318"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "ZOZO's Contact Solver — add-on Blender 1.0.16",
+    "name_en": "ZOZO's Contact Solver — Blender add-on 1.0.16",
+    "summary": "ZOZO's Contact Solver (Apache-2.0) : solveur de contacts open source pour tissus, solides, tiges, corps rigides et sable. Son add-on Blender 1.0.16 (build du 28 nov. 2026) monte et lance les simulations dans Blender, sur un solveur local ou distant, même depuis un Mac.",
+    "summary_en": "ZOZO's Contact Solver (Apache-2.0): open-source contact solver for cloth/shells, solids, rods, rigid bodies and sand. Its Blender add-on 1.0.16 (Nov 28, 2026 build) sets up and runs sims from Blender against a local or remote solver, even from a Mac.",
+    "url": "https://github.com/st-tech/ppf-contact-solver/releases/tag/addon-2026-11-28-1138",
+    "tags": [
+      "blender-addon",
+      "sim",
+      "open-source"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2126971932398559610"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "openclare 0.26.0",
+    "name_en": "openclare 0.26.0",
+    "summary": "openclare 0.26.0 (26 nov. 2026, GPL) : retopologie quad automatique alignée sur la forme, moteur en Rust + add-on Blender 4.2+ (édition Community, installable via dépôt d’extensions). Comparé en bancs d’essai à QuadriFlow et AutoRemesher ; la 0.26.0 avance sur le multirésolution.",
+    "summary_en": "openclare 0.26.0 (Nov 26, 2026, GPL): automatic field-aligned quad retopology, Rust engine plus a Blender 4.2+ add-on (Community edition, installable from an extension repo). Benchmarked against QuadriFlow and AutoRemesher; 0.26.0 pushes multires work forward.",
+    "url": "https://github.com/marcgardent/openclare/releases/tag/v0.26.0",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "retopology",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic « blender-addon »",
+      "label_en": "GitHub — “blender-addon” topic",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "Smart Anchor UV 1.1.0",
+    "name_en": "Smart Anchor UV 1.1.0",
+    "summary": "Smart Anchor UV 1.1.0 (28 nov. 2026, GPL) : extension Blender 4.2+ qui déforme la géométrie à partir d’éditions UV, pour retoucher textures et dimensions UV en lot ou réduire un LOD sans trous. La 1.1.0 (bêta) sort du seul cas des boîtes à six quads.",
+    "summary_en": "Smart Anchor UV 1.1.0 (Nov 28, 2026, GPL): Blender 4.2+ extension that deforms mesh geometry from UV edits, to batch-adjust textures and UV sizes or reduce LODs without gaps. 1.1.0 (beta) goes beyond closed six-quad boxes to generic meshes.",
+    "url": "https://extensions.blender.org/add-ons/smart-anchor-uv/",
+    "tags": [
+      "blender-addon",
+      "uv",
+      "modeling",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveau)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/smart-anchor-uv/"
+    }
+  },
+  {
     "date": "2026-11-29",
     "name": "Topology Patches 1.5.0",
     "name_en": "Topology Patches 1.5.0",

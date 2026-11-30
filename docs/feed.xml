@@ -5,8 +5,51 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NURBS Proto 0.13.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-30-nurbs-proto-0-13-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-30-nurbs-proto-0-13-0</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+      <description>NURBS Proto 0.13.0 (28 nov. 2026, GPL) : add-on Blender 5.0+ de modélisation NURBS Class-A sur le noyau USD BRep open source de NVIDIA : historique, booléens, congés, zébras, export STEP. La 0.13.0 ajoute des mesures (longueurs, aires, volume, masse) et un menu d’outils F.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>cad-retopo</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>ZOZO's Contact Solver — add-on Blender 1.0.16</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-30-zozo-s-contact-solver-add-on-blender-1-0-16</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-30-zozo-s-contact-solver-add-on-blender-1-0-16</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+      <description>ZOZO's Contact Solver (Apache-2.0) : solveur de contacts open source pour tissus, solides, tiges, corps rigides et sable. Son add-on Blender 1.0.16 (build du 28 nov. 2026) monte et lance les simulations dans Blender, sur un solveur local ou distant, même depuis un Mac.</description>
+      <category>blender-addon</category>
+      <category>sim</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>openclare 0.26.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-30-openclare-0-26-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-30-openclare-0-26-0</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+      <description>openclare 0.26.0 (26 nov. 2026, GPL) : retopologie quad automatique alignée sur la forme, moteur en Rust + add-on Blender 4.2+ (édition Community, installable via dépôt d’extensions). Comparé en bancs d’essai à QuadriFlow et AutoRemesher ; la 0.26.0 avance sur le multirésolution.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>retopology</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Smart Anchor UV 1.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-30-smart-anchor-uv-1-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-30-smart-anchor-uv-1-1-0</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Smart Anchor UV 1.1.0 (28 nov. 2026, GPL) : extension Blender 4.2+ qui déforme la géométrie à partir d’éditions UV, pour retoucher textures et dimensions UV en lot ou réduire un LOD sans trous. La 1.1.0 (bêta) sort du seul cas des boîtes à six quads.</description>
+      <category>blender-addon</category>
+      <category>uv</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>Topology Patches 1.5.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-11-29-topology-patches-1-5-0</link>
@@ -965,43 +1008,6 @@
       <category>blender-addon</category>
       <category>modeling</category>
       <category>3d-print</category>
-    </item>
-    <item>
-      <title>Arkedia SKP Bridge 0.3.3</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-02-arkedia-skp-bridge-0-3-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-02-arkedia-skp-bridge-0-3-3</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Extension Blender GPL qui importe et exporte des fichiers SketchUp .skp sans SketchUp : composants en instances, étiquettes en collections, scènes en caméras, et attributs IFC de Bonsai conservés. Windows, Blender 5.2. Version 0.3.3 du 30 oct. 2026.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Fused Zip-NeRF</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-02-fused-zip-nerf</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-02-fused-zip-nerf</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Réimplémentation MIT de Zip-NeRF en noyaux CUDA fusionnés écrits à la main, pour le framework NeRFICG : selon son auteur Florian Hahlbohm, 6 à 7 fois plus rapide à entraîner et 10 fois au rendu, à qualité égale. Publiée le 30 oct. 2026.</description>
-      <category>emerging</category>
-      <category>gaussian-splat</category>
-    </item>
-    <item>
-      <title>Ucupaint 3.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-01-ucupaint-3-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-01-ucupaint-3-0</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Le système de calques de texture GPL pour Blender saute la 2.5 : interface recentrée sur la liste des calques avec un calque de base, canaux Height et Vector Displacement séparés, calques d’ajustement, décals sphériques et cylindriques, bake refondu. Sorti le 23 oct. 2026.</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-    </item>
-    <item>
-      <title>Ichno 1.0.4</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-01-ichno-1-0-4</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-01-ichno-1-0-4</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Extension GPL qui sort en un clic des plans techniques PDF/SVG depuis la scène : vues projetées et isométrique, cotes automatiques, cartouche, nomenclature, une feuille par collection. La 1.0.4 (31 oct. 2026) range chaque plan dans son dossier.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>pipeline</category>
     </item>
   </channel>
 </rss>
