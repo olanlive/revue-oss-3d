@@ -5,8 +5,54 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>QuadForge 0.21.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-01-quadforge-0-21-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-01-quadforge-0-21-0</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
+      <description>QuadForge 0.21.0 (1er déc. 2026, GPL) : add-on Blender de remaillage quads/triangles piloté par FORGE, son moteur Rust, pour sculpts et pièces CAO. La 0.21.0 ajoute un mode Sculpt (remesh rapide sur place, Face Sets et masque conservés) et corrige une fuite mémoire.</description>
+      <category>blender-addon</category>
+      <category>cad-retopo</category>
+      <category>modeling</category>
+      <category>sculpt</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Tech Cables 1.5.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-01-tech-cables-1-5-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-01-tech-cables-1-5-2</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Tech Cables 1.5.2 (18 nov. 2026, GPL) : extension Blender 4.2+ qui enroule un mesh de faisceaux de câbles sci-fi éditables (11 presets, boîtes de zone, sortie en splines, UV prêtes pour le jeu). La 1.5.2 supprime l’évaluation automatique au profit d’un bouton Update Cables.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>procedural</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>DBS_SplatTrain 0.3.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-01-dbs-splattrain-0-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-01-dbs-splattrain-0-3-0</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
+      <description>DBS_SplatTrain 0.3.0 (30 nov. 2026, MIT) : node Nuke 17 qui entraîne un gaussian splat depuis un plan déjà tracké et le replace aligné sur la caméra de track. La 0.3.0 ajoute Spirula Studio (libre) comme 3e entraîneur, après Postshot en 0.2.0 et Brush.</description>
+      <category>vfx</category>
+      <category>compositing</category>
+      <category>nuke</category>
+      <category>gaussian-splat</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>spark-shadow 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-01-spark-shadow-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-01-spark-shadow-0-1-0</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
+      <description>spark-shadow 0.1.0 (30 nov. 2026, MIT) : paquet npm qui ajoute des ombres temps réel aux gaussian splats rendus avec Spark/three.js (lumières directionnelles, spots, ponctuelles), avec auto-ombrage et ombres splats↔meshes, sans maillage proxy.</description>
+      <category>gaussian-splat</category>
+      <category>web</category>
+      <category>rendering</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>NURBS Proto 0.13.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-11-30-nurbs-proto-0-13-0</link>
@@ -969,45 +1015,6 @@
       <description>Moteur GPU Apache-2.0 pour gaussian splats (Vulkan 1.3, Slang/C++) : rendu temps réel, gradients pour l’entraînement et rééclairage avec ombres ray-tracées, plus un viewer et un éditeur de calques avec export PLY/GLB. Version 1.0.0 du 29 oct. 2026.</description>
       <category>gaussian-splat</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>PlayCanvas — Particle Blast (splats)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-03-playcanvas-particle-blast-splats</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-03-playcanvas-particle-blast-splats</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Nouvel exemple du moteur MIT PlayCanvas (ajouté le 2 nov. 2026) : une scène en gaussian splats devient 2 millions de particules physiques WebGPU qui brûlent, coulent ou éclatent, avec collisions sur une grille de voxels tirée du splat.</description>
-      <category>gaussian-splat</category>
-      <category>sim</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>Gaussian-Splat-Lite</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-03-gaussian-splat-lite</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-03-gaussian-splat-lite</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Moteur de rendu Apache-2.0 de gaussian splats pour Three.js (WebGPU/WebGL2, PLY, SPZ, SOG, RAD, LOD en streaming). Son convertisseur RAD gère depuis le 2 nov. 2026 un codebook de SH : fichiers SH3 plus de 55 % plus légers.</description>
-      <category>gaussian-splat</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Image Region Transform 1.0.4</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-02-image-region-transform-1-0-4</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-02-image-region-transform-1-0-4</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Add-on GPL qui sélectionne une zone de pixels dans l’éditeur Image/UV (cadre ou polyligne) pour la déplacer, tourner, déformer ou copier entre textures, sans toucher aux UV et avec l’annulation native. Version 1.0.4 du 1er nov. 2026.</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-      <category>uv</category>
-    </item>
-    <item>
-      <title>EasyMold 1.0.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-02-easymold-1-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-02-easymold-1-0-1</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Add-on libre qui génère des moules imprimables en 3D autour d’un objet : moules directs ou en silicone, plan de joint, clés, trous de coulée, évents, découpe pour le plateau et export STL/3MF. Publié le 30 oct. 2026.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>3d-print</category>
     </item>
   </channel>
 </rss>

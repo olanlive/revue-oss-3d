@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-01 | QuadForge 0.21.0 | blender-addon, cad-retopo, modeling, sculpt, open-source | https://github.com/gregcarreno3d-dev/quadforge/releases/tag/v0.21.0 | https://olanlive.github.io/revue-oss-3d/#2026-12-01-quadforge-0-21-0 |
+| 2026-12-01 | Tech Cables 1.5.2 | blender-addon, modeling, procedural, open-source | https://extensions.blender.org/add-ons/tech-cables/ | https://olanlive.github.io/revue-oss-3d/#2026-12-01-tech-cables-1-5-2 |
+| 2026-12-01 | DBS_SplatTrain 0.3.0 | vfx, compositing, nuke, gaussian-splat, open-source | https://github.com/dborrull/DBS_SplatTrain/releases/tag/v0.3.0 | https://olanlive.github.io/revue-oss-3d/#2026-12-01-dbs-splattrain-0-3-0 |
+| 2026-12-01 | spark-shadow 0.1.0 | gaussian-splat, web, rendering, open-source | https://github.com/hh-hang/spark-shadow | https://olanlive.github.io/revue-oss-3d/#2026-12-01-spark-shadow-0-1-0 |
 | 2026-11-30 | NURBS Proto 0.13.0 | blender-addon, modeling, cad-retopo, open-source | https://github.com/cekuhnen/blender-nurbs/releases/tag/v0.13.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-30-nurbs-proto-0-13-0 |
 | 2026-11-30 | ZOZO's Contact Solver — add-on Blender 1.0.16 | blender-addon, sim, open-source | https://github.com/st-tech/ppf-contact-solver/releases/tag/addon-2026-11-28-1138 | https://olanlive.github.io/revue-oss-3d/#2026-11-30-zozo-s-contact-solver-add-on-blender-1-0-16 |
 | 2026-11-30 | openclare 0.26.0 | blender-addon, modeling, retopology, open-source | https://github.com/marcgardent/openclare/releases/tag/v0.26.0 | https://olanlive.github.io/revue-oss-3d/#2026-11-30-openclare-0-26-0 |
