@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SuperSplat 3.10.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-supersplat-3-10-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-supersplat-3-10-0</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source web editor for Gaussian splats (PlayCanvas, MIT). 3.10.0 (Dec 1, 2026) adds a Render Window that previews depth of field and motion blur before export, one GPU renderer for image and video output, and degree-4 spherical harmonics support.</description>
+      <category>gaussian-splat</category>
+      <category>web</category>
+      <category>rendering</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Splat Rig 0.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-splat-rig-0-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-splat-rig-0-1-1</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>New GPL Blender add-on (0.1.0 and 0.1.1 on Dec 1, 2026) that deforms Gaussian splats with an armature through Geometry Nodes, spherical harmonics included; works with Blender 5.3 native splats or KIRI 3DGS Render, exports a posed PLY or a 4D sequence.</description>
+      <category>blender-addon</category>
+      <category>gaussian-splat</category>
+      <category>geometry-nodes</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>DLSSR 1.2.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-dlssr-1-2-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-dlssr-1-2-0</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL Blender 5.3+ add-on that brings NVIDIA DLSS Ray Reconstruction (viewport-only in Blender) to final Cycles renders: stills, animations, passes and compositor kept, render queue. 1.2.0 (Nov 26, 2026) renders inside the open session, like F12. Needs an RTX GPU.</description>
+      <category>blender-addon</category>
+      <category>rendering</category>
+      <category>cycles</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>AmbientCG Browser 1.1.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-ambientcg-browser-1-1-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-ambientcg-browser-1-1-2</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL Blender 4.2+ extension (unofficial) that searches ambientCG from the sidebar and adds CC0 materials (1K to 16K, UV or Box/Sphere/Tube projection) and HDRIs, with offline cache and a Python API. 1.1.2 on Nov 20, 2026.</description>
+      <category>blender-addon</category>
+      <category>textures</category>
+      <category>assets</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Polygraph 1.0.3</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-polygraph-1-0-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-02-polygraph-1-0-3</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL Blender extension published Nov 22, 2026 (1.0.3 on Dec 1): counts vertices as glTF, Unreal or Unity will get them, checks against budgets (Quest 3, Roblox, mobile…), 21 mesh checks, LODs, a triangle heatmap and an HTML report.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>game-assets</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>QuadForge 0.21.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-01-quadforge-0-21-0</link>
@@ -965,56 +1020,6 @@
       <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
       <description>Aras Pranckevičius's MIT plugin for rendering Gaussian splats in Unity. 2.0.0 (Nov 2, 2026) loads .ply and .spz files (including SPZ 4) directly with no conversion, sorts several intersecting splats globally and drops the editing tools.</description>
       <category>gaussian-splat</category>
-    </item>
-    <item>
-      <title>SimpleStep Importer 1.5.3</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-04-simplestep-importer-1-5-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-04-simplestep-importer-1-5-3</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>GPL add-on (Nov 2, 2026) that imports STEP CAD assemblies into Blender 5.2+ without freezing the UI: background C++ conversion, part names and hierarchy, instances, colours and adaptive meshing. Windows x64 only for now.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-      <category>cad-retopo</category>
-    </item>
-    <item>
-      <title>SplatThumb 0.4.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-04-splatthumb-0-4-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-04-splatthumb-0-4-0</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>MIT tool for Windows 10/11 that shows Explorer thumbnails for Gaussian splat .ply files (INRIA and SuperSplat compressed PLY), with an adjustable view per file. Version 0.4.0, Nov 1, 2026.</description>
-      <category>gaussian-splat</category>
-      <category>asset-management</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Perspective Match 1.0.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-03-perspective-match-1-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-03-perspective-match-1-0-1</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>GPL extension for Blender 5.2 released Nov 1, 2026: draw perspective lines on a photo and the camera solves live (auto line detection on architecture), handy for matching 3D into a still plate.</description>
-      <category>blender-addon</category>
-      <category>vfx</category>
-      <category>camera</category>
-      <category>matchmove</category>
-    </item>
-    <item>
-      <title>Devil Designer 0.11.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-03-devil-designer-0-11-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-03-devil-designer-0-11-0</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>GPL add-on for making clothes in Blender: 2D patterns in centimetres, sewing, then draping on the character with cloth simulation. Version 0.11.0 (Oct 31, 2026) adds calibrated fabric presets and per-piece settings.</description>
-      <category>blender-addon</category>
-      <category>sim</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>Sabercat 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-03-sabercat-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-03-sabercat-1-0-0</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Apache-2.0 GPU engine for Gaussian splats (Vulkan 1.3, Slang/C++): real-time rendering, gradients for training and relighting with ray-traced shadows, plus a viewer and a layer editor with PLY/GLB export. Version 1.0.0, Oct 29, 2026.</description>
-      <category>gaussian-splat</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

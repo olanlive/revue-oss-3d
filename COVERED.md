@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-02 | SuperSplat 3.10.0 | gaussian-splat, web, rendering, open-source | https://github.com/playcanvas/supersplat | https://olanlive.github.io/revue-oss-3d/#2026-12-02-supersplat-3-10-0 |
+| 2026-12-02 | Splat Rig 0.1.1 | blender-addon, gaussian-splat, geometry-nodes, open-source | https://github.com/LemiSt24/blender-splat-rig | https://olanlive.github.io/revue-oss-3d/#2026-12-02-splat-rig-0-1-1 |
+| 2026-12-02 | DLSSR 1.2.0 | blender-addon, rendering, cycles, open-source | https://github.com/afterlab/dlssr | https://olanlive.github.io/revue-oss-3d/#2026-12-02-dlssr-1-2-0 |
+| 2026-12-02 | AmbientCG Browser 1.1.2 | blender-addon, textures, assets, open-source | https://github.com/jsiovn/ambientcg-browser | https://olanlive.github.io/revue-oss-3d/#2026-12-02-ambientcg-browser-1-1-2 |
+| 2026-12-02 | Polygraph 1.0.3 | blender-addon, modeling, game-assets, open-source | https://extensions.blender.org/add-ons/polygraph/ | https://olanlive.github.io/revue-oss-3d/#2026-12-02-polygraph-1-0-3 |
 | 2026-12-01 | QuadForge 0.21.0 | blender-addon, cad-retopo, modeling, sculpt, open-source | https://github.com/gregcarreno3d-dev/quadforge/releases/tag/v0.21.0 | https://olanlive.github.io/revue-oss-3d/#2026-12-01-quadforge-0-21-0 |
 | 2026-12-01 | Tech Cables 1.5.2 | blender-addon, modeling, procedural, open-source | https://extensions.blender.org/add-ons/tech-cables/ | https://olanlive.github.io/revue-oss-3d/#2026-12-01-tech-cables-1-5-2 |
 | 2026-12-01 | DBS_SplatTrain 0.3.0 | vfx, compositing, nuke, gaussian-splat, open-source | https://github.com/dborrull/DBS_SplatTrain/releases/tag/v0.3.0 | https://olanlive.github.io/revue-oss-3d/#2026-12-01-dbs-splattrain-0-3-0 |

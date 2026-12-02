@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-02",
+    "name": "SuperSplat 3.10.0",
+    "name_en": "SuperSplat 3.10.0",
+    "summary": "Éditeur web open source de gaussian splats (PlayCanvas, MIT). La 3.10.0 (1er déc. 2026) ajoute une fenêtre Render qui prévisualise profondeur de champ et flou de mouvement avant export, un seul moteur GPU pour images et vidéos, et le support des harmoniques sphériques de degré 4.",
+    "summary_en": "Open-source web editor for Gaussian splats (PlayCanvas, MIT). 3.10.0 (Dec 1, 2026) adds a Render Window that previews depth of field and motion blur before export, one GPU renderer for image and video output, and degree-4 spherical harmonics support.",
+    "url": "https://github.com/playcanvas/supersplat",
+    "tags": [
+      "gaussian-splat",
+      "web",
+      "rendering",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields (article SuperSplat 3.10, 1er déc.)",
+      "label_en": "Web — Radiance Fields (SuperSplat 3.10 article, Dec 1)",
+      "url": "https://radiancefields.com/supersplat-3-10-previews-depth-of-field-before-export"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "Splat Rig 0.1.1",
+    "name_en": "Splat Rig 0.1.1",
+    "summary": "Nouvel add-on Blender GPL (0.1.0 et 0.1.1 le 1er déc. 2026) qui déforme des gaussian splats avec une armature via Geometry Nodes, harmoniques sphériques comprises ; splats natifs de Blender 5.3 ou KIRI 3DGS Render, export PLY posé ou séquence 4D.",
+    "summary_en": "New GPL Blender add-on (0.1.0 and 0.1.1 on Dec 1, 2026) that deforms Gaussian splats with an armature through Geometry Nodes, spherical harmonics included; works with Blender 5.3 native splats or KIRI 3DGS Render, exports a posed PLY or a 4D sequence.",
+    "url": "https://github.com/LemiSt24/blender-splat-rig",
+    "tags": [
+      "blender-addon",
+      "gaussian-splat",
+      "geometry-nodes",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields (article Splat Rig, 1er déc.)",
+      "label_en": "Web — Radiance Fields (Splat Rig article, Dec 1)",
+      "url": "https://radiancefields.com/splat-rig-lets-blender-armatures-deform-gaussian-splats"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "DLSSR 1.2.0",
+    "name_en": "DLSSR 1.2.0",
+    "summary": "Add-on Blender 5.3+ GPL qui applique la DLSS Ray Reconstruction de NVIDIA (réservée au viewport) aux rendus finaux Cycles : images, animations, passes et compositeur conservés, file de rendu. La 1.2.0 (26 nov. 2026) rend dans la session ouverte, comme F12. GPU RTX requis.",
+    "summary_en": "GPL Blender 5.3+ add-on that brings NVIDIA DLSS Ray Reconstruction (viewport-only in Blender) to final Cycles renders: stills, animations, passes and compositor kept, render queue. 1.2.0 (Nov 26, 2026) renders inside the open session, like F12. Needs an RTX GPU.",
+    "url": "https://github.com/afterlab/dlssr",
+    "tags": [
+      "blender-addon",
+      "rendering",
+      "cycles",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — recherche « DLSSR blender » (piste « à revoir », revérifiée)",
+      "label_en": "GitHub — “DLSSR blender” search (“to review” lead, re-checked)",
+      "url": "https://github.com/search?q=DLSSR+blender&type=repositories"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "AmbientCG Browser 1.1.2",
+    "name_en": "AmbientCG Browser 1.1.2",
+    "summary": "Extension Blender 4.2+ GPL (non officielle) qui cherche dans ambientCG depuis la sidebar et ajoute matériaux CC0 (1K à 16K, UV ou projection Box/Sphere/Tube) et HDRI, avec cache hors ligne et API Python. 1.1.2 le 20 nov. 2026.",
+    "summary_en": "GPL Blender 4.2+ extension (unofficial) that searches ambientCG from the sidebar and adds CC0 materials (1K to 16K, UV or Box/Sphere/Tube projection) and HDRIs, with offline cache and a Python API. 1.1.2 on Nov 20, 2026.",
+    "url": "https://github.com/jsiovn/ambientcg-browser",
+    "tags": [
+      "blender-addon",
+      "textures",
+      "assets",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — recherche « ambientcg browser blender » (piste « à revoir », revérifiée)",
+      "label_en": "GitHub — “ambientcg browser blender” search (“to review” lead, re-checked)",
+      "url": "https://github.com/search?q=ambientcg+browser+blender&type=repositories"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "Polygraph 1.0.3",
+    "name_en": "Polygraph 1.0.3",
+    "summary": "Extension Blender GPL publiée le 22 nov. 2026 (1.0.3 le 1er déc.) : compte les vertices tels que glTF, Unreal ou Unity les recevront, compare à des budgets (Quest 3, Roblox, mobile…), 21 vérifications de mesh, LOD, heatmap de triangles et rapport HTML.",
+    "summary_en": "GPL Blender extension published Nov 22, 2026 (1.0.3 on Dec 1): counts vertices as glTF, Unreal or Unity will get them, checks against budgets (Quest 3, Roblox, mobile…), 21 mesh checks, LODs, a triangle heatmap and an HTML report.",
+    "url": "https://extensions.blender.org/add-ons/polygraph/",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "game-assets",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (récemment approuvé)",
+      "label_en": "Web — extensions.blender.org (recently approved)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
     "date": "2026-12-01",
     "name": "QuadForge 0.21.0",
     "name_en": "QuadForge 0.21.0",
