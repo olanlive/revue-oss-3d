@@ -7,6 +7,12 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-03 | OpenDefocus 0.2.3 | vfx, compositing, natron, open-source | https://github.com/opendefocus/opendefocus | https://olanlive.github.io/revue-oss-3d/#2026-12-03-opendefocus-0-2-3 |
+| 2026-12-03 | Blender — nouvel exportateur FBX (expérimental, ufbx_write) | pipeline, blender, open-source | https://projects.blender.org/blender/blender/pulls/166662 | https://olanlive.github.io/revue-oss-3d/#2026-12-03-blender-nouvel-exportateur-fbx-experimental-ufbx-write |
+| 2026-12-03 | Scene Variants 1.0.0 | blender-addon, pipeline, open-source | https://slowscanatlas.gumroad.com/l/scene-variants | https://olanlive.github.io/revue-oss-3d/#2026-12-03-scene-variants-1-0-0 |
+| 2026-12-03 | Splat Stage 2.0.0 Beta | gaussian-splat, blender-addon, modeling | https://superhivemarket.com/products/splat-stage | https://olanlive.github.io/revue-oss-3d/#2026-12-03-splat-stage-2-0-0-beta |
+| 2026-12-03 | mrv2 1.8.7 | pipeline, vfx, open-source | https://github.com/ggarra13/mrv2 | https://olanlive.github.io/revue-oss-3d/#2026-12-03-mrv2-1-8-7 |
+| 2026-12-03 | Makeflow CAD 1.33.3 (bêta gratuite) | blender-addon, modeling, cad-retopo | https://azzztech3d.gumroad.com/l/lhsuwx | https://olanlive.github.io/revue-oss-3d/#2026-12-03-makeflow-cad-1-33-3-beta-gratuite |
 | 2026-12-02 | SuperSplat 3.10.0 | gaussian-splat, web, rendering, open-source | https://github.com/playcanvas/supersplat | https://olanlive.github.io/revue-oss-3d/#2026-12-02-supersplat-3-10-0 |
 | 2026-12-02 | Splat Rig 0.1.1 | blender-addon, gaussian-splat, geometry-nodes, open-source | https://github.com/LemiSt24/blender-splat-rig | https://olanlive.github.io/revue-oss-3d/#2026-12-02-splat-rig-0-1-1 |
 | 2026-12-02 | DLSSR 1.2.0 | blender-addon, rendering, cycles, open-source | https://github.com/afterlab/dlssr | https://olanlive.github.io/revue-oss-3d/#2026-12-02-dlssr-1-2-0 |

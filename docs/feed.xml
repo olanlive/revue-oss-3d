@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenDefocus 0.2.3</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-opendefocus-0-2-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-opendefocus-0-2-3</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Plugin OpenFX gratuit (EUPL) de défocus pour Natron et autres hôtes OFX : flou 2D ou en profondeur accéléré GPU (Vulkan/Metal), bokeh personnalisé, cat's eye, astigmatisme. La 0.2.3 (3 déc. 2026) accélère le rendu (boucles multithread) et retire des artefacts du fond.</description>
+      <category>vfx</category>
+      <category>compositing</category>
+      <category>natron</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Blender — nouvel exportateur FBX (expérimental, ufbx_write)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-blender-nouvel-exportateur-fbx-experimental-ufbx-write</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-blender-nouvel-exportateur-fbx-experimental-ufbx-write</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Aras Pranckevičius ouvre les tests (2 déc. 2026) d'un exportateur FBX en C++ basé sur ufbx_write, builds 5.4 alpha : 2 à 4× plus rapide, binaire ou ASCII, bonne échelle par défaut dans Unity, Unreal et Godot, une take par action.</description>
+      <category>pipeline</category>
+      <category>blender</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Scene Variants 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-scene-variants-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-scene-variants-1-0-0</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Nouvelle extension Blender GPL, à prix libre dès 0 $ (2 déc. 2026) : plusieurs looks d'une scène dans un seul .blend (lumières, caméra, monde, réglages de rendu, entrées Geometry Nodes), bascule en un clic et file de rendu de toutes les variantes, aussi en ligne de commande.</description>
+      <category>blender-addon</category>
+      <category>pipeline</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Splat Stage 2.0.0 Beta</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-splat-stage-2-0-0-beta</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-splat-stage-2-0-0-beta</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender 5.3 (code GPL, 39 $ sur Superhive) qui transforme une capture gaussian splat recadrée en asset mesh. La 2.0.0 Beta (1er déc. 2026) ajoute une brosse d'effacement réversible, un mode quads hard surface, 3 LOD avec bakes et un proxy de collision, export GLB/FBX/OBJ.</description>
+      <category>gaussian-splat</category>
+      <category>blender-addon</category>
+      <category>modeling</category>
+    </item>
+    <item>
+      <title>mrv2 1.8.7</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-mrv2-1-8-7</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-mrv2-1-8-7</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Lecteur et outil de review open source pour la VFX et l'animation (calques EXR, annotations, review à distance). La 1.8.7 (2 déc. 2026) ajoute un backend WebGPU expérimental dans le navigateur, un calque vidéo par clip et accélère lecture et lecture EXR.</description>
+      <category>pipeline</category>
+      <category>vfx</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Makeflow CAD 1.33.3 (bêta gratuite)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-makeflow-cad-1-33-3-beta-gratuite</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-makeflow-cad-1-33-3-beta-gratuite</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender 5.2/5.3 gratuite (bêta, Windows) de modélisation solide B-Rep basée sur OpenCASCADE : extrusion push-pull, congés et chanfreins analytiques, filetages, coupe en direct, mesure, export STEP/STL au millimètre. Repérée le 30 nov. 2026 ; la page propose la 1.33.3.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>cad-retopo</category>
+    </item>
     <item>
       <title>SuperSplat 3.10.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-02-supersplat-3-10-0</link>
@@ -961,65 +1022,6 @@
       <category>blender-addon</category>
       <category>texturing</category>
       <category>shading</category>
-    </item>
-    <item>
-      <title>OGC 3D Tiles Streaming 0.5.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-05-ogc-3d-tiles-streaming-0-5-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-05-ogc-3d-tiles-streaming-0-5-1</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>OGC 3D Tiles Streaming 0.5.1 (4 nov. 2026) : add-on Blender MIT (Iconem) qui streame meshes, nuages et splats KHR via cesium-native, avec clips et overlays, rendu EEVEE/Cycles.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-      <category>gaussian-splat</category>
-    </item>
-    <item>
-      <title>splat2stl</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-05-splat2stl</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-05-splat2stl</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>splat2stl (repo du 1er nov. 2026) : outil MIT qui transforme un splat .ply en STL étanche + OBJ coloré via carving PyTorch, ~10 s sur GPU 8 Go — sans extraction de surface.</description>
-      <category>gaussian-splat</category>
-      <category>modeling</category>
-      <category>oss-3d</category>
-    </item>
-    <item>
-      <title>Blender 5.3 — Gaussian splats natifs</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-04-blender-5-3-gaussian-splats-natifs</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-04-blender-5-3-gaussian-splats-natifs</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Billet des devs Blender du 30 oct. 2026 : la 5.3 importe les gaussian splats (.ply, .spz, USD) comme un type de point cloud, éditables en Geometry Nodes et rendus par EEVEE, Workbench et Cycles, avec un rééclairage encore expérimental.</description>
-      <category>blender</category>
-      <category>gaussian-splat</category>
-      <category>geometry-nodes</category>
-    </item>
-    <item>
-      <title>Spirula Render 0.13.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-04-spirula-render-0-13-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-04-spirula-render-0-13-1</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Moteur de rendu GPL pour Blender 5.3+ qui rend les gaussian splats avec le rastériseur de Spirula Studio, avec rééclairage et ombres entre splats. Les versions 0.11 à 0.13 (3 nov. 2026) ajoutent flares, filtres et objectifs vintage de Vintage Click.</description>
-      <category>blender-addon</category>
-      <category>gaussian-splat</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Photocraft VFX 0.4.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-04-photocraft-vfx-0-4-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-04-photocraft-vfx-0-4-0</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Éditeur d'images par calques Apache-2.0 pensé comme Nuke : 32 bits linéaire ACEScg, OpenColorIO, export EXR multicanal et script Nuke. La 0.4.0 du 4 nov. 2026 ajoute un viewer OCIO façon Nuke, des LUT de visualisation et le choix de l'espace d'entrée.</description>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>ocio</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Unity Gaussian Splatting 2.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-04-unity-gaussian-splatting-2-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-04-unity-gaussian-splatting-2-0-0</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Plugin MIT d'Aras Pranckevičius pour rendre des gaussian splats dans Unity. La 2.0.0 du 2 nov. 2026 lit directement les .ply et .spz (dont SPZ 4) sans conversion, trie globalement plusieurs splats qui se croisent et retire les outils d'édition.</description>
-      <category>gaussian-splat</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,114 @@
 [
   {
+    "date": "2026-12-03",
+    "name": "OpenDefocus 0.2.3",
+    "name_en": "OpenDefocus 0.2.3",
+    "summary": "Plugin OpenFX gratuit (EUPL) de défocus pour Natron et autres hôtes OFX : flou 2D ou en profondeur accéléré GPU (Vulkan/Metal), bokeh personnalisé, cat's eye, astigmatisme. La 0.2.3 (3 déc. 2026) accélère le rendu (boucles multithread) et retire des artefacts du fond.",
+    "summary_en": "Free (EUPL) OpenFX defocus plugin for Natron and other OFX hosts: GPU-accelerated 2D or depth-based blur (Vulkan/Metal), custom bokeh, cat's eye, astigmatism. 0.2.3 (Dec 3, 2026) speeds up rendering with multithreaded loops and removes background artifacts.",
+    "url": "https://github.com/opendefocus/opendefocus",
+    "tags": [
+      "vfx",
+      "compositing",
+      "natron",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic « vfx » (release v0.2.3, 3 déc.)",
+      "label_en": "GitHub — “vfx” topic (v0.2.3 release, Dec 3)",
+      "url": "https://github.com/opendefocus/opendefocus/releases"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Blender — nouvel exportateur FBX (expérimental, ufbx_write)",
+    "name_en": "Blender — new FBX exporter (experimental, ufbx_write)",
+    "summary": "Aras Pranckevičius ouvre les tests (2 déc. 2026) d'un exportateur FBX en C++ basé sur ufbx_write, builds 5.4 alpha : 2 à 4× plus rapide, binaire ou ASCII, bonne échelle par défaut dans Unity, Unreal et Godot, une take par action.",
+    "summary_en": "Aras Pranckevičius opened testing (Dec 2, 2026) of a C++ FBX exporter based on ufbx_write, in 5.4 alpha builds: 2–4× faster, binary or ASCII, correct default scale in Unity, Unreal and Godot, one take per action.",
+    "url": "https://projects.blender.org/blender/blender/pulls/166662",
+    "tags": [
+      "pipeline",
+      "blender",
+      "open-source"
+    ],
+    "source": {
+      "label": "devtalk.blender.org — « New FBX exporter: feedback and discussion » (aras_p, 2 déc.)",
+      "label_en": "devtalk.blender.org — “New FBX exporter: feedback and discussion” (aras_p, Dec 2)",
+      "url": "https://devtalk.blender.org/t/new-fbx-exporter-feedback-and-discussion/46526"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Scene Variants 1.0.0",
+    "name_en": "Scene Variants 1.0.0",
+    "summary": "Nouvelle extension Blender GPL, à prix libre dès 0 $ (2 déc. 2026) : plusieurs looks d'une scène dans un seul .blend (lumières, caméra, monde, réglages de rendu, entrées Geometry Nodes), bascule en un clic et file de rendu de toutes les variantes, aussi en ligne de commande.",
+    "summary_en": "New GPL Blender extension, pay what you want from $0 (Dec 2, 2026): several looks of one scene in a single .blend (lights, camera, world, render settings, Geometry Nodes inputs), one-click switching and a render queue for all variants, also from the command line.",
+    "url": "https://slowscanatlas.gumroad.com/l/scene-variants",
+    "tags": [
+      "blender-addon",
+      "pipeline",
+      "open-source"
+    ],
+    "source": {
+      "label": "Mastodon — @slowscanatlas@mastodon.social (2 déc. 2026)",
+      "label_en": "Mastodon — @slowscanatlas@mastodon.social (Dec 2, 2026)",
+      "url": "https://mastodon.social/@slowscanatlas/117716968618847443"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Splat Stage 2.0.0 Beta",
+    "name_en": "Splat Stage 2.0.0 Beta",
+    "summary": "Add-on Blender 5.3 (code GPL, 39 $ sur Superhive) qui transforme une capture gaussian splat recadrée en asset mesh. La 2.0.0 Beta (1er déc. 2026) ajoute une brosse d'effacement réversible, un mode quads hard surface, 3 LOD avec bakes et un proxy de collision, export GLB/FBX/OBJ.",
+    "summary_en": "Blender 5.3 add-on (GPL code, $39 on Superhive) that turns a cropped Gaussian splat capture into a mesh asset. 2.0.0 Beta (Dec 1, 2026) adds a reversible erase brush, a hard-surface quads mode, 3 LODs with bakes and a collision proxy, GLB/FBX/OBJ export.",
+    "url": "https://superhivemarket.com/products/splat-stage",
+    "tags": [
+      "gaussian-splat",
+      "blender-addon",
+      "modeling"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields (article Splat Stage 2.0.0 Beta, 2 déc.)",
+      "label_en": "Web — Radiance Fields (Splat Stage 2.0.0 Beta article, Dec 2)",
+      "url": "https://radiancefields.com/splat-stage-2-0-0-beta-carves-splats-into-mesh-assets"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "mrv2 1.8.7",
+    "name_en": "mrv2 1.8.7",
+    "summary": "Lecteur et outil de review open source pour la VFX et l'animation (calques EXR, annotations, review à distance). La 1.8.7 (2 déc. 2026) ajoute un backend WebGPU expérimental dans le navigateur, un calque vidéo par clip et accélère lecture et lecture EXR.",
+    "summary_en": "Open-source player and review tool for VFX and animation (EXR layers, annotations, remote review). 1.8.7 (Dec 2, 2026) adds an experimental in-browser WebGPU backend, a per-clip video layer, and faster playback and EXR reading.",
+    "url": "https://github.com/ggarra13/mrv2",
+    "tags": [
+      "pipeline",
+      "vfx",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic « vfx » (release v1.8.7, 2 déc.)",
+      "label_en": "GitHub — “vfx” topic (v1.8.7 release, Dec 2)",
+      "url": "https://github.com/ggarra13/mrv2/releases"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Makeflow CAD 1.33.3 (bêta gratuite)",
+    "name_en": "Makeflow CAD 1.33.3 (free beta)",
+    "summary": "Extension Blender 5.2/5.3 gratuite (bêta, Windows) de modélisation solide B-Rep basée sur OpenCASCADE : extrusion push-pull, congés et chanfreins analytiques, filetages, coupe en direct, mesure, export STEP/STL au millimètre. Repérée le 30 nov. 2026 ; la page propose la 1.33.3.",
+    "summary_en": "Free Blender 5.2/5.3 extension (beta, Windows) for B-Rep solid modeling built on OpenCASCADE: push-pull extrude, analytical fillets and chamfers, threads, live section, measure, 1:1 mm STEP/STL export. Spotted Nov 30, 2026; the page offers 1.33.3.",
+    "url": "https://azzztech3d.gumroad.com/l/lhsuwx",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "cad-retopo"
+    ],
+    "source": {
+      "label": "Web — BlenderNation (article Makeflow CAD, 30 nov., + commentaire de l'auteur du 3 déc.)",
+      "label_en": "Web — BlenderNation (Makeflow CAD article, Nov 30, + author comment Dec 3)",
+      "url": "https://www.blendernation.com/2026/11/30/makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modeling-beta-for-blender-5-2/"
+    }
+  },
+  {
     "date": "2026-12-02",
     "name": "SuperSplat 3.10.0",
     "name_en": "SuperSplat 3.10.0",
