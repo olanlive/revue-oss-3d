@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-04",
+    "name": "Collada (.dae) Import/Export 1.5.8 (likeBloodMoon)",
+    "name_en": "Collada (.dae) Import/Export 1.5.8 (likeBloodMoon)",
+    "summary": "Extension Blender GPL qui ramène l'import/export Collada (.dae) retiré de Blender 5 : portage Python de l'I/O de la 4.5.1 (mêmes opérateurs), skinning, shape keys, animation, exports deux fois plus légers, et le format .cdae de BeamNG.drive. Présentée le 3 déc. 2026.",
+    "summary_en": "GPL Blender extension bringing back the Collada (.dae) import/export removed in Blender 5: a Python port of 4.5.1's I/O (same operators), skinning, shape keys, animation, exports about half the size, plus BeamNG.drive's .cdae format. Featured Dec 3, 2026.",
+    "url": "https://github.com/likeBloodMoon/blender5-collada",
+    "tags": [
+      "pipeline",
+      "import-export",
+      "blender",
+      "open-source"
+    ],
+    "source": {
+      "label": "BlenderNation — « Collada (.dae) import and export for Blender 5, with BeamNG.drive vehicle support » (3 déc.)",
+      "label_en": "BlenderNation — “Collada (.dae) import and export for Blender 5, with BeamNG.drive vehicle support” (Dec 3)",
+      "url": "https://www.blendernation.com/2026/12/03/collada-dae-import-and-export-for-blender-5-with-beamng-drive-vehicle-support/"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Blender OpenSKP 0.5.0",
+    "name_en": "Blender OpenSKP 0.5.0",
+    "summary": "Import et export natifs des fichiers SketchUp (.skp) dans Blender, sans SDK Trimble, grâce à OpenSKP (GPL). La 0.5.0 (4 déc. 2026) partage un seul groupe de nœuds de shader par matériau SketchUp et trouve le BSDF par type plutôt que par son nom anglais.",
+    "summary_en": "Native SketchUp (.skp) import and export in Blender, with no Trimble SDK, built on OpenSKP (GPL). 0.5.0 (Dec 4, 2026) shares one shader node group per SketchUp material and finds the default BSDF by type instead of its English name.",
+    "url": "https://github.com/iamahsanmehmood/blender-openskp",
+    "tags": [
+      "pipeline",
+      "import-export",
+      "blender",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic « blender-addon » (release v0.5.0, 4 déc.)",
+      "label_en": "GitHub — “blender-addon” topic (v0.5.0 release, Dec 4)",
+      "url": "https://github.com/iamahsanmehmood/blender-openskp/releases"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Catchlight 0.1.0",
+    "name_en": "Catchlight 0.1.0",
+    "summary": "Add-on Blender libre (GPL) d'éclairage studio, 1re version publique le 3 déc. 2026 : 27 flashs réels (Godox, Profoto, Aputure, ARRI…), 64 modificateurs, flashmètre au 1/10 de diaph, caméra réglée en ISO/ouverture/vitesse, 12 studios. macOS seulement pour l'instant.",
+    "summary_en": "Free, open-source (GPL) studio lighting add-on for Blender, first public release Dec 3, 2026: 27 real strobes (Godox, Profoto, Aputure, ARRI…), 64 modifiers, a flash meter to a tenth of a stop, a camera set in ISO/aperture/shutter, 12 studio rooms. macOS only for now.",
+    "url": "https://github.com/DenisVisualStudio/Catchlight",
+    "tags": [
+      "lighting",
+      "rendering",
+      "blender",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic « blender-addon » (release v0.1.0, 3 déc.)",
+      "label_en": "GitHub — “blender-addon” topic (v0.1.0 release, Dec 3)",
+      "url": "https://github.com/DenisVisualStudio/Catchlight/releases"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Falling Leaves 1.8.0",
+    "name_en": "Falling Leaves 1.8.0",
+    "summary": "Extension Blender gratuite (GPL) : un clic crée émetteur, feuilles en particules et sol avec collision pour des feuilles qui tombent et s'entassent ; vent, bake, feuilles tirées d'une image, assets Geometry Nodes de feuilles au sol. Présentée par ModelingTechNote le 3 déc. 2026.",
+    "summary_en": "Free (GPL) Blender extension: one click creates an emitter, particle leaves and a collision ground so leaves fall and pile up; wind, baking, leaves made from an image, Geometry Nodes assets of scattered leaves. Featured by ModelingTechNote on Dec 3, 2026.",
+    "url": "https://extensions.blender.org/add-ons/falling-leaves/",
+    "tags": [
+      "simulation",
+      "geometry-nodes",
+      "blender",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — ModelingTechNote, « Falling Leaves » (3 déc.)",
+      "label_en": "Web — ModelingTechNote, “Falling Leaves” (Dec 3)",
+      "url": "https://modelingtechnote.com/2026/12/03/falling-leaves/"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "TrackLab 0.6.7 beta (Nuke)",
+    "name_en": "TrackLab 0.6.7 beta (Nuke)",
+    "summary": "Bêta gratuite (non open source) pour Nuke sur Mac Apple Silicon : tracking 2D par IA (CoTracker3), camera solve, tracking de surfaces qui se déforment et entraînement d'un gaussian splat du plan en un clic (Nuke 17). v0.6.7-beta publiée le 2 déc. 2026.",
+    "summary_en": "Free public beta (not open source) for Nuke on Apple Silicon Macs: AI 2D tracking (CoTracker3), camera solve, deforming-surface tracking and one-click Gaussian splat training of the shot (Nuke 17). v0.6.7-beta released Dec 2, 2026.",
+    "url": "https://github.com/gavdalf/tracklab-beta",
+    "tags": [
+      "vfx",
+      "nuke",
+      "gaussian-splatting",
+      "tracking"
+    ],
+    "source": {
+      "label": "Radiance Fields — « TrackLab Beta Trains Gaussian Splats Inside Nuke » (3 déc.)",
+      "label_en": "Radiance Fields — “TrackLab Beta Trains Gaussian Splats Inside Nuke” (Dec 3)",
+      "url": "https://radiancefields.com/tracklab-beta-trains-gaussian-splats-inside-nuke"
+    }
+  },
+  {
     "date": "2026-12-03",
     "name": "OpenDefocus 0.2.3",
     "name_en": "OpenDefocus 0.2.3",

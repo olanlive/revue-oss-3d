@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-04 | Collada (.dae) Import/Export 1.5.8 (likeBloodMoon) | pipeline, import-export, blender, open-source | https://github.com/likeBloodMoon/blender5-collada | https://olanlive.github.io/revue-oss-3d/#2026-12-04-collada-dae-import-export-1-5-8-likebloodmoon |
+| 2026-12-04 | Blender OpenSKP 0.5.0 | pipeline, import-export, blender, open-source | https://github.com/iamahsanmehmood/blender-openskp | https://olanlive.github.io/revue-oss-3d/#2026-12-04-blender-openskp-0-5-0 |
+| 2026-12-04 | Catchlight 0.1.0 | lighting, rendering, blender, open-source | https://github.com/DenisVisualStudio/Catchlight | https://olanlive.github.io/revue-oss-3d/#2026-12-04-catchlight-0-1-0 |
+| 2026-12-04 | Falling Leaves 1.8.0 | simulation, geometry-nodes, blender, open-source | https://extensions.blender.org/add-ons/falling-leaves/ | https://olanlive.github.io/revue-oss-3d/#2026-12-04-falling-leaves-1-8-0 |
+| 2026-12-04 | TrackLab 0.6.7 beta (Nuke) | vfx, nuke, gaussian-splatting, tracking | https://github.com/gavdalf/tracklab-beta | https://olanlive.github.io/revue-oss-3d/#2026-12-04-tracklab-0-6-7-beta-nuke |
 | 2026-12-03 | OpenDefocus 0.2.3 | vfx, compositing, natron, open-source | https://github.com/opendefocus/opendefocus | https://olanlive.github.io/revue-oss-3d/#2026-12-03-opendefocus-0-2-3 |
 | 2026-12-03 | Blender — nouvel exportateur FBX (expérimental, ufbx_write) | pipeline, blender, open-source | https://projects.blender.org/blender/blender/pulls/166662 | https://olanlive.github.io/revue-oss-3d/#2026-12-03-blender-nouvel-exportateur-fbx-experimental-ufbx-write |
 | 2026-12-03 | Scene Variants 1.0.0 | blender-addon, pipeline, open-source | https://slowscanatlas.gumroad.com/l/scene-variants | https://olanlive.github.io/revue-oss-3d/#2026-12-03-scene-variants-1-0-0 |

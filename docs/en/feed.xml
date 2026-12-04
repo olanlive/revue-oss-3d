@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Collada (.dae) Import/Export 1.5.8 (likeBloodMoon)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-collada-dae-import-export-1-5-8-likebloodmoon</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-collada-dae-import-export-1-5-8-likebloodmoon</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL Blender extension bringing back the Collada (.dae) import/export removed in Blender 5: a Python port of 4.5.1's I/O (same operators), skinning, shape keys, animation, exports about half the size, plus BeamNG.drive's .cdae format. Featured Dec 3, 2026.</description>
+      <category>pipeline</category>
+      <category>import-export</category>
+      <category>blender</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Blender OpenSKP 0.5.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-blender-openskp-0-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-blender-openskp-0-5-0</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Native SketchUp (.skp) import and export in Blender, with no Trimble SDK, built on OpenSKP (GPL). 0.5.0 (Dec 4, 2026) shares one shader node group per SketchUp material and finds the default BSDF by type instead of its English name.</description>
+      <category>pipeline</category>
+      <category>import-export</category>
+      <category>blender</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Catchlight 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-catchlight-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-catchlight-0-1-0</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free, open-source (GPL) studio lighting add-on for Blender, first public release Dec 3, 2026: 27 real strobes (Godox, Profoto, Aputure, ARRI…), 64 modifiers, a flash meter to a tenth of a stop, a camera set in ISO/aperture/shutter, 12 studio rooms. macOS only for now.</description>
+      <category>lighting</category>
+      <category>rendering</category>
+      <category>blender</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Falling Leaves 1.8.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-falling-leaves-1-8-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-falling-leaves-1-8-0</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL) Blender extension: one click creates an emitter, particle leaves and a collision ground so leaves fall and pile up; wind, baking, leaves made from an image, Geometry Nodes assets of scattered leaves. Featured by ModelingTechNote on Dec 3, 2026.</description>
+      <category>simulation</category>
+      <category>geometry-nodes</category>
+      <category>blender</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>TrackLab 0.6.7 beta (Nuke)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-tracklab-0-6-7-beta-nuke</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-tracklab-0-6-7-beta-nuke</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free public beta (not open source) for Nuke on Apple Silicon Macs: AI 2D tracking (CoTracker3), camera solve, deforming-surface tracking and one-click Gaussian splat training of the shot (Nuke 17). v0.6.7-beta released Dec 2, 2026.</description>
+      <category>vfx</category>
+      <category>nuke</category>
+      <category>gaussian-splatting</category>
+      <category>tracking</category>
+    </item>
     <item>
       <title>OpenDefocus 0.2.3</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-03-opendefocus-0-2-3</link>
@@ -973,55 +1028,6 @@
       <category>texturing</category>
       <category>uv</category>
       <category>pipeline</category>
-    </item>
-    <item>
-      <title>Paint a plate 1.11.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-paint-a-plate-1-11-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-paint-a-plate-1-11-1</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Paint a plate 1.11.1 (3 Nov 2026): Apache-2.0 ComfyUI pack (AInVFX) to paint on a plate’s first frame (erase, add, relight); edits propagate through the shot, EXR/OCIO export.</description>
-      <category>compositing</category>
-      <category>vfx</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Maya Scene IO 1.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-maya-scene-io-1-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-maya-scene-io-1-1-0</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Maya Scene IO 1.1.0 (4 Nov 2026): import/export .ma/.mb in Blender without Maya; 1.1 fixes Maya matrices/pivots, animation tangents, units and animated groups.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>OpenFilmic 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-05-openfilmic-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-05-openfilmic-1-0-0</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>OpenFilmic 1.0.0 (5 Nov 2026): a GPL Blender 5.2+ Compositor node packing film emulations, lens effects, animated grain and borders — 28 presets included.</description>
-      <category>compositing</category>
-      <category>blender-addon</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>CurioMesh 0.9.6</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-05-curiomesh-0-9-6</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-05-curiomesh-0-9-6</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>CurioMesh 0.9.6 (5 Nov 2026): free GPL auto-retopo for Blender 3.6–5.2 — all-quads part by part with camera checks; Texture Sets bake across multiple atlases.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>retopology</category>
-    </item>
-    <item>
-      <title>StableGen 0.5.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-05-stablegen-0-5-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-05-stablegen-0-5-0</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>StableGen 0.5.0 (4 Nov 2026): GPL Blender add-on for AI texturing/generation via ComfyUI installable inside Blender, consistent multi-view projection, LATO.2 remesh and Make Solid.</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-      <category>shading</category>
     </item>
   </channel>
 </rss>
