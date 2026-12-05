@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-05 | AC9 Cloth Sim 0.6.0 (alpha) | blender-addon, sim, open-source | https://github.com/openfashion-labs/ac9_cloth_sim | https://olanlive.github.io/revue-oss-3d/#2026-12-05-ac9-cloth-sim-0-6-0-alpha |
+| 2026-12-05 | SplatPort | gaussian-splat, blender-addon, import-export | https://superhivemarket.com/products/splatport | https://olanlive.github.io/revue-oss-3d/#2026-12-05-splatport |
+| 2026-12-05 | Splat Walkthrough | gaussian-splat, rendering, open-source | https://github.com/michaelrubloff/splat-walkthrough | https://olanlive.github.io/revue-oss-3d/#2026-12-05-splat-walkthrough |
+| 2026-12-05 | Plume ALFATORA Bronze 3.49.0 | blender-addon, modeling, curves | https://extensions.blender.org/add-ons/plume-alfatora/ | https://olanlive.github.io/revue-oss-3d/#2026-12-05-plume-alfatora-bronze-3-49-0 |
+| 2026-12-05 | Curve Forge 1.1.0 | blender-addon, modeling, curves | https://extensions.blender.org/add-ons/bevel-curve-points/ | https://olanlive.github.io/revue-oss-3d/#2026-12-05-curve-forge-1-1-0 |
 | 2026-12-04 | Collada (.dae) Import/Export 1.5.8 (likeBloodMoon) | pipeline, import-export, blender, open-source | https://github.com/likeBloodMoon/blender5-collada | https://olanlive.github.io/revue-oss-3d/#2026-12-04-collada-dae-import-export-1-5-8-likebloodmoon |
 | 2026-12-04 | Blender OpenSKP 0.5.0 | pipeline, import-export, blender, open-source | https://github.com/iamahsanmehmood/blender-openskp | https://olanlive.github.io/revue-oss-3d/#2026-12-04-blender-openskp-0-5-0 |
 | 2026-12-04 | Catchlight 0.1.0 | lighting, rendering, blender, open-source | https://github.com/DenisVisualStudio/Catchlight | https://olanlive.github.io/revue-oss-3d/#2026-12-04-catchlight-0-1-0 |

@@ -5,8 +5,58 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AC9 Cloth Sim 0.6.0 (alpha)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-ac9-cloth-sim-0-6-0-alpha</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-ac9-cloth-sim-0-6-0-alpha</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free, open-source Blender add-on from OpenFashion: draw flat sewing patterns, set seams, and the simulation (NVIDIA Newton engine, GPU) sews and drapes the garment on an avatar. CLO, DXF/SVG import. First public release on Dec 4, 2026.</description>
+      <category>blender-addon</category>
+      <category>sim</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>SplatPort</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-splatport</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-splatport</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free add-on for Blender 5.3: imports numbered PLY or SPZ Gaussian splat sequences as one animated object (preloaded or streamed from disk) and exports standard 3DGS PLY, one file per frame. Featured Dec 4, 2026.</description>
+      <category>gaussian-splat</category>
+      <category>blender-addon</category>
+      <category>import-export</category>
+    </item>
+    <item>
+      <title>Splat Walkthrough</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-splat-walkthrough</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-splat-walkthrough</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source (Apache-2.0) skill for AI coding agents: from a Gaussian splat scan (.ply) it plans a route, simulates a handheld phone camera and renders video up to 8K with Remotion, HyperFrames or PlayCanvas. Released Dec 4, 2026.</description>
+      <category>gaussian-splat</category>
+      <category>rendering</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Plume ALFATORA Bronze 3.49.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-plume-alfatora-bronze-3-49-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-plume-alfatora-bronze-3-49-0</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>An Illustrator-style pen in Blender: Bézier paths become outlines, surfaces, tubes, chains, ropes or chain mail, all still editable. 3.49.0 (Dec 2, 2026) adds a Pathfinder (unite, subtract…) and drawing directly on a sculpt.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>curves</category>
+    </item>
+    <item>
+      <title>Curve Forge 1.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-curve-forge-1-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-curve-forge-1-1-0</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL add-on for faster curve work: interactive corner bevel (Ctrl+B), merging and sliding points, converting mesh edges into thick curves. 1.1.0 (Nov 17, 2026) extends all of it to NURBS curves while keeping their weights.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>curves</category>
+    </item>
     <item>
       <title>Collada (.dae) Import/Export 1.5.8 (likeBloodMoon)</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-collada-dae-import-export-1-5-8-likebloodmoon</link>
@@ -976,57 +1026,6 @@
       <description>Maya Workflow Kit 0.13.0 (7 Nov 2026): GPL Blender 5.2 LTS extension — Maya 2027-style Smart Bevel, Universal Manipulator on components, Connect Tool and tear-off Graph/UV editor windows.</description>
       <category>blender-addon</category>
       <category>modeling</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Nukify 0.11.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-07-nukify-0-11-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-07-nukify-0-11-1</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Nukify 0.11.1 (7 Nov 2026): GPL open-source node compositor powered by Blender — drag-and-drop images/sequences onto the graph (Read nodes) and a new Import material context menu.</description>
-      <category>compositing</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>Continuum Flow 0.4.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-07-continuum-flow-0-4-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-07-continuum-flow-0-4-0</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Continuum Flow 0.4.0 (11 Oct 2026): GPL GPU OpenCL smoke/fire sim add-on for Blender 5.0+ (AMD/NVIDIA), up to ~60× faster than the native solver; keyframable UI.</description>
-      <category>blender-addon</category>
-      <category>sim</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>SuperSplat for Blender 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-supersplat-for-blender-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-supersplat-for-blender-0-1-0</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>SuperSplat for Blender 0.1.0 (5 Nov 2026): MIT PlayCanvas extension for Blender 5.3+ — import a SuperSplat scene by link (SOG/SSOG, attribution) and publish a selected splat back.</description>
-      <category>blender-addon</category>
-      <category>gaussian-splat</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>OM3D Atlas 0.4.3</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-om3d-atlas-0-4-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-om3d-atlas-0-4-3</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>OM3D Atlas 0.4.3 (6 Nov 2026): GPL extension that packs a character’s texture sets into atlases (texel density, UDIM, Max Sets); Revert now also deletes the generated textures.</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-      <category>uv</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Mat-Baker 1.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-mat-baker-1-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-06-mat-baker-1-1-0</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Mat-Baker 1.1.0 (4 Nov 2026): GPL Blender 4.2+ add-on that bakes a procedural Principled BSDF material into a PBR pack in one click (Unreal/Unity/glTF presets, ORM, batch).</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-      <category>uv</category>
       <category>pipeline</category>
     </item>
   </channel>

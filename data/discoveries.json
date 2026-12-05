@@ -1,5 +1,95 @@
 [
   {
+    "date": "2026-12-05",
+    "name": "AC9 Cloth Sim 0.6.0 (alpha)",
+    "name_en": "AC9 Cloth Sim 0.6.0 (alpha)",
+    "summary": "Add-on Blender libre d'OpenFashion : on dessine des patrons à plat, on définit les coutures, et la simulation (moteur NVIDIA Newton, GPU) coud et drape le vêtement sur un avatar. Import CLO, DXF/SVG. Première version publique le 4 déc. 2026.",
+    "summary_en": "Free, open-source Blender add-on from OpenFashion: draw flat sewing patterns, set seams, and the simulation (NVIDIA Newton engine, GPU) sews and drapes the garment on an avatar. CLO, DXF/SVG import. First public release on Dec 4, 2026.",
+    "url": "https://github.com/openfashion-labs/ac9_cloth_sim",
+    "tags": [
+      "blender-addon",
+      "sim",
+      "open-source"
+    ],
+    "source": {
+      "label": "ModelingTechNote — « AC9 Cloth Sim » (5 déc.)",
+      "label_en": "ModelingTechNote — “AC9 Cloth Sim” (Dec 5)",
+      "url": "https://modelingtechnote.com/2026/12/05/ac9-cloth-sim/"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "SplatPort",
+    "name_en": "SplatPort",
+    "summary": "Add-on gratuit pour Blender 5.3 : importe des séquences de gaussian splats PLY ou SPZ numérotées comme un seul objet animé (préchargement ou lecture depuis le disque) et exporte en PLY 3DGS standard, image par image. Présenté le 4 déc. 2026.",
+    "summary_en": "Free add-on for Blender 5.3: imports numbered PLY or SPZ Gaussian splat sequences as one animated object (preloaded or streamed from disk) and exports standard 3DGS PLY, one file per frame. Featured Dec 4, 2026.",
+    "url": "https://superhivemarket.com/products/splatport",
+    "tags": [
+      "gaussian-splat",
+      "blender-addon",
+      "import-export"
+    ],
+    "source": {
+      "label": "Radiance Fields — « SplatPort Brings Splat Sequence Import and Export to Blender » (4 déc.)",
+      "label_en": "Radiance Fields — “SplatPort Brings Splat Sequence Import and Export to Blender” (Dec 4)",
+      "url": "https://radiancefields.com/splatport-brings-splat-sequence-import-and-export-to-blender"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Splat Walkthrough",
+    "name_en": "Splat Walkthrough",
+    "summary": "Skill open source (Apache-2.0) pour agents de code IA : à partir d'un scan en gaussian splats (.ply), il planifie un parcours, simule une caméra de téléphone tenue à la main et rend une vidéo jusqu'en 8K via Remotion, HyperFrames ou PlayCanvas. Publié le 4 déc. 2026.",
+    "summary_en": "Open-source (Apache-2.0) skill for AI coding agents: from a Gaussian splat scan (.ply) it plans a route, simulates a handheld phone camera and renders video up to 8K with Remotion, HyperFrames or PlayCanvas. Released Dec 4, 2026.",
+    "url": "https://github.com/michaelrubloff/splat-walkthrough",
+    "tags": [
+      "gaussian-splat",
+      "rendering",
+      "open-source"
+    ],
+    "source": {
+      "label": "Radiance Fields — « Splat Walkthrough: An Open-Source Skill That Turns a Gaussian Splat Into a Lifelike Phone Video » (4 déc.)",
+      "label_en": "Radiance Fields — “Splat Walkthrough: An Open-Source Skill That Turns a Gaussian Splat Into a Lifelike Phone Video” (Dec 4)",
+      "url": "https://radiancefields.com/splat-walkthrough-open-source-skill-gaussian-splat-video"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Plume ALFATORA Bronze 3.49.0",
+    "name_en": "Plume ALFATORA Bronze 3.49.0",
+    "summary": "Plume façon Illustrator dans Blender : chemins de Bézier convertis en contour, surface, tube, chaînes, cordes ou cotte de mailles, tout reste éditable. La 3.49.0 (2 déc. 2026) ajoute un Pathfinder (unir, soustraire…) et le dessin sur une sculpture.",
+    "summary_en": "An Illustrator-style pen in Blender: Bézier paths become outlines, surfaces, tubes, chains, ropes or chain mail, all still editable. 3.49.0 (Dec 2, 2026) adds a Pathfinder (unite, subtract…) and drawing directly on a sculpt.",
+    "url": "https://extensions.blender.org/add-ons/plume-alfatora/",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "curves"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (mise à jour 3.49.0)",
+      "label_en": "Web — extensions.blender.org (3.49.0 update)",
+      "url": "https://extensions.blender.org/add-ons/plume-alfatora/"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Curve Forge 1.1.0",
+    "name_en": "Curve Forge 1.1.0",
+    "summary": "Add-on GPL pour travailler les courbes plus vite : biseau interactif des coins (Ctrl+B), fusion et glissement de points, conversion d'arêtes en courbes épaisses. La 1.1.0 (17 nov. 2026) étend tout cela aux courbes NURBS en gardant leurs poids.",
+    "summary_en": "GPL add-on for faster curve work: interactive corner bevel (Ctrl+B), merging and sliding points, converting mesh edges into thick curves. 1.1.0 (Nov 17, 2026) extends all of it to NURBS curves while keeping their weights.",
+    "url": "https://extensions.blender.org/add-ons/bevel-curve-points/",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "curves"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/bevel-curve-points/"
+    }
+  },
+  {
     "date": "2026-12-04",
     "name": "Collada (.dae) Import/Export 1.5.8 (likeBloodMoon)",
     "name_en": "Collada (.dae) Import/Export 1.5.8 (likeBloodMoon)",
