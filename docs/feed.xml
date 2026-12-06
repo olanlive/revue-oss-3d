@@ -5,8 +5,48 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>B-PASS 0.1.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-06-b-pass-0-1-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-06-b-pass-0-1-2</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (GPL) pour le compositing : crée en un clic le nœud File Output câblé à toutes les passes, avec vos propres noms de calques, des presets et un Denoise optionnel sur les passes Light et Light Groups. Version 0.1.2 du 3 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>compositing</category>
+      <category>render-passes</category>
+    </item>
+    <item>
+      <title>Max Importer 2.1.1 (BlenderMax)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-06-max-importer-2-1-1-blendermax</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-06-max-importer-2-1-1-blendermax</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Importeur libre de fichiers 3ds Max (.max) pour Blender 5.2+, avec matériaux et animation, accéléré par NumPy. La 2.1.1 du 3 déc. 2026 rétablit les UV manquantes sur les anciens objets Editable Mesh.</description>
+      <category>blender-addon</category>
+      <category>import-export</category>
+      <category>pipeline</category>
+    </item>
+    <item>
+      <title>Mesh Saver</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-06-mesh-saver</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-06-mesh-saver</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender gratuit (prix libre) de FencerDevLog : exporte chaque mesh d'un .blend dans son propre fichier en un clic (GLB, glTF, FBX, OBJ, USD ou STL), avec en option une scène Godot avec collision. Blender 4.2+. Présenté le 5 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>import-export</category>
+      <category>pipeline</category>
+    </item>
+    <item>
+      <title>IsoSketch 3D 1.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-06-isosketch-3d-1-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-06-isosketch-3d-1-1-1</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender libre (GPL) de modélisation directe façon SketchUp pour l'impression 3D : dessin 2D coplanaire avec découpe auto des faces, push-pull avec perçage traversant, snap en mm, saisie numérique et export 3MF/STL à l'échelle 1:1. v1.1.1 du 3 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>3d-printing</category>
+    </item>
     <item>
       <title>AC9 Cloth Sim 0.6.0 (alpha)</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-05-ac9-cloth-sim-0-6-0-alpha</link>
@@ -987,46 +1027,6 @@
       <description>Comp 0.2.0 beta (7 nov. 2026) : compositeur nodal gratuit (Windows, macOS, Linux) — projections 3D depuis une caméra FBX/Alembic, keying IA local (CCkey, AutoMatte) et neuf modèles d’objectif 3DE.</description>
       <category>compositing</category>
       <category>vfx</category>
-    </item>
-    <item>
-      <title>LichtFeld Training for Blender 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-08-lichtfeld-training-for-blender-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-08-lichtfeld-training-for-blender-0-1-0</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>LichtFeld Training for Blender 0.1.0 (2 nov. 2026) : extension GPL pour Blender 5.3 qui crée un rig caméra, capture la scène (Cycles ou EEVEE) et entraîne un splat navigable sans ouvrir LichtFeld Studio.</description>
-      <category>blender-addon</category>
-      <category>gaussian-splat</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>StarLightGS</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-07-starlightgs</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-07-starlightgs</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>StarLightGS (6 nov. 2026) : plugin MIT CoSTAR pour Unreal Engine 5.7+ qui écrit les Gaussian splats dans le GBuffer — relighting et ombres natives (VSM), sans mesh proxy.</description>
-      <category>gaussian-splat</category>
-      <category>vfx</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Gaussian Splat Patch 0.2.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-07-gaussian-splat-patch-0-2-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-07-gaussian-splat-patch-0-2-0</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Gaussian Splat Patch 0.2.0 (4 nov. 2026) : extension GPL Blender 5.3+ qui convertit un mesh en splats sans training (bake Cycles, 3 modes d’éclairage dont Light from Scan via Spirula).</description>
-      <category>blender-addon</category>
-      <category>gaussian-splat</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>Maya Workflow Kit 0.13.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-07-maya-workflow-kit-0-13-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-07-maya-workflow-kit-0-13-0</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Maya Workflow Kit 0.13.0 (7 nov. 2026) : extension GPL Blender 5.2 LTS — Smart Bevel façon Maya 2027, Universal Manipulator sur composants, Connect Tool et fenêtres Graph/UV détachables.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>pipeline</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-06",
+    "name": "B-PASS 0.1.2",
+    "name_en": "B-PASS 0.1.2",
+    "summary": "Add-on Blender libre (GPL) pour le compositing : crée en un clic le nœud File Output câblé à toutes les passes, avec vos propres noms de calques, des presets et un Denoise optionnel sur les passes Light et Light Groups. Version 0.1.2 du 3 déc. 2026.",
+    "summary_en": "Free (GPL) Blender add-on for compositing: creates the File Output node in one click, wired to every pass, with your own layer names, presets and optional Denoise on the Light passes and Light Groups. Version 0.1.2 from Dec 3, 2026.",
+    "url": "https://extensions.blender.org/add-ons/b-pass/",
+    "tags": [
+      "blender-addon",
+      "compositing",
+      "render-passes"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/b-pass/"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "Max Importer 2.1.1 (BlenderMax)",
+    "name_en": "Max Importer 2.1.1 (BlenderMax)",
+    "summary": "Importeur libre de fichiers 3ds Max (.max) pour Blender 5.2+, avec matériaux et animation, accéléré par NumPy. La 2.1.1 du 3 déc. 2026 rétablit les UV manquantes sur les anciens objets Editable Mesh.",
+    "summary_en": "Free, open-source 3ds Max (.max) importer for Blender 5.2+, with materials and animation, accelerated by NumPy. Version 2.1.1 from Dec 3, 2026 restores missing UVs on legacy Editable Mesh objects.",
+    "url": "https://extensions.blender.org/add-ons/blender-3dsmax/",
+    "tags": [
+      "blender-addon",
+      "import-export",
+      "pipeline"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/blender-3dsmax/"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "Mesh Saver",
+    "name_en": "Mesh Saver",
+    "summary": "Add-on Blender gratuit (prix libre) de FencerDevLog : exporte chaque mesh d'un .blend dans son propre fichier en un clic (GLB, glTF, FBX, OBJ, USD ou STL), avec en option une scène Godot avec collision. Blender 4.2+. Présenté le 5 déc. 2026.",
+    "summary_en": "Free (pay-what-you-want) Blender add-on by FencerDevLog: exports every mesh in a .blend to its own file in one click (GLB, glTF, FBX, OBJ, USD or STL), with an optional Godot scene with a collision body. Blender 4.2+. Featured Dec 5, 2026.",
+    "url": "https://donlampito.gumroad.com/l/mesh-saver",
+    "tags": [
+      "blender-addon",
+      "import-export",
+      "pipeline"
+    ],
+    "source": {
+      "label": "BlenderNation — « Mesh Saver: Export assets directly to your game engine » (5 déc.)",
+      "label_en": "BlenderNation — “Mesh Saver: Export assets directly to your game engine” (Dec 5)",
+      "url": "https://www.blendernation.com/2026/12/05/mesh-saver-export-assets-directly-to-your-game-engine/"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "IsoSketch 3D 1.1.1",
+    "name_en": "IsoSketch 3D 1.1.1",
+    "summary": "Extension Blender libre (GPL) de modélisation directe façon SketchUp pour l'impression 3D : dessin 2D coplanaire avec découpe auto des faces, push-pull avec perçage traversant, snap en mm, saisie numérique et export 3MF/STL à l'échelle 1:1. v1.1.1 du 3 déc. 2026.",
+    "summary_en": "Free (GPL) Blender extension for SketchUp-style direct modeling for 3D printing: coplanar 2D drawing with auto face split, push-pull with through-cuts, mm snapping, numeric input and 1:1 3MF/STL export. v1.1.1 from Dec 3, 2026.",
+    "url": "https://github.com/ymtec90/IsoSketch-3D",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "3d-printing"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon (nouveaux dépôts)",
+      "label_en": "GitHub — blender-addon topic (new repos)",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
     "date": "2026-12-05",
     "name": "AC9 Cloth Sim 0.6.0 (alpha)",
     "name_en": "AC9 Cloth Sim 0.6.0 (alpha)",

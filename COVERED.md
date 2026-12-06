@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-06 | B-PASS 0.1.2 | blender-addon, compositing, render-passes | https://extensions.blender.org/add-ons/b-pass/ | https://olanlive.github.io/revue-oss-3d/#2026-12-06-b-pass-0-1-2 |
+| 2026-12-06 | Max Importer 2.1.1 (BlenderMax) | blender-addon, import-export, pipeline | https://extensions.blender.org/add-ons/blender-3dsmax/ | https://olanlive.github.io/revue-oss-3d/#2026-12-06-max-importer-2-1-1-blendermax |
+| 2026-12-06 | Mesh Saver | blender-addon, import-export, pipeline | https://donlampito.gumroad.com/l/mesh-saver | https://olanlive.github.io/revue-oss-3d/#2026-12-06-mesh-saver |
+| 2026-12-06 | IsoSketch 3D 1.1.1 | blender-addon, modeling, 3d-printing | https://github.com/ymtec90/IsoSketch-3D | https://olanlive.github.io/revue-oss-3d/#2026-12-06-isosketch-3d-1-1-1 |
 | 2026-12-05 | AC9 Cloth Sim 0.6.0 (alpha) | blender-addon, sim, open-source | https://github.com/openfashion-labs/ac9_cloth_sim | https://olanlive.github.io/revue-oss-3d/#2026-12-05-ac9-cloth-sim-0-6-0-alpha |
 | 2026-12-05 | SplatPort | gaussian-splat, blender-addon, import-export | https://superhivemarket.com/products/splatport | https://olanlive.github.io/revue-oss-3d/#2026-12-05-splatport |
 | 2026-12-05 | Splat Walkthrough | gaussian-splat, rendering, open-source | https://github.com/michaelrubloff/splat-walkthrough | https://olanlive.github.io/revue-oss-3d/#2026-12-05-splat-walkthrough |
