@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-07 | Pref Pass 0.1.0 | blender-addon, compositing, render-passes, vfx | https://github.com/danilodelucio/Blender_Pref_Pass | https://olanlive.github.io/revue-oss-3d/#2026-12-07-pref-pass-0-1-0 |
+| 2026-12-07 | WeatherKit 0.8.2 (bêta publique) | blender-addon, textures, materials, geometry-nodes | https://github.com/LucasQ520/WeatherKit | https://olanlive.github.io/revue-oss-3d/#2026-12-07-weatherkit-0-8-2-beta-publique |
+| 2026-12-07 | Crosshatch 0.1.1 | blender-addon, compositing, npr, render-passes | https://extensions.blender.org/add-ons/crosshatch/ | https://olanlive.github.io/revue-oss-3d/#2026-12-07-crosshatch-0-1-1 |
+| 2026-12-07 | Simpler 1.79.3 | rendering, cycles, archviz, open-source | https://github.com/lucarodolfi1970/Simpler | https://olanlive.github.io/revue-oss-3d/#2026-12-07-simpler-1-79-3 |
+| 2026-12-07 | lodsmith 0.1.0 | blender-addon, modeling, procedural, game-assets | https://github.com/saengha/lodsmith | https://olanlive.github.io/revue-oss-3d/#2026-12-07-lodsmith-0-1-0 |
 | 2026-12-06 | B-PASS 0.1.2 | blender-addon, compositing, render-passes | https://extensions.blender.org/add-ons/b-pass/ | https://olanlive.github.io/revue-oss-3d/#2026-12-06-b-pass-0-1-2 |
 | 2026-12-06 | Max Importer 2.1.1 (BlenderMax) | blender-addon, import-export, pipeline | https://extensions.blender.org/add-ons/blender-3dsmax/ | https://olanlive.github.io/revue-oss-3d/#2026-12-06-max-importer-2-1-1-blendermax |
 | 2026-12-06 | Mesh Saver | blender-addon, import-export, pipeline | https://donlampito.gumroad.com/l/mesh-saver | https://olanlive.github.io/revue-oss-3d/#2026-12-06-mesh-saver |

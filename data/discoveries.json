@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-07",
+    "name": "Pref Pass 0.1.0",
+    "name_en": "Pref Pass 0.1.0",
+    "summary": "Add-on Blender libre (GPL) pour le compositing : une case dans les passes du View Layer ajoute une passe Pref (position au repos) qui reste collée à la surface malgré animation et déformations, idéale pour les masques P Matte. Cycles et EEVEE. Première version le 6 déc. 2026.",
+    "summary_en": "Free (GPL) Blender add-on for compositing: one checkbox in the View Layer passes adds a Pref (rest position) pass that sticks to the surface through animation and deformation, ideal for P Matte masks in comp. Cycles and EEVEE. First release on Dec 6, 2026.",
+    "url": "https://github.com/danilodelucio/Blender_Pref_Pass",
+    "tags": [
+      "blender-addon",
+      "compositing",
+      "render-passes",
+      "vfx"
+    ],
+    "source": {
+      "label": "GitHub — topic « compositing » (nouveaux dépôts, release v0.1.0 du 6 déc.)",
+      "label_en": "GitHub — “compositing” topic (new repos, v0.1.0 release, Dec 6)",
+      "url": "https://github.com/topics/compositing"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "WeatherKit 0.8.2 (bêta publique)",
+    "name_en": "WeatherKit 0.8.2 (public beta)",
+    "summary": "Add-on Blender libre (GPL) qui ajoute une usure modifiable aux matériaux Principled existants : type de matériau, environnement, curseur d'âge, pile de calques, masques de placement et outils géométriques, en shader nodes et Geometry Nodes, hors ligne. Bêta 0.8.2 du 3 déc. 2026.",
+    "summary_en": "Free (GPL) Blender add-on that adds editable weathering to existing Principled materials: material type, environment, Age slider, layer stack, placement masks and geometry tools, built on shader nodes and Geometry Nodes, offline. 0.8.2 beta from Dec 3, 2026.",
+    "url": "https://github.com/LucasQ520/WeatherKit",
+    "tags": [
+      "blender-addon",
+      "textures",
+      "materials",
+      "geometry-nodes"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon (nouveaux dépôts)",
+      "label_en": "GitHub — blender-addon topic (new repos)",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "Crosshatch 0.1.1",
+    "name_en": "Crosshatch 0.1.1",
+    "summary": "Extension Blender libre qui transforme un rendu en gravure à la plume en post-process à partir des passes : hachures projetées, pointillés, contours de silhouette et de plis, aperçu GPU en direct, animations et EXR multicouches. Cycles et EEVEE. v0.1.1 du 5 déc. 2026.",
+    "summary_en": "Free, open-source Blender extension that turns a render into a pen-and-ink engraving as a post-process from its passes: projected hatching, stippling, silhouette and crease outlines, live GPU preview, animations and multilayer EXR. Cycles and EEVEE. v0.1.1 from Dec 5, 2026.",
+    "url": "https://extensions.blender.org/add-ons/crosshatch/",
+    "tags": [
+      "blender-addon",
+      "compositing",
+      "npr",
+      "render-passes"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés, piste « à revoir » du 6 déc.)",
+      "label_en": "Web — extensions.blender.org (new, Dec 6 “to review” lead)",
+      "url": "https://extensions.blender.org/add-ons/crosshatch/"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "Simpler 1.79.3",
+    "name_en": "Simpler 1.79.3",
+    "summary": "Application Windows libre (GPL) qui place Blender et Cycles derrière une interface simplifiée pour des images photoréalistes d'archi, intérieur et paysage (ciel, météo, scatter, bibliothèque). La 1.79.3 du 4 déc. 2026 importe les .skp SketchUp et ajoute un rendu final Express.",
+    "summary_en": "Free (GPL) Windows app that puts Blender and Cycles behind a simpler interface for photoreal archviz, interior and landscape stills (sky, weather, scatter, library). Version 1.79.3 from Dec 4, 2026 imports SketchUp .skp files and adds an Express final render.",
+    "url": "https://github.com/lucarodolfi1970/Simpler",
+    "tags": [
+      "rendering",
+      "cycles",
+      "archviz",
+      "open-source"
+    ],
+    "source": {
+      "label": "BlenderNation — « Simpler: a free, open-source rendering app built on Blender and Cycles » (6 déc.)",
+      "label_en": "BlenderNation — “Simpler: a free, open-source rendering app built on Blender and Cycles” (Dec 6)",
+      "url": "https://www.blendernation.com/2026/12/06/simpler-a-free-open-source-rendering-app-built-on-blender-and-cycles/"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "lodsmith 0.1.0",
+    "name_en": "lodsmith 0.1.0",
+    "summary": "Add-on Blender libre (Apache-2.0) qui génère localement des props low-poly pour jeux indé à partir de recettes JSON : 136 recettes en 18 sets, pièces nommées, budget de triangles connu, export GLB, sans API cloud. Première version le 2 déc., présentée le 6 déc. 2026.",
+    "summary_en": "Free (Apache-2.0) Blender add-on that builds low-poly indie game props locally from JSON recipes: 136 recipes in 18 sets, named parts, known triangle budgets, GLB export, no cloud API. First release on Dec 2, featured Dec 6, 2026.",
+    "url": "https://github.com/saengha/lodsmith",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "procedural",
+      "game-assets"
+    ],
+    "source": {
+      "label": "BlenderNation — « lodsmith: local low-poly game props from JSON recipes » (6 déc.)",
+      "label_en": "BlenderNation — “lodsmith: local low-poly game props from JSON recipes” (Dec 6)",
+      "url": "https://www.blendernation.com/2026/12/06/lodsmith-local-low-poly-game-props-from-json-recipes/"
+    }
+  },
+  {
     "date": "2026-12-06",
     "name": "B-PASS 0.1.2",
     "name_en": "B-PASS 0.1.2",

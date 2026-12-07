@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pref Pass 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-pref-pass-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-pref-pass-0-1-0</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL) Blender add-on for compositing: one checkbox in the View Layer passes adds a Pref (rest position) pass that sticks to the surface through animation and deformation, ideal for P Matte masks in comp. Cycles and EEVEE. First release on Dec 6, 2026.</description>
+      <category>blender-addon</category>
+      <category>compositing</category>
+      <category>render-passes</category>
+      <category>vfx</category>
+    </item>
+    <item>
+      <title>WeatherKit 0.8.2 (public beta)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-weatherkit-0-8-2-beta-publique</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-weatherkit-0-8-2-beta-publique</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL) Blender add-on that adds editable weathering to existing Principled materials: material type, environment, Age slider, layer stack, placement masks and geometry tools, built on shader nodes and Geometry Nodes, offline. 0.8.2 beta from Dec 3, 2026.</description>
+      <category>blender-addon</category>
+      <category>textures</category>
+      <category>materials</category>
+      <category>geometry-nodes</category>
+    </item>
+    <item>
+      <title>Crosshatch 0.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-crosshatch-0-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-crosshatch-0-1-1</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free, open-source Blender extension that turns a render into a pen-and-ink engraving as a post-process from its passes: projected hatching, stippling, silhouette and crease outlines, live GPU preview, animations and multilayer EXR. Cycles and EEVEE. v0.1.1 from Dec 5, 2026.</description>
+      <category>blender-addon</category>
+      <category>compositing</category>
+      <category>npr</category>
+      <category>render-passes</category>
+    </item>
+    <item>
+      <title>Simpler 1.79.3</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-simpler-1-79-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-simpler-1-79-3</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL) Windows app that puts Blender and Cycles behind a simpler interface for photoreal archviz, interior and landscape stills (sky, weather, scatter, library). Version 1.79.3 from Dec 4, 2026 imports SketchUp .skp files and adds an Express final render.</description>
+      <category>rendering</category>
+      <category>cycles</category>
+      <category>archviz</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>lodsmith 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-lodsmith-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-lodsmith-0-1-0</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (Apache-2.0) Blender add-on that builds low-poly indie game props locally from JSON recipes: 136 recipes in 18 sets, named parts, known triangle budgets, GLB export, no cloud API. First release on Dec 2, featured Dec 6, 2026.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>procedural</category>
+      <category>game-assets</category>
+    </item>
     <item>
       <title>B-PASS 0.1.2</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-b-pass-0-1-2</link>
@@ -980,52 +1035,6 @@
       <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
       <description>Kanvaz 9.8.4 (10 Nov 2026): MIT infinite-canvas reference board for 3D/VFX artists, fully offline: 3D models, images, GIFs, video, audio and annotations. This release moves to Electron 45 and updates dependencies.</description>
       <category>pipeline</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>Wanderer CAD 2.96.122</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-09-wanderer-cad-2-96-122</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-09-wanderer-cad-2-96-122</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Wanderer CAD 2.96.122 (9 Nov 2026): GPL add-on bringing a CAD-style workflow to Blender (command line, snaps, dimensions, layers) and adding Rhino-style SubD modeling: box, loft, sweep, revolve, creases and edit tools.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>Intelligent UV Mapping 0.36.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-09-intelligent-uv-mapping-0-36-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-09-intelligent-uv-mapping-0-36-0</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Intelligent UV Mapping 0.36.0 (8 Nov 2026): GPL add-on for automatic UV unwrapping — curvature-driven seams, island merging, even texel density. New release adds topological seam completion and a Blender-only edition.</description>
-      <category>blender-addon</category>
-      <category>uv</category>
-    </item>
-    <item>
-      <title>Sculptools: Layers 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-09-sculptools-layers-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-09-sculptools-layers-1-0-0</guid>
-      <pubDate>Mon, 09 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sculptools: Layers 1.0.0 (published 1 Nov 2026): GPL extension adding non-destructive sculpt layers to Blender — per-layer opacity, Morph Brush, mirroring, Multires support and baking to shape keys.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>OpenBillow 0.5.4</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-08-openbillow-0-5-4</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-08-openbillow-0-5-4</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>OpenBillow 0.5.4 (8 Nov 2026): GPL GPU smoke, fire and liquid sim add-on (NVIDIA Warp) for Blender 4.5+ — OpenVDB cache, FLIP/APIC with spray/foam/bubbles, and built-in starter presets.</description>
-      <category>blender-addon</category>
-      <category>sim</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>Comp 0.2.0 beta</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-08-comp-0-2-0-beta</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-08-comp-0-2-0-beta</guid>
-      <pubDate>Sun, 08 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Comp 0.2.0 beta (7 Nov 2026): free node-based compositor (Windows, macOS, Linux) — 3D projections from an FBX/Alembic camera, local AI keying (CCkey, AutoMatte) and nine 3DE lens models.</description>
-      <category>compositing</category>
       <category>vfx</category>
     </item>
   </channel>
