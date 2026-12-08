@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-08",
+    "name": "SkySplat 0.5.3",
+    "name_en": "SkySplat 0.5.3",
+    "summary": "Add-on Blender libre (MIT) qui transforme vidéos et photos en gaussian splats (COLMAP + Brush) : le pipeline passe dans un éditeur de nœuds, et le nœud Load Splat de la 0.5.3 charge le splat comme objet natif de Blender 5.3. Repéré le 7 déc. 2026.",
+    "summary_en": "Free (MIT) Blender add-on that turns videos and photos into gaussian splats (COLMAP + Brush): the pipeline moves into a node editor, and 0.5.3's Load Splat node brings the splat in as a native Blender 5.3 object. Spotted on Dec 7, 2026.",
+    "url": "https://github.com/kyjohnso/skysplat_blender",
+    "tags": [
+      "blender-addon",
+      "gaussian-splatting",
+      "photogrammetry",
+      "nodes"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields (article du 7 déc. 2026)",
+      "label_en": "Web — Radiance Fields (Dec 7, 2026 article)",
+      "url": "https://radiancefields.com/skysplat-rebuilds-its-blender-splat-pipeline-as-nodes"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Sculpt Guides 1.7.0",
+    "name_en": "Sculpt Guides 1.7.0",
+    "summary": "Add-on Blender libre (GPL-3.0) qui dessine des repères par-dessus la vue 3D pour garder ses proportions en sculpt : divisions en parts égales, cercles et lignes, volumes type méthode Loomis, en calques. Rien n’est ajouté à la scène. Version 1.7.0 le 8 déc. 2026.",
+    "summary_en": "Free (GPL-3.0) Blender add-on that draws guides over the 3D view to keep proportions while sculpting: equal divisions, circles and lines, Loomis-style volumes, stacked as layers. Nothing is added to the scene. Version 1.7.0 on Dec 8, 2026.",
+    "url": "https://github.com/JordanAtDown/proportion-guide",
+    "tags": [
+      "blender-addon",
+      "sculpting"
+    ],
+    "source": {
+      "label": "Blender Artists — « Sculpt Guides Addon » (Released Add-ons, tag free, 7 déc.)",
+      "label_en": "Blender Artists — “Sculpt Guides Addon” (Released Add-ons, free tag, Dec 7)",
+      "url": "https://blenderartists.org/t/sculpt-guides-addon/1659791"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Scatterer 1.6.0",
+    "name_en": "Scatterer 1.6.0",
+    "summary": "Add-on Blender libre (MIT) pour peindre rochers, herbes ou arbres sur n’importe quelle surface au pinceau circulaire, avec densité, espacement et taille réglables après coup (Geometry Nodes), plus une bibliothèque perso de modèles. Version 1.6.0 le 5 déc. 2026.",
+    "summary_en": "Free (MIT) Blender add-on to paint rocks, grass or trees onto any surface with a circle brush, with density, spacing and size still editable afterwards (Geometry Nodes), plus a personal model library. Version 1.6.0 on Dec 5, 2026.",
+    "url": "https://github.com/mrquirkaura1/scatterer",
+    "tags": [
+      "blender-addon",
+      "geometry-nodes",
+      "scattering",
+      "procedural"
+    ],
+    "source": {
+      "label": "GitHub — topic « blender-addon » (nouveaux dépôts, 5 déc.)",
+      "label_en": "GitHub — “blender-addon” topic (new repos, Dec 5)",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Union Modifiers (Array Union / Mirror Union)",
+    "name_en": "Union Modifiers (Array Union / Mirror Union)",
+    "summary": "Add-on Blender libre (MIT) : des équivalents des modificateurs Array et Mirror qui fusionnent les copies en un seul maillage fermé et manifold via l’union booléenne Manifold, en restant non destructifs. Utile pour l’impression 3D et les booléens. Publié le 5 déc. 2026.",
+    "summary_en": "Free (MIT) Blender add-on: Array and Mirror modifier equivalents that fuse the copies into a single closed, manifold mesh through a Manifold Boolean union, while staying non-destructive. Handy for 3D printing and Booleans. Published Dec 5, 2026.",
+    "url": "https://github.com/ultradr3mer/UnionModifiers",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "boolean",
+      "geometry-nodes"
+    ],
+    "source": {
+      "label": "GitHub — topic « blender-addon » (nouveaux dépôts, 5 déc.)",
+      "label_en": "GitHub — “blender-addon” topic (new repos, Dec 5)",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "vk_gaussian_splatting (NVIDIA)",
+    "name_en": "vk_gaussian_splatting (NVIDIA)",
+    "summary": "Visionneuse libre (Apache-2.0) de gaussian splats 3DGS en Vulkan par NVIDIA : compare rasterisation, ray tracing et rendu hybride en temps réel, et sert aussi de viewer au quotidien (glisser un .ply). Windows et Linux. Mis en avant le 8 déc. 2026.",
+    "summary_en": "Free (Apache-2.0) Vulkan viewer for 3DGS gaussian splats by NVIDIA: compares rasterization, ray tracing and hybrid rendering in real time, and doubles as an everyday viewer (drag in a .ply). Windows and Linux. Highlighted on Dec 8, 2026.",
+    "url": "https://github.com/nvpro-samples/vk_gaussian_splatting",
+    "tags": [
+      "gaussian-splatting",
+      "viewer",
+      "vulkan",
+      "rendering"
+    ],
+    "source": {
+      "label": "X — @dextune (post du 8 déc. 2026)",
+      "label_en": "X — @dextune (Dec 8, 2026 post)",
+      "url": "https://x.com/dextune/status/2130112626671919380"
+    }
+  },
+  {
     "date": "2026-12-07",
     "name": "Pref Pass 0.1.0",
     "name_en": "Pref Pass 0.1.0",

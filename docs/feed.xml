@@ -5,8 +5,61 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SkySplat 0.5.3</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-08-skysplat-0-5-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-08-skysplat-0-5-3</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (MIT) qui transforme vidéos et photos en gaussian splats (COLMAP + Brush) : le pipeline passe dans un éditeur de nœuds, et le nœud Load Splat de la 0.5.3 charge le splat comme objet natif de Blender 5.3. Repéré le 7 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>gaussian-splatting</category>
+      <category>photogrammetry</category>
+      <category>nodes</category>
+    </item>
+    <item>
+      <title>Sculpt Guides 1.7.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-08-sculpt-guides-1-7-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-08-sculpt-guides-1-7-0</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (GPL-3.0) qui dessine des repères par-dessus la vue 3D pour garder ses proportions en sculpt : divisions en parts égales, cercles et lignes, volumes type méthode Loomis, en calques. Rien n’est ajouté à la scène. Version 1.7.0 le 8 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>sculpting</category>
+    </item>
+    <item>
+      <title>Scatterer 1.6.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-08-scatterer-1-6-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-08-scatterer-1-6-0</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (MIT) pour peindre rochers, herbes ou arbres sur n’importe quelle surface au pinceau circulaire, avec densité, espacement et taille réglables après coup (Geometry Nodes), plus une bibliothèque perso de modèles. Version 1.6.0 le 5 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>geometry-nodes</category>
+      <category>scattering</category>
+      <category>procedural</category>
+    </item>
+    <item>
+      <title>Union Modifiers (Array Union / Mirror Union)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-08-union-modifiers-array-union-mirror-union</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-08-union-modifiers-array-union-mirror-union</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (MIT) : des équivalents des modificateurs Array et Mirror qui fusionnent les copies en un seul maillage fermé et manifold via l’union booléenne Manifold, en restant non destructifs. Utile pour l’impression 3D et les booléens. Publié le 5 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>boolean</category>
+      <category>geometry-nodes</category>
+    </item>
+    <item>
+      <title>vk_gaussian_splatting (NVIDIA)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-08-vk-gaussian-splatting-nvidia</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-08-vk-gaussian-splatting-nvidia</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Visionneuse libre (Apache-2.0) de gaussian splats 3DGS en Vulkan par NVIDIA : compare rasterisation, ray tracing et rendu hybride en temps réel, et sert aussi de viewer au quotidien (glisser un .ply). Windows et Linux. Mis en avant le 8 déc. 2026.</description>
+      <category>gaussian-splatting</category>
+      <category>viewer</category>
+      <category>vulkan</category>
+      <category>rendering</category>
+    </item>
     <item>
       <title>Pref Pass 0.1.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-07-pref-pass-0-1-0</link>
@@ -990,52 +1043,6 @@
       <description>Blender2UE Mesh Bridge 1.0.0 (11 nov. 2026) : add-on GPL qui envoie une scène Blender vers Unreal 5.6–5.8 avec positions, rotations et échelles exactes, soit par copier-coller, soit par export FBX + script de placement automatique avec un matériau par mesh.</description>
       <category>blender-addon</category>
       <category>pipeline</category>
-    </item>
-    <item>
-      <title>Sundari 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-11-sundari-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-11-sundari-0-1-0</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sundari 0.1.0 (10 nov. 2026) : path tracer spectral et atelier de look-dev pour Mac Apple Silicon, gratuit mais pas open source : OpenUSD, MaterialX, OpenPBR, dispersion et live-link Blender. Première preuve de concept publique.</description>
-      <category>vfx</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Narwhal 3D 0.4.12</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-10-narwhal-3d-0-4-12</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-10-narwhal-3d-0-4-12</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Narwhal 3D 0.4.12 (9 nov. 2026) : CAO NURBS libre (GPL) pilotée par commandes, pour courbes précises, surfaces lisses et solides en quatre vues. Cette version ajoute TracePicture (détourage d’une image en courbes) aux paquets Linux et Windows.</description>
-      <category>modeling</category>
-      <category>cad</category>
-    </item>
-    <item>
-      <title>Max Spline Tools 1.5.2</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-10-max-spline-tools-1-5-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-10-max-spline-tools-1-5-2</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Max Spline Tools 1.5.2 (4 nov. 2026) : extension GPL qui apporte à Blender le workflow « editable spline » de 3ds Max : dessin Bézier avec accrochage, extrude, outline, congé et chanfrein interactifs, booléens de splines et primitives paramétriques.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>Texture Relinker 0.1.2</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-10-texture-relinker-0-1-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-10-texture-relinker-0-1-2</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Texture Relinker 0.1.2 (6 nov. 2026) : extension GPL qui retrouve les textures manquantes (roses) d’un .blend même renommées ou converties, en notant la ressemblance des noms de fichiers ; on vérifie chaque correspondance avant de relinker.</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Kanvaz 9.8.4</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-10-kanvaz-9-8-4</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-10-kanvaz-9-8-4</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Kanvaz 9.8.4 (10 nov. 2026) : planche de références MIT sur canevas infini pour artistes 3D/VFX, hors ligne : modèles 3D, images, GIF, vidéo, audio et annotations. Cette version passe à Electron 45 et met à jour ses dépendances.</description>
-      <category>pipeline</category>
-      <category>vfx</category>
     </item>
   </channel>
 </rss>

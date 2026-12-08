@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-08 | SkySplat 0.5.3 | blender-addon, gaussian-splatting, photogrammetry, nodes | https://github.com/kyjohnso/skysplat_blender | https://olanlive.github.io/revue-oss-3d/#2026-12-08-skysplat-0-5-3 |
+| 2026-12-08 | Sculpt Guides 1.7.0 | blender-addon, sculpting | https://github.com/JordanAtDown/proportion-guide | https://olanlive.github.io/revue-oss-3d/#2026-12-08-sculpt-guides-1-7-0 |
+| 2026-12-08 | Scatterer 1.6.0 | blender-addon, geometry-nodes, scattering, procedural | https://github.com/mrquirkaura1/scatterer | https://olanlive.github.io/revue-oss-3d/#2026-12-08-scatterer-1-6-0 |
+| 2026-12-08 | Union Modifiers (Array Union / Mirror Union) | blender-addon, modeling, boolean, geometry-nodes | https://github.com/ultradr3mer/UnionModifiers | https://olanlive.github.io/revue-oss-3d/#2026-12-08-union-modifiers-array-union-mirror-union |
+| 2026-12-08 | vk_gaussian_splatting (NVIDIA) | gaussian-splatting, viewer, vulkan, rendering | https://github.com/nvpro-samples/vk_gaussian_splatting | https://olanlive.github.io/revue-oss-3d/#2026-12-08-vk-gaussian-splatting-nvidia |
 | 2026-12-07 | Pref Pass 0.1.0 | blender-addon, compositing, render-passes, vfx | https://github.com/danilodelucio/Blender_Pref_Pass | https://olanlive.github.io/revue-oss-3d/#2026-12-07-pref-pass-0-1-0 |
 | 2026-12-07 | WeatherKit 0.8.2 (bêta publique) | blender-addon, textures, materials, geometry-nodes | https://github.com/LucasQ520/WeatherKit | https://olanlive.github.io/revue-oss-3d/#2026-12-07-weatherkit-0-8-2-beta-publique |
 | 2026-12-07 | Crosshatch 0.1.1 | blender-addon, compositing, npr, render-passes | https://extensions.blender.org/add-ons/crosshatch/ | https://olanlive.github.io/revue-oss-3d/#2026-12-07-crosshatch-0-1-1 |
