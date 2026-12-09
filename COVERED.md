@@ -7,6 +7,12 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-09 | Witness Solver 1.0.1 | blender-addon, vfx, tracking | https://extensions.blender.org/add-ons/witness-solver/ | https://olanlive.github.io/revue-oss-3d/#2026-12-09-witness-solver-1-0-1 |
+| 2026-12-09 | WindowGen Lite 1.0.0 | blender-addon, geometry-nodes, modeling, architecture | https://extensions.blender.org/add-ons/windowgen-lite/ | https://olanlive.github.io/revue-oss-3d/#2026-12-09-windowgen-lite-1-0-0 |
+| 2026-12-09 | Bento UV (bêta ouverte) | uv, blender-addon, texturing | https://alexagc.dev/ | https://olanlive.github.io/revue-oss-3d/#2026-12-09-bento-uv-beta-ouverte |
+| 2026-12-09 | Click Joints 0.1.6 | blender-addon, modeling, 3d-printing | https://extensions.blender.org/add-ons/click-joints/ | https://olanlive.github.io/revue-oss-3d/#2026-12-09-click-joints-0-1-6 |
+| 2026-12-09 | Stencil Widget 2.2.0 | blender-addon, texturing, painting | https://github.com/Spirou4D/stencil_widget | https://olanlive.github.io/revue-oss-3d/#2026-12-09-stencil-widget-2-2-0 |
+| 2026-12-09 | 3D-Tiles-RendererJS-3DGS-Plugin 0.3.1 | gaussian-splatting, web, threejs | https://github.com/WilliamLiu-1997/3D-Tiles-RendererJS-3DGS-Plugin | https://olanlive.github.io/revue-oss-3d/#2026-12-09-3d-tiles-rendererjs-3dgs-plugin-0-3-1 |
 | 2026-12-08 | SkySplat 0.5.3 | blender-addon, gaussian-splatting, photogrammetry, nodes | https://github.com/kyjohnso/skysplat_blender | https://olanlive.github.io/revue-oss-3d/#2026-12-08-skysplat-0-5-3 |
 | 2026-12-08 | Sculpt Guides 1.7.0 | blender-addon, sculpting | https://github.com/JordanAtDown/proportion-guide | https://olanlive.github.io/revue-oss-3d/#2026-12-08-sculpt-guides-1-7-0 |
 | 2026-12-08 | Scatterer 1.6.0 | blender-addon, geometry-nodes, scattering, procedural | https://github.com/mrquirkaura1/scatterer | https://olanlive.github.io/revue-oss-3d/#2026-12-08-scatterer-1-6-0 |

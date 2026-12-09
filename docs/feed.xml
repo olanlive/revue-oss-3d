@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Witness Solver 1.0.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-witness-solver-1-0-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-witness-solver-1-0-1</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (GPL-3.0) de tracking multi-caméras : il reconstruit la trajectoire 3D d’un point suivi dans plusieurs vues synchronisées, et la position/rotation d’un accessoire (Rigid Body) pour y accrocher un objet CG. Version 1.0.1 le 3 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>vfx</category>
+      <category>tracking</category>
+    </item>
+    <item>
+      <title>WindowGen Lite 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-windowgen-lite-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-windowgen-lite-1-0-0</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (GPL-3.0) qui génère en Geometry Nodes des fenêtres PVC à battant au vrai profil 70 mm : ouverture animable, pose dans une face de mur avec découpe, UV procéduraux automatiques. Sortie le 23 nov. 2026, vu le 9 déc.</description>
+      <category>blender-addon</category>
+      <category>geometry-nodes</category>
+      <category>modeling</category>
+      <category>architecture</category>
+    </item>
+    <item>
+      <title>Bento UV (bêta ouverte)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-bento-uv-beta-ouverte</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-bento-uv-beta-ouverte</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Dépliage et packing UV sur GPU pour maillages très lourds (scans, Nanite, testé jusqu’à 20 M tris), avec pont Blender en un clic. Gratuit en bêta sous Windows, mais pas open source. Annoncé le 8 déc. 2026.</description>
+      <category>uv</category>
+      <category>blender-addon</category>
+      <category>texturing</category>
+    </item>
+    <item>
+      <title>Click Joints 0.1.6</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-click-joints-0-1-6</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-click-joints-0-1-6</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender libre (GPL-3.0) qui découpe des rotules imprimables dans une figurine là où on clique, en deux pièces étanches, avec l’angle de flexion mesuré. Depuis la 0.1.4, la rotule se cale au milieu du membre ; 0.1.6 le 8 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>3d-printing</category>
+    </item>
+    <item>
+      <title>Stencil Widget 2.2.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-stencil-widget-2-2-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-stencil-widget-2-2-0</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender gratuit de pochoirs texture/masque pour la peinture de textures, le sculpt et le vertex paint, remis à jour pour Blender 5.0+. La 2.2.0 (2 déc. 2026) permet de changer les raccourcis des trois modes.</description>
+      <category>blender-addon</category>
+      <category>texturing</category>
+      <category>painting</category>
+    </item>
+    <item>
+      <title>3D-Tiles-RendererJS-3DGS-Plugin 0.3.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-3d-tiles-rendererjs-3dgs-plugin-0-3-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-3d-tiles-rendererjs-3dgs-plugin-0-3-1</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Plugin libre (Apache-2.0) qui diffuse des tuiles de gaussian splats (glTF/GLB, SPZ compressé) dans Three.js via 3d-tiles-renderer, en WebGPU ou WebGL2, avec coordonnées SIG/ECEF et fondus. Repéré le 8 déc. 2026.</description>
+      <category>gaussian-splatting</category>
+      <category>web</category>
+      <category>threejs</category>
+    </item>
     <item>
       <title>SkySplat 0.5.3</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-08-skysplat-0-5-3</link>
@@ -985,64 +1046,6 @@
       <category>blender-addon</category>
       <category>modeling</category>
       <category>texturing</category>
-    </item>
-    <item>
-      <title>Smart Tris to Quads 4.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-12-smart-tris-to-quads-4-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-12-smart-tris-to-quads-4-1-0</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Smart Tris to Quads 4.1.0 (11 nov. 2026) : un Alt+J plus malin pour les meshes triangulés (STL de CAO) : les quads suivent la vraie grille de la surface, traversent les biseaux, et un mode Full Quad ne laisse que des quads sans bouger les sommets d’origine.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>cad-retopo</category>
-    </item>
-    <item>
-      <title>Version Notes 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-12-version-notes-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-12-version-notes-0-1-0</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Version Notes 0.1.0 (5 nov. 2026) : extension GPL qui ajoute une note (et l’auteur) à chaque sauvegarde incrémentale, via « Save As » ou « Save Incremental With Note », regroupées dans un fichier texte à côté des .blend pour savoir ce qui a changé.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Sculpt Join 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-11-sculpt-join-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-11-sculpt-join-0-1-0</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sculpt Join 0.1.0 (10 nov. 2026) : extension GPL qui fusionne temporairement les meshes visibles (corps, vêtements, accessoires) pour les sculpter comme une seule pièce, puis renvoie les nouvelles positions dans chaque original, modificateurs et Multires intacts.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>Tessera – Mosaic &amp; Tile Studio 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-11-tessera-mosaic-tile-studio-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-11-tessera-mosaic-tile-studio-1-0-0</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Tessera 1.0.0 (9 nov. 2026) : studio Geometry Nodes GPL de mosaïques et carrelages, 94 styles (romain, byzantin, zellige, azulejos, terrazzo…), matériau céramique en couches, éclats et carreaux manquants réglables en direct.</description>
-      <category>blender-addon</category>
-      <category>geometry-nodes</category>
-      <category>texturing</category>
-    </item>
-    <item>
-      <title>matte</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-11-matte</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-11-matte</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>matte (publié le 10 nov. 2026) : compositeur nodal MIT qui tourne dans le navigateur sur GPU : keying chroma avec suppression de spill, light wrap, étalonnage, keyframes, scopes et export du plan, sans rien installer.</description>
-      <category>compositing</category>
-      <category>vfx</category>
-      <category>web</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Blender2UE Mesh Bridge 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-11-blender2ue-mesh-bridge-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-11-blender2ue-mesh-bridge-1-0-0</guid>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Blender2UE Mesh Bridge 1.0.0 (11 nov. 2026) : add-on GPL qui envoie une scène Blender vers Unreal 5.6–5.8 avec positions, rotations et échelles exactes, soit par copier-coller, soit par export FBX + script de placement automatique avec un matériau par mesh.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
     </item>
   </channel>
 </rss>
