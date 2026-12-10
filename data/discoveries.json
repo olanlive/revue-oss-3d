@@ -1,5 +1,95 @@
 [
   {
+    "date": "2026-12-10",
+    "name": "Intelligent UV 1.0.0",
+    "name_en": "Intelligent UV 1.0.0",
+    "summary": "Add-on Blender libre (GPL-3.0) de dépliage UV automatique : coutures selon la courbure, regroupement par formes, densité de texels globale, UDIM et pont vers RizomUV. Première version stable 1.0.0 le 7 déc. 2026.",
+    "summary_en": "Free (GPL-3.0) Blender add-on for automatic UV unwrapping: curvature-based seams, shape clustering, global texel density, UDIM and a RizomUV bridge. First stable release 1.0.0 on Dec 7, 2026.",
+    "url": "https://extensions.blender.org/add-ons/intelligent-uv/",
+    "tags": [
+      "blender-addon",
+      "uv",
+      "texturing"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Normal Align 1.2.6",
+    "name_en": "Normal Align 1.2.6",
+    "summary": "Add-on Blender libre (GPL-3.0) pour glisser un objet d’une surface à l’autre en l’alignant en direct sur la normale : pratique pour placer des détails ou habiller une scène. Publié le 5 déc. 2026, version 1.2.6 le 7 déc.",
+    "summary_en": "Free (GPL-3.0) Blender add-on to drag an object across surfaces while it aligns live to the surface normal: handy for placing details or dressing a scene. Published Dec 5, 2026, version 1.2.6 on Dec 7.",
+    "url": "https://extensions.blender.org/add-ons/normal-align/",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "layout"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "yw-look 0.5.1",
+    "name_en": "yw-look 0.5.1",
+    "summary": "Visionneuse 3D gratuite (non open source, Windows) pour contrôler un FBX, glTF ou USD sans ouvrir de DCC : hiérarchie, UV, matériaux, textures manquantes, normales, variantes USD. Version 0.5.1 le 9 déc. 2026.",
+    "summary_en": "Free (not open source, Windows) 3D viewer to check an FBX, glTF or USD file without opening a DCC: hierarchy, UVs, materials, missing textures, normals, USD variants. Version 0.5.1 on Dec 9, 2026.",
+    "url": "https://github.com/yohawing/yw-look",
+    "tags": [
+      "pipeline",
+      "viewer",
+      "usd"
+    ],
+    "source": {
+      "label": "Web — ModelingTechNote, « yw-look » (10 déc.)",
+      "label_en": "Web — ModelingTechNote, “yw-look” (Dec 10)",
+      "url": "https://modelingtechnote.com/2026/12/10/yw-look/"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "MEMO (A Mesh for Every Moment)",
+    "name_en": "MEMO (A Mesh for Every Moment)",
+    "summary": "Code de recherche libre (Apache-2.0) qui reconstruit une scène dynamique filmée sous plusieurs angles en gaussian splatting et en extrait un maillage étanche à chaque image. Lourd : GPU NVIDIA de 40 Go conseillé. Repéré le 10 déc. 2026.",
+    "summary_en": "Free (Apache-2.0) research code that rebuilds a dynamic scene filmed from several views with Gaussian splatting and extracts a watertight mesh at every frame. Heavy: a 40 GB NVIDIA GPU is recommended. Spotted on Dec 10, 2026.",
+    "url": "https://github.com/royorel/MEMO",
+    "tags": [
+      "gaussian-splatting",
+      "reconstruction",
+      "mesh"
+    ],
+    "source": {
+      "label": "X — @dextune (10 déc. 2026)",
+      "label_en": "X — @dextune (Dec 10, 2026)",
+      "url": "https://x.com/dextune/status/2130928000485257429"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "splat-viewer (MicroPasts)",
+    "name_en": "splat-viewer (MicroPasts)",
+    "summary": "Visionneuse web libre (MIT, React) de gaussian splats pensée pour le patrimoine et l’archéologie : échelle physique, métadonnées de capture, vues partagées par lien et export PNG. Repérée le 10 déc. 2026.",
+    "summary_en": "Free (MIT, React) web viewer for Gaussian splats built for heritage and archaeology: physical scale, capture metadata, views shared by link and PNG export. Spotted on Dec 10, 2026.",
+    "url": "https://github.com/MicroPasts/splat-viewer",
+    "tags": [
+      "gaussian-splatting",
+      "viewer",
+      "web"
+    ],
+    "source": {
+      "label": "X — @dextune (10 déc. 2026)",
+      "label_en": "X — @dextune (Dec 10, 2026)",
+      "url": "https://x.com/dextune/status/2130943102571753592"
+    }
+  },
+  {
     "date": "2026-12-09",
     "name": "Witness Solver 1.0.1",
     "name_en": "Witness Solver 1.0.1",

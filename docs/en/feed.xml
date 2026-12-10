@@ -5,8 +5,58 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Intelligent UV 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-intelligent-uv-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-intelligent-uv-1-0-0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) Blender add-on for automatic UV unwrapping: curvature-based seams, shape clustering, global texel density, UDIM and a RizomUV bridge. First stable release 1.0.0 on Dec 7, 2026.</description>
+      <category>blender-addon</category>
+      <category>uv</category>
+      <category>texturing</category>
+    </item>
+    <item>
+      <title>Normal Align 1.2.6</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-normal-align-1-2-6</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-normal-align-1-2-6</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) Blender add-on to drag an object across surfaces while it aligns live to the surface normal: handy for placing details or dressing a scene. Published Dec 5, 2026, version 1.2.6 on Dec 7.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>layout</category>
+    </item>
+    <item>
+      <title>yw-look 0.5.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-yw-look-0-5-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-yw-look-0-5-1</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (not open source, Windows) 3D viewer to check an FBX, glTF or USD file without opening a DCC: hierarchy, UVs, materials, missing textures, normals, USD variants. Version 0.5.1 on Dec 9, 2026.</description>
+      <category>pipeline</category>
+      <category>viewer</category>
+      <category>usd</category>
+    </item>
+    <item>
+      <title>MEMO (A Mesh for Every Moment)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-memo-a-mesh-for-every-moment</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-memo-a-mesh-for-every-moment</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (Apache-2.0) research code that rebuilds a dynamic scene filmed from several views with Gaussian splatting and extracts a watertight mesh at every frame. Heavy: a 40 GB NVIDIA GPU is recommended. Spotted on Dec 10, 2026.</description>
+      <category>gaussian-splatting</category>
+      <category>reconstruction</category>
+      <category>mesh</category>
+    </item>
+    <item>
+      <title>splat-viewer (MicroPasts)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-splat-viewer-micropasts</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-splat-viewer-micropasts</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (MIT, React) web viewer for Gaussian splats built for heritage and archaeology: physical scale, capture metadata, views shared by link and PNG export. Spotted on Dec 10, 2026.</description>
+      <category>gaussian-splatting</category>
+      <category>viewer</category>
+      <category>web</category>
+    </item>
     <item>
       <title>Witness Solver 1.0.1</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-09-witness-solver-1-0-1</link>
@@ -996,55 +1046,6 @@
       <description>Texel Kit 1.0.1 (11 Nov 2026): a GPL Blender add-on to measure and unify texel density (object, faces or UV islands), with presets, an eyedropper, a heatmap and a reversible checker. For Blender 4.2 and later.</description>
       <category>blender-addon</category>
       <category>uv</category>
-      <category>texturing</category>
-    </item>
-    <item>
-      <title>LayerCake 1.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-18-layercake-1-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-18-layercake-1-1-1</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>LayerCake 1.1.1 (11 Nov 2026): a GPL add-on for Blender’s compositor that rebuilds the Combined image from render passes (Render Layers or multilayer EXR) in an editable node setup, with Cycles, EEVEE and Cryptomatte. For Blender 4.2–5.3.</description>
-      <category>compositing</category>
-      <category>blender</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>OpenReview 2.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-13-openreview-2-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-13-openreview-2-0-0</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>OpenReview 2.0.0 (4 Nov 2026): MIT-licensed VFX dailies viewer (sequences, EXR passes, plate/comp comparison, NaN checks) that moves to a native Rust engine, much faster for contact sheets and scrubbing.</description>
-      <category>vfx</category>
-      <category>pipeline</category>
-      <category>exr</category>
-    </item>
-    <item>
-      <title>Gaffer 1.7.7</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-13-gaffer-1-7-7</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-13-gaffer-1-7-7</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Gaffer 1.7.7 (12 Nov 2026): the open source (BSD) node-based app for VFX lookdev, lighting and automation adds a Collect mode to DeepMerge and compact columns in the Light Editor, after the paint tool and MCP interface of 1.7.5–1.7.6.</description>
-      <category>vfx</category>
-      <category>pipeline</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Mask Tools (Bookyakuno)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-13-mask-tools-bookyakuno</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-13-mask-tools-bookyakuno</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Mask Tools, a free Blender add-on by Bookyakuno, got an update (spotted 12 Nov 2026): sculpt masks saved as combinable vertex groups, cavity, convexity or AO masks, blur, contrast and curves, all in one Sculpt panel.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>BakeDown 1.6.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-12-bakedown-1-6-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-12-bakedown-1-6-0</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0100</pubDate>
-      <description>BakeDown 1.6.0 (11 Nov 2026): GPL Blender add-on that turns a heavy mesh (AI, scan, sculpt) into a light asset: simplification, baking the original's PBR textures, LODs and export to Unity, Unreal or glTF, with the original kept intact.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
       <category>texturing</category>
     </item>
   </channel>

@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-10 | Intelligent UV 1.0.0 | blender-addon, uv, texturing | https://extensions.blender.org/add-ons/intelligent-uv/ | https://olanlive.github.io/revue-oss-3d/#2026-12-10-intelligent-uv-1-0-0 |
+| 2026-12-10 | Normal Align 1.2.6 | blender-addon, modeling, layout | https://extensions.blender.org/add-ons/normal-align/ | https://olanlive.github.io/revue-oss-3d/#2026-12-10-normal-align-1-2-6 |
+| 2026-12-10 | yw-look 0.5.1 | pipeline, viewer, usd | https://github.com/yohawing/yw-look | https://olanlive.github.io/revue-oss-3d/#2026-12-10-yw-look-0-5-1 |
+| 2026-12-10 | MEMO (A Mesh for Every Moment) | gaussian-splatting, reconstruction, mesh | https://github.com/royorel/MEMO | https://olanlive.github.io/revue-oss-3d/#2026-12-10-memo-a-mesh-for-every-moment |
+| 2026-12-10 | splat-viewer (MicroPasts) | gaussian-splatting, viewer, web | https://github.com/MicroPasts/splat-viewer | https://olanlive.github.io/revue-oss-3d/#2026-12-10-splat-viewer-micropasts |
 | 2026-12-09 | Witness Solver 1.0.1 | blender-addon, vfx, tracking | https://extensions.blender.org/add-ons/witness-solver/ | https://olanlive.github.io/revue-oss-3d/#2026-12-09-witness-solver-1-0-1 |
 | 2026-12-09 | WindowGen Lite 1.0.0 | blender-addon, geometry-nodes, modeling, architecture | https://extensions.blender.org/add-ons/windowgen-lite/ | https://olanlive.github.io/revue-oss-3d/#2026-12-09-windowgen-lite-1-0-0 |
 | 2026-12-09 | Bento UV (bêta ouverte) | uv, blender-addon, texturing | https://alexagc.dev/ | https://olanlive.github.io/revue-oss-3d/#2026-12-09-bento-uv-beta-ouverte |
