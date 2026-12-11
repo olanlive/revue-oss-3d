@@ -5,8 +5,38 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Output Versioning System 0.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-output-versioning-system-0-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-output-versioning-system-0-1-1</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) Blender add-on that versions render outputs: Version Up/Down buttons on File Output nodes and the output path, plus a red warning before overwriting an existing version. Published on Blender Extensions on Dec 9, 2026.</description>
+      <category>blender-addon</category>
+      <category>compositing</category>
+      <category>pipeline</category>
+    </item>
+    <item>
+      <title>Escher Tiles 1.0.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-escher-tiles-1-0-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-escher-tiles-1-0-1</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) Blender add-on that covers a sphere with identical interlocking tiles in the style of M. C. Escher: five random styles, hand-drawn tiles in Edit Mode, seven symmetries. Published Dec 4, 2026, v1.0.1 on Dec 5.</description>
+      <category>blender-addon</category>
+      <category>modelisation</category>
+      <category>procedural</category>
+    </item>
+    <item>
+      <title>Nebula</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-nebula</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-nebula</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (MIT) tool for making Gaussian splats with Blender Geometry Nodes: a 5.3+ extension with viewport preview, PLY export and a library of node groups (Gaussian, Gaussian Line…). Latest updates on Dec 4, 2026.</description>
+      <category>gaussian-splatting</category>
+      <category>geometry-nodes</category>
+      <category>blender-addon</category>
+    </item>
     <item>
       <title>Intelligent UV 1.0.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-intelligent-uv-1-0-0</link>
@@ -1018,35 +1048,6 @@
       <description>Splat Repair 0.1.0 (16 Nov 2026): an Apache 2.0 Gaussian splat editor with a repair brush: paint over what should go and the surface is rebuilt (CPU Fast Fill, LaMa Deep Fill). Clone stamp, lasso, floater clean-up; PLY, SPLAT, SPZ.</description>
       <category>gaussian-splat</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>Harappa 1.2.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-harappa-1-2-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-harappa-1-2-1</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Harappa 1.2.1 (16 Nov 2026): a GPL Blender add-on that turns terrain into an anime-style meadow in EEVEE (painted grass, flowers, trees, cel-shaded sky). 1.2 adds ponds, streams, waterfalls, rocks and weather; 1.2.1 makes the water flow again.</description>
-      <category>blender-addon</category>
-      <category>geometry-nodes</category>
-      <category>procedural</category>
-    </item>
-    <item>
-      <title>SculptForge 0.13.7</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-18-sculptforge-0-13-7</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-18-sculptforge-0-13-7</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>SculptForge 0.13.7 (18 Nov 2026): a free GPL 3D sculpting app. The 0.13 series brings shadows and ambient occlusion to the PBR view; 0.13.7 adds circle and ellipse shapes for Mask, Select and Cut.</description>
-      <category>modeling</category>
-      <category>sculpt</category>
-    </item>
-    <item>
-      <title>Texel Kit 1.0.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-18-texel-kit-1-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-18-texel-kit-1-0-1</guid>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Texel Kit 1.0.1 (11 Nov 2026): a GPL Blender add-on to measure and unify texel density (object, faces or UV islands), with presets, an eyedropper, a heatmap and a reversible checker. For Blender 4.2 and later.</description>
-      <category>blender-addon</category>
-      <category>uv</category>
-      <category>texturing</category>
     </item>
   </channel>
 </rss>

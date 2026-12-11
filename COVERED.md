@@ -7,6 +7,9 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-11 | Output Versioning System 0.1.1 | blender-addon, compositing, pipeline | https://extensions.blender.org/add-ons/output-versioning-system/ | https://olanlive.github.io/revue-oss-3d/#2026-12-11-output-versioning-system-0-1-1 |
+| 2026-12-11 | Escher Tiles 1.0.1 | blender-addon, modelisation, procedural | https://extensions.blender.org/add-ons/escher-tiles/ | https://olanlive.github.io/revue-oss-3d/#2026-12-11-escher-tiles-1-0-1 |
+| 2026-12-11 | Nebula | gaussian-splatting, geometry-nodes, blender-addon | https://github.com/technobaboo/nebula | https://olanlive.github.io/revue-oss-3d/#2026-12-11-nebula |
 | 2026-12-10 | Intelligent UV 1.0.0 | blender-addon, uv, texturing | https://extensions.blender.org/add-ons/intelligent-uv/ | https://olanlive.github.io/revue-oss-3d/#2026-12-10-intelligent-uv-1-0-0 |
 | 2026-12-10 | Normal Align 1.2.6 | blender-addon, modeling, layout | https://extensions.blender.org/add-ons/normal-align/ | https://olanlive.github.io/revue-oss-3d/#2026-12-10-normal-align-1-2-6 |
 | 2026-12-10 | yw-look 0.5.1 | pipeline, viewer, usd | https://github.com/yohawing/yw-look | https://olanlive.github.io/revue-oss-3d/#2026-12-10-yw-look-0-5-1 |

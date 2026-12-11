@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-11",
+    "name": "Output Versioning System 0.1.1",
+    "name_en": "Output Versioning System 0.1.1",
+    "summary": "Add-on Blender libre (GPL-3.0) qui versionne les sorties de rendu : boutons Version Up/Down sur les nœuds File Output et le chemin de sortie, alerte rouge avant d’écraser une version existante. Publié sur Blender Extensions le 9 déc. 2026.",
+    "summary_en": "Free (GPL-3.0) Blender add-on that versions render outputs: Version Up/Down buttons on File Output nodes and the output path, plus a red warning before overwriting an existing version. Published on Blender Extensions on Dec 9, 2026.",
+    "url": "https://extensions.blender.org/add-ons/output-versioning-system/",
+    "tags": [
+      "blender-addon",
+      "compositing",
+      "pipeline"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "name": "Escher Tiles 1.0.1",
+    "name_en": "Escher Tiles 1.0.1",
+    "summary": "Add-on Blender libre (GPL-3.0) qui couvre une sphère de tuiles identiques et imbriquées façon M. C. Escher : cinq styles aléatoires, tuile dessinée à la main en Edit Mode, sept symétries. Publié le 4 déc. 2026, v1.0.1 le 5 déc.",
+    "summary_en": "Free (GPL-3.0) Blender add-on that covers a sphere with identical interlocking tiles in the style of M. C. Escher: five random styles, hand-drawn tiles in Edit Mode, seven symmetries. Published Dec 4, 2026, v1.0.1 on Dec 5.",
+    "url": "https://extensions.blender.org/add-ons/escher-tiles/",
+    "tags": [
+      "blender-addon",
+      "modelisation",
+      "procedural"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "name": "Nebula",
+    "name_en": "Nebula",
+    "summary": "Outil libre (MIT) pour créer des gaussian splats avec les Geometry Nodes de Blender : extension 5.3+ avec aperçu viewport, export PLY et bibliothèque de node groups (Gaussian, Gaussian Line…). Dernières mises à jour le 4 déc. 2026.",
+    "summary_en": "Free (MIT) tool for making Gaussian splats with Blender Geometry Nodes: a 5.3+ extension with viewport preview, PLY export and a library of node groups (Gaussian, Gaussian Line…). Latest updates on Dec 4, 2026.",
+    "url": "https://github.com/technobaboo/nebula",
+    "tags": [
+      "gaussian-splatting",
+      "geometry-nodes",
+      "blender-addon"
+    ],
+    "source": {
+      "label": "GitHub — recherche gaussian-splatting + blender",
+      "label_en": "GitHub — gaussian-splatting + blender search",
+      "url": "https://github.com/search?q=gaussian-splatting+blender&type=repositories&s=updated"
+    }
+  },
+  {
     "date": "2026-12-10",
     "name": "Intelligent UV 1.0.0",
     "name_en": "Intelligent UV 1.0.0",
