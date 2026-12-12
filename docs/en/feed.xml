@@ -5,8 +5,46 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HandOff 0.8.1 alpha</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-handoff-0-8-1-alpha</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-handoff-0-8-1-alpha</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) Blender add-on that extends the Compositor’s File Output node: on render it exports layered PSDs, SVGs, OCA files and .blend projects in one go. Announced on Dec 11, 2026 (v0.8.1 alpha).</description>
+      <category>blender-addon</category>
+      <category>compositing</category>
+      <category>pipeline</category>
+    </item>
+    <item>
+      <title>hullyeah 0.4.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-hullyeah-0-4-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-hullyeah-0-4-0</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (MIT/Apache-2.0) zero-dependency Rust tool that conditions scan or AI meshes (.glb, .obj, .stl): makes them watertight, decimates (QEM), builds UV atlases and LODs, bakes PBR and generates collision hulls. Spotted on Dec 11, 2026.</description>
+      <category>modelisation</category>
+      <category>uv</category>
+      <category>pipeline</category>
+    </item>
+    <item>
+      <title>BeamLab 1.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-beamlab-1-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-beamlab-1-1-0</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) Blender add-on for shaping light in Cycles: procedural profiles, gradients, gobos (images or videos) and presets. Version 1.1.0 from Dec 8, 2026 adds baking gobos to an image file.</description>
+      <category>blender-addon</category>
+      <category>lighting</category>
+    </item>
+    <item>
+      <title>CITY_PRO 2.5.4</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-city-pro-2-5-4</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-12-city-pro-2-5-4</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (GPL-3.0) Blender add-on that generates large procedural environments: terrain, curved roads, buildings, forests, distant mountains and a day-to-night animated sky, with an exclusion zone. Published on Blender Extensions on Dec 7, 2026.</description>
+      <category>blender-addon</category>
+      <category>procedural</category>
+    </item>
     <item>
       <title>Output Versioning System 0.1.1</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-output-versioning-system-0-1-1</link>
@@ -1010,44 +1048,6 @@
       <description>Pinvas 1.0.1 (16 Nov 2026): free GPL Blender add-on that opens a reference board in the 3D View sidebar: paste, pack, greyscale, set opacity, hex color picker; the board is saved in the .blend.</description>
       <category>blender-addon</category>
       <category>modeling</category>
-    </item>
-    <item>
-      <title>Frankensplat</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-20-frankensplat</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-20-frankensplat</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Frankensplat (Nov 2026): trains Gaussian splats in the browser with WebGPU from a COLMAP reconstruction, no install needed. Free, commercial use allowed (not open source).</description>
-      <category>gaussian-splatting</category>
-      <category>free</category>
-    </item>
-    <item>
-      <title>CryptoRay 0.6.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-cryptoray-0-6-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-cryptoray-0-6-1</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>CryptoRay 0.6.1 (16 Nov 2026): a GPL Blender add-on for Cycles that gives every object seen through glass or reflected in chrome its own Cryptomatte ID, distorted like the beauty, in an EXR readable by Nuke or any Cryptomatte reader.</description>
-      <category>blender-addon</category>
-      <category>compositing</category>
-      <category>vfx</category>
-    </item>
-    <item>
-      <title>GrimTopo 1.0.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-grimtopo-1-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-grimtopo-1-0-1</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>GrimTopo 1.0.1 (13 Nov 2026): a free (GPL) retopology add-on by Grim Edge Studio. Draw strips, patches or tubes on a sculpt or scan and they become quads; Smart Fill suggests hole fills, with relax, mirror and a template head.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>cad-retopo</category>
-    </item>
-    <item>
-      <title>Splat Repair 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-splat-repair-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-19-splat-repair-0-1-0</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Splat Repair 0.1.0 (16 Nov 2026): an Apache 2.0 Gaussian splat editor with a repair brush: paint over what should go and the surface is rebuilt (CPU Fast Fill, LaMa Deep Fill). Clone stamp, lasso, floater clean-up; PLY, SPLAT, SPZ.</description>
-      <category>gaussian-splat</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

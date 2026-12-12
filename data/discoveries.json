@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-12",
+    "name": "HandOff 0.8.1 alpha",
+    "name_en": "HandOff 0.8.1 alpha",
+    "summary": "Add-on Blender libre (GPL-3.0) qui étend le nœud File Output du Compositor : au rendu, il exporte d’un coup des PSD en calques, des SVG, de l’OCA et des projets .blend. Présenté le 11 déc. 2026 (v0.8.1 alpha).",
+    "summary_en": "Free (GPL-3.0) Blender add-on that extends the Compositor’s File Output node: on render it exports layered PSDs, SVGs, OCA files and .blend projects in one go. Announced on Dec 11, 2026 (v0.8.1 alpha).",
+    "url": "https://github.com/SimonHeggie/HandOff",
+    "tags": [
+      "blender-addon",
+      "compositing",
+      "pipeline"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free)",
+      "label_en": "Blender Artists — Released Add-ons (free)",
+      "url": "https://blenderartists.org/t/handoff-export-layered-psds-svgs-oca-and-blend-files-from-the-compositor-free-gpl/1660239"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "hullyeah 0.4.0",
+    "name_en": "hullyeah 0.4.0",
+    "summary": "Outil libre (MIT/Apache-2.0) en Rust sans dépendance qui nettoie les meshes de scans ou d’IA (.glb, .obj, .stl) : rend étanche, décime (QEM), crée atlas UV et LOD, bake les PBR et génère des coques de collision. Repéré le 11 déc. 2026.",
+    "summary_en": "Free (MIT/Apache-2.0) zero-dependency Rust tool that conditions scan or AI meshes (.glb, .obj, .stl): makes them watertight, decimates (QEM), builds UV atlases and LODs, bakes PBR and generates collision hulls. Spotted on Dec 11, 2026.",
+    "url": "https://github.com/wrong-nebula/hullyeah",
+    "tags": [
+      "modelisation",
+      "uv",
+      "pipeline"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2131388543713017940"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "BeamLab 1.1.0",
+    "name_en": "BeamLab 1.1.0",
+    "summary": "Add-on Blender libre (GPL-3.0) pour façonner la lumière dans Cycles : profils procéduraux, dégradés, gobos (images ou vidéos) et presets. La v1.1.0 du 8 déc. 2026 ajoute le bake des gobos en image.",
+    "summary_en": "Free (GPL-3.0) Blender add-on for shaping light in Cycles: procedural profiles, gradients, gobos (images or videos) and presets. Version 1.1.0 from Dec 8, 2026 adds baking gobos to an image file.",
+    "url": "https://extensions.blender.org/add-ons/beamlab/",
+    "tags": [
+      "blender-addon",
+      "lighting"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_created"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "CITY_PRO 2.5.4",
+    "name_en": "CITY_PRO 2.5.4",
+    "summary": "Add-on Blender libre (GPL-3.0) qui génère de grands décors procéduraux : terrain, routes courbes, bâtiments, forêts, montagnes au loin et ciel animé du jour à la nuit, avec zone d’exclusion. Publié sur Blender Extensions le 7 déc. 2026.",
+    "summary_en": "Free (GPL-3.0) Blender add-on that generates large procedural environments: terrain, curved roads, buildings, forests, distant mountains and a day-to-night animated sky, with an exclusion zone. Published on Blender Extensions on Dec 7, 2026.",
+    "url": "https://extensions.blender.org/add-ons/city-pro/",
+    "tags": [
+      "blender-addon",
+      "procedural"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_created"
+    }
+  },
+  {
     "date": "2026-12-11",
     "name": "Output Versioning System 0.1.1",
     "name_en": "Output Versioning System 0.1.1",

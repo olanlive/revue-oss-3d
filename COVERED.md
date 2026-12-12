@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-12 | HandOff 0.8.1 alpha | blender-addon, compositing, pipeline | https://github.com/SimonHeggie/HandOff | https://olanlive.github.io/revue-oss-3d/#2026-12-12-handoff-0-8-1-alpha |
+| 2026-12-12 | hullyeah 0.4.0 | modelisation, uv, pipeline | https://github.com/wrong-nebula/hullyeah | https://olanlive.github.io/revue-oss-3d/#2026-12-12-hullyeah-0-4-0 |
+| 2026-12-12 | BeamLab 1.1.0 | blender-addon, lighting | https://extensions.blender.org/add-ons/beamlab/ | https://olanlive.github.io/revue-oss-3d/#2026-12-12-beamlab-1-1-0 |
+| 2026-12-12 | CITY_PRO 2.5.4 | blender-addon, procedural | https://extensions.blender.org/add-ons/city-pro/ | https://olanlive.github.io/revue-oss-3d/#2026-12-12-city-pro-2-5-4 |
 | 2026-12-11 | Output Versioning System 0.1.1 | blender-addon, compositing, pipeline | https://extensions.blender.org/add-ons/output-versioning-system/ | https://olanlive.github.io/revue-oss-3d/#2026-12-11-output-versioning-system-0-1-1 |
 | 2026-12-11 | Escher Tiles 1.0.1 | blender-addon, modelisation, procedural | https://extensions.blender.org/add-ons/escher-tiles/ | https://olanlive.github.io/revue-oss-3d/#2026-12-11-escher-tiles-1-0-1 |
 | 2026-12-11 | Nebula | gaussian-splatting, geometry-nodes, blender-addon | https://github.com/technobaboo/nebula | https://olanlive.github.io/revue-oss-3d/#2026-12-11-nebula |
