@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-13 | SAM3 Splat Segmentation 0.6.0 | blender-addon, gaussian-splat, pipeline | https://github.com/chrisrogers3d/sam3_3d_blender53_splat | https://olanlive.github.io/revue-oss-3d/#2026-12-13-sam3-splat-segmentation-0-6-0 |
+| 2026-12-13 | QuadLoom | blender, modeling, cad-retopo | https://github.com/AidenZhao/QuadLoom | https://olanlive.github.io/revue-oss-3d/#2026-12-13-quadloom |
+| 2026-12-13 | Fabric Simulation | blender-addon, sim | https://superhivemarket.com/products/fabric-simulation | https://olanlive.github.io/revue-oss-3d/#2026-12-13-fabric-simulation |
+| 2026-12-13 | LPlayer 0.17.0 | vfx, exr, viewer, pipeline | https://github.com/All-Angles/lplayer | https://olanlive.github.io/revue-oss-3d/#2026-12-13-lplayer-0-17-0 |
 | 2026-12-12 | HandOff 0.8.1 alpha | blender-addon, compositing, pipeline | https://github.com/SimonHeggie/HandOff | https://olanlive.github.io/revue-oss-3d/#2026-12-12-handoff-0-8-1-alpha |
 | 2026-12-12 | hullyeah 0.4.0 | modelisation, uv, pipeline | https://github.com/wrong-nebula/hullyeah | https://olanlive.github.io/revue-oss-3d/#2026-12-12-hullyeah-0-4-0 |
 | 2026-12-12 | BeamLab 1.1.0 | blender-addon, lighting | https://extensions.blender.org/add-ons/beamlab/ | https://olanlive.github.io/revue-oss-3d/#2026-12-12-beamlab-1-1-0 |
