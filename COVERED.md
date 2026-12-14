@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-14 | UV Conform to Box 1.0.0 | blender-addon, uv, texturing | https://extensions.blender.org/add-ons/uv-conform-to-box/ | https://olanlive.github.io/revue-oss-3d/#2026-12-14-uv-conform-to-box-1-0-0 |
+| 2026-12-14 | LightWave Scene Importer 0.5.0 | blender-addon, pipeline, import-export | https://extensions.blender.org/add-ons/lightwave-scene-importer/ | https://olanlive.github.io/revue-oss-3d/#2026-12-14-lightwave-scene-importer-0-5-0 |
+| 2026-12-14 | Foil | uv, open-source, emerging | https://github.com/codepawl/foil | https://olanlive.github.io/revue-oss-3d/#2026-12-14-foil |
+| 2026-12-14 | Sculpt Tools Suite 2.5.3 | blender-addon, sculpt, modeling | https://github.com/yasu44key/Blender_Sculpt_Tools_Addon | https://olanlive.github.io/revue-oss-3d/#2026-12-14-sculpt-tools-suite-2-5-3 |
 | 2026-12-13 | SAM3 Splat Segmentation 0.6.0 | blender-addon, gaussian-splat, pipeline | https://github.com/chrisrogers3d/sam3_3d_blender53_splat | https://olanlive.github.io/revue-oss-3d/#2026-12-13-sam3-splat-segmentation-0-6-0 |
 | 2026-12-13 | QuadLoom | blender, modeling, cad-retopo | https://github.com/AidenZhao/QuadLoom | https://olanlive.github.io/revue-oss-3d/#2026-12-13-quadloom |
 | 2026-12-13 | Fabric Simulation | blender-addon, sim | https://superhivemarket.com/products/fabric-simulation | https://olanlive.github.io/revue-oss-3d/#2026-12-13-fabric-simulation |

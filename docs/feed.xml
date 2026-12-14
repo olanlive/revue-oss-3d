@@ -5,8 +5,48 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UV Conform to Box 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-14-uv-conform-to-box-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-14-uv-conform-to-box-1-0-0</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender GPL qui redresse les îlots UV en rectangles ou polygones à angles droits, là où Follow Active Quads échoue : triangles, n-gones, chanfreins, trous, vêtements. Publiée le 8 déc. 2026, idéale pour les trim sheets.</description>
+      <category>blender-addon</category>
+      <category>uv</category>
+      <category>texturing</category>
+    </item>
+    <item>
+      <title>LightWave Scene Importer 0.5.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-14-lightwave-scene-importer-0-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-14-lightwave-scene-importer-0-5-0</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender GPL qui importe des scènes LightWave (.lws) entières avec leurs objets LWO2/LWO3 : hiérarchie, pivots, caméras, lumières, surfaces et mouvement recalculé comme dans LightWave. v0.5.0 publiée le 5 déc. 2026.</description>
+      <category>blender-addon</category>
+      <category>pipeline</category>
+      <category>import-export</category>
+    </item>
+    <item>
+      <title>Foil</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-14-foil</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-14-foil</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Dépliage UV automatique en Rust (MIT) : coutures cachées dans les creux, faible étirement, atlas serré, et il accepte les maillages cassés (soupes de triangles, non-manifold). Bibliothèque, CLI ou module WebAssembly ; dépôt ouvert le 7 déc. 2026.</description>
+      <category>uv</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Sculpt Tools Suite 2.5.3</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-14-sculpt-tools-suite-2-5-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-14-sculpt-tools-suite-2-5-3</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender gratuit (MIT) de Yoshiki Yasunaga : mèches de cheveux en courbes dessinées sur la surface, remesh voxel qui garde les pièces en face sets, retopo en quads via QuadWild (moteur GPL à part). v2.5.2 le 11 déc. 2026, correctif 2.5.3 le 13.</description>
+      <category>blender-addon</category>
+      <category>sculpt</category>
+      <category>modeling</category>
+    </item>
     <item>
       <title>SAM3 Splat Segmentation 0.6.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-13-sam3-splat-segmentation-0-6-0</link>
@@ -1006,48 +1046,6 @@
       <description>QuickSplat 0.4.0 (19 nov. 2026) : aperçu 3D des gaussian splats et nuages de points avec la barre d’espace, dans l’Explorateur Windows (plugin QuickLook) et le Finder macOS. Lit PLY, SPLAT, KSPLAT, SPZ et SOG hors ligne. GPL-3.0.</description>
       <category>gaussian-splatting</category>
       <category>pipeline</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Aztek 2.416</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-22-aztek-2-416</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-22-aztek-2-416</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Aztek (dépôt créé le 5 nov., 2.416 du 22 nov. 2026) : logiciel 3D libre (MIT-0) pour Linux, Windows et macOS qui reprend les commandes, raccourcis et menus des DCC de studio : modélisation, UV, simulation, path tracer, USD, scripts MEL/Python et fichiers .ma/.mb.</description>
-      <category>modeling</category>
-      <category>uv</category>
-      <category>new-tool</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>AssetBridge</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-22-assetbridge</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-22-assetbridge</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>AssetBridge (16–17 nov. 2026) : navigateur d’assets local open source (MIT) pour Blender et Cinema 4D. Il indexe les dossiers existants (Megascans, Poly Haven, kits, gaussian splats…), affiche une grille de vignettes et aperçus 3D, et envoie l’asset en un clic avec ses matériaux.</description>
-      <category>asset-management</category>
-      <category>pipeline</category>
-      <category>blender-addon</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Facetor 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-21-facetor-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-21-facetor-1-0-0</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Facetor 1.0.0 (17 nov. 2026) : extension Blender GPL qui change le nombre de segments d’un cylindre, d’un trou, d’un bevel ou d’un congé (Alt+B + molette) sans casser la silhouette, même sur la topologie sale des exports CAO.</description>
-      <category>modeling</category>
-      <category>blender-addon</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Maskwright Lite 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-21-maskwright-lite-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-21-maskwright-lite-1-0-0</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Maskwright Lite 1.0.0 (13 nov. 2026) : ajoute au compositor de Blender un nœud qui contient son propre masque Bézier. On dessine la forme sur l’image, on règle bord doux, inversion et opacité, puis on sort un masque ou un détourage. GPL.</description>
-      <category>compositing</category>
-      <category>blender-addon</category>
       <category>open-source</category>
     </item>
   </channel>

@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-14",
+    "name": "UV Conform to Box 1.0.0",
+    "name_en": "UV Conform to Box 1.0.0",
+    "summary": "Extension Blender GPL qui redresse les îlots UV en rectangles ou polygones à angles droits, là où Follow Active Quads échoue : triangles, n-gones, chanfreins, trous, vêtements. Publiée le 8 déc. 2026, idéale pour les trim sheets.",
+    "summary_en": "GPL Blender extension that squares UV islands into boxes or rectilinear shapes where Follow Active Quads fails: triangles, n-gons, chamfers, holes, clothing. Published Dec 8, 2026, handy for trim sheets.",
+    "url": "https://extensions.blender.org/add-ons/uv-conform-to-box/",
+    "tags": [
+      "blender-addon",
+      "uv",
+      "texturing"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveau)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/uv-conform-to-box/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "LightWave Scene Importer 0.5.0",
+    "name_en": "LightWave Scene Importer 0.5.0",
+    "summary": "Extension Blender GPL qui importe des scènes LightWave (.lws) entières avec leurs objets LWO2/LWO3 : hiérarchie, pivots, caméras, lumières, surfaces et mouvement recalculé comme dans LightWave. v0.5.0 publiée le 5 déc. 2026.",
+    "summary_en": "GPL Blender extension that imports whole LightWave scenes (.lws) with their LWO2/LWO3 objects: hierarchy, pivots, cameras, lights, surfaces, and motion computed the LightWave way. v0.5.0 published Dec 5, 2026.",
+    "url": "https://extensions.blender.org/add-ons/lightwave-scene-importer/",
+    "tags": [
+      "blender-addon",
+      "pipeline",
+      "import-export"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveau)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/lightwave-scene-importer/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "Foil",
+    "name_en": "Foil",
+    "summary": "Dépliage UV automatique en Rust (MIT) : coutures cachées dans les creux, faible étirement, atlas serré, et il accepte les maillages cassés (soupes de triangles, non-manifold). Bibliothèque, CLI ou module WebAssembly ; dépôt ouvert le 7 déc. 2026.",
+    "summary_en": "Automatic UV unwrapping in Rust (MIT): seams hidden in creases, low stretch, tight atlas, and it accepts broken meshes (triangle soups, non-manifold). Library, CLI or WebAssembly module; repo opened Dec 7, 2026.",
+    "url": "https://github.com/codepawl/foil",
+    "tags": [
+      "uv",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2132279410849894599"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "Sculpt Tools Suite 2.5.3",
+    "name_en": "Sculpt Tools Suite 2.5.3",
+    "summary": "Add-on Blender gratuit (MIT) de Yoshiki Yasunaga : mèches de cheveux en courbes dessinées sur la surface, remesh voxel qui garde les pièces en face sets, retopo en quads via QuadWild (moteur GPL à part). v2.5.2 le 11 déc. 2026, correctif 2.5.3 le 13.",
+    "summary_en": "Free (MIT) Blender add-on by Yoshiki Yasunaga: hair strands as curves drawn on the surface, voxel remesh that keeps parts as face sets, quad retopo via QuadWild (separate GPL engine). v2.5.2 on Dec 11, 2026, 2.5.3 fix on Dec 13.",
+    "url": "https://github.com/yasu44key/Blender_Sculpt_Tools_Addon",
+    "tags": [
+      "blender-addon",
+      "sculpt",
+      "modeling"
+    ],
+    "source": {
+      "label": "Web — ModelingTechNote",
+      "label_en": "Web — ModelingTechNote",
+      "url": "https://modelingtechnote.com/2026/12/14/sculpt-tools-suite/"
+    }
+  },
+  {
     "date": "2026-12-13",
     "name": "SAM3 Splat Segmentation 0.6.0",
     "name_en": "SAM3 Splat Segmentation 0.6.0",
