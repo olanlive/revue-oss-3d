@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-15",
+    "name": "SOG Gaussian Splat I/O 0.1.1",
+    "name_en": "SOG Gaussian Splat I/O 0.1.1",
+    "summary": "Extension Blender 5.3+ d’Olli Huttunen (13 déc.) : importe les splats PlayCanvas SOG v2/v3 en splats natifs et ajoute l’export SOG et PLY 3DGS, absent de Blender. Python pur, GPL.",
+    "summary_en": "Olli Huttunen's Blender 5.3+ extension (Dec 13): imports PlayCanvas SOG v2/v3 files as native splats and adds SOG and 3DGS PLY export, which Blender lacks. Pure Python, GPL.",
+    "url": "https://github.com/ollihuttunen/blender-sog-io",
+    "tags": [
+      "blender-addon",
+      "gaussian-splatting"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields",
+      "label_en": "Web — Radiance Fields",
+      "url": "https://radiancefields.com/olli-huttunen-releases-sog-import-and-export-for-blender"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "PointPort ver.261214",
+    "name_en": "PointPort ver.261214",
+    "summary": "tetraface (Metasequoia) ajoute Matcher (14 déc.) : poses de caméra et nuage clairsemé depuis des vidéos 360° (.insv/.osv), export COLMAP vers LichtFeld ou Spirula. Bêta Windows gratuite, non libre.",
+    "summary_en": "tetraface (Metasequoia) adds Matcher (Dec 14): camera poses and sparse points from 360° video (.insv/.osv), COLMAP export to LichtFeld or Spirula. Free Windows beta, not open source.",
+    "url": "https://tetraface.co.jp/3dgs/point-port/",
+    "tags": [
+      "gaussian-splatting",
+      "photogrammetry"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields",
+      "label_en": "Web — Radiance Fields",
+      "url": "https://radiancefields.com/pointport-adds-structure-from-motion-for-360-video"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "Poise",
+    "name_en": "Poise",
+    "summary": "Add-on Blender gratuit (12 déc., ex-ScanAlign) : trouve le plan de symétrie d’un scan ou d’un modèle importé, le place sur X = 0, le pose au sol et le met à l’échelle réelle, avec score de symétrie. GPL.",
+    "summary_en": "Free Blender add-on (Dec 12, formerly ScanAlign): finds the mirror plane of a scan or imported model, puts it on X = 0, stands it on the ground and scales it to real size, with a symmetry score. GPL.",
+    "url": "https://github.com/MaciejStann/poise",
+    "tags": [
+      "blender-addon",
+      "modeling"
+    ],
+    "source": {
+      "label": "Web — GitHub topic blender-addon",
+      "label_en": "Web — GitHub topic blender-addon",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "Woodwork 0.1.0",
+    "name_en": "Woodwork 0.1.0",
+    "summary": "Extension Blender 4.2+ (11 déc.) pour dessiner meubles et cuisines paramétriques : portes, tiroirs, quincaillerie, puis liste de débit, plans A3, fiches de perçage et devis. MIT.",
+    "summary_en": "Blender 4.2+ extension (Dec 11) for parametric cabinets and kitchens: doors, drawers, hardware, then cut lists, A3 shop drawings, drilling sheets and a cost estimate. MIT.",
+    "url": "https://github.com/andriitech/blender-woodwork",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "procedural"
+    ],
+    "source": {
+      "label": "Web — GitHub topic blender-addon",
+      "label_en": "Web — GitHub topic blender-addon",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "RootCause",
+    "name_en": "RootCause",
+    "summary": "Moteur procédural headless en Rust (MIT) : arbres, terrain, érosion, rivières, ciel et 15 biomes, pilotable par CLI, WASM ou MCP, avec export GLB vers Blender, Godot, Unity et Unreal (posté le 15 déc.).",
+    "summary_en": "Headless procedural engine in Rust (MIT): trees, terrain, erosion, rivers, sky and 15 biomes, driven by CLI, WASM or MCP, with GLB export to Blender, Godot, Unity and Unreal (posted Dec 15).",
+    "url": "https://github.com/wrong-nebula/rootcause",
+    "tags": [
+      "procedural",
+      "terrain"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2132732389377868126"
+    }
+  },
+  {
     "date": "2026-12-14",
     "name": "UV Conform to Box 1.0.0",
     "name_en": "UV Conform to Box 1.0.0",

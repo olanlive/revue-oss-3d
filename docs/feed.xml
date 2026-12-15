@@ -5,8 +5,54 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SOG Gaussian Splat I/O 0.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-15-sog-gaussian-splat-i-o-0-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-15-sog-gaussian-splat-i-o-0-1-1</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender 5.3+ d’Olli Huttunen (13 déc.) : importe les splats PlayCanvas SOG v2/v3 en splats natifs et ajoute l’export SOG et PLY 3DGS, absent de Blender. Python pur, GPL.</description>
+      <category>blender-addon</category>
+      <category>gaussian-splatting</category>
+    </item>
+    <item>
+      <title>PointPort ver.261214</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-15-pointport-ver-261214</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-15-pointport-ver-261214</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>tetraface (Metasequoia) ajoute Matcher (14 déc.) : poses de caméra et nuage clairsemé depuis des vidéos 360° (.insv/.osv), export COLMAP vers LichtFeld ou Spirula. Bêta Windows gratuite, non libre.</description>
+      <category>gaussian-splatting</category>
+      <category>photogrammetry</category>
+    </item>
+    <item>
+      <title>Poise</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-15-poise</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-15-poise</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender gratuit (12 déc., ex-ScanAlign) : trouve le plan de symétrie d’un scan ou d’un modèle importé, le place sur X = 0, le pose au sol et le met à l’échelle réelle, avec score de symétrie. GPL.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+    </item>
+    <item>
+      <title>Woodwork 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-15-woodwork-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-15-woodwork-0-1-0</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender 4.2+ (11 déc.) pour dessiner meubles et cuisines paramétriques : portes, tiroirs, quincaillerie, puis liste de débit, plans A3, fiches de perçage et devis. MIT.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>procedural</category>
+    </item>
+    <item>
+      <title>RootCause</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-15-rootcause</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-15-rootcause</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Moteur procédural headless en Rust (MIT) : arbres, terrain, érosion, rivières, ciel et 15 biomes, pilotable par CLI, WASM ou MCP, avec export GLB vers Blender, Godot, Unity et Unreal (posté le 15 déc.).</description>
+      <category>procedural</category>
+      <category>terrain</category>
+    </item>
     <item>
       <title>UV Conform to Box 1.0.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-14-uv-conform-to-box-1-0-0</link>
@@ -994,58 +1040,6 @@
       <category>blender-addon</category>
       <category>pipeline</category>
       <category>versioning</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>SplatCraft 0.1.3</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-23-splatcraft-0-1-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-23-splatcraft-0-1-3</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0100</pubDate>
-      <description>SplatCraft 0.1.3 (22 nov. 2026) : studio de gaussian splatting MIT, local. Photos ou vidéos en entrée : extraction et tri des images, alignement COLMAP (points manuels possibles), entraînement Brush avec aperçu live, puis export. Prototype testé sur macOS.</description>
-      <category>gaussian-splatting</category>
-      <category>photogrammetry</category>
-      <category>new-tool</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>PolyTailor 1.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-22-polytailor-1-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-22-polytailor-1-1-1</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>PolyTailor (publié le 13 nov., 1.1.1 du 20 nov. 2026) : extension Blender GPL de retopo et modélisation en Edit Mode. Quatre outils sur une roue (W) : Build (faces, bandes de quads), Fill (trous bouchés en quads propres), Relax et Tweak ; le mode Topo colle au modèle source.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>retopology</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Sculpt UVs 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-22-sculpt-uvs-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-22-sculpt-uvs-1-0-0</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sculpt UVs 1.0.0 (17 nov. 2026) : extension Blender 5.x GPL qui peint les coutures UV au pinceau directement sur le mesh. Brosses Draw, Erase, Move et Smooth, aperçu en direct ; seules les coutures changent, pas la géométrie ni les UV.</description>
-      <category>blender-addon</category>
-      <category>uv</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Hardcraft 0.11.0-alpha</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-22-hardcraft-0-11-0-alpha</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-22-hardcraft-0-11-0-alpha</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Add-on de retopo CAO pour Blender (Plasticity/STEP/OBJ). La 0.11.0-alpha du 13 nov. 2026 refond les découpes (touche C, ring split sur tubes), ajoute un mode POINT, la fusion de pièces en un seul îlot UV, une UI japonaise, le convertisseur STEP 1.2.7 et de gros gains de vitesse.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>QuickSplat 0.4.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-22-quicksplat-0-4-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-22-quicksplat-0-4-0</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0100</pubDate>
-      <description>QuickSplat 0.4.0 (19 nov. 2026) : aperçu 3D des gaussian splats et nuages de points avec la barre d’espace, dans l’Explorateur Windows (plugin QuickLook) et le Finder macOS. Lit PLY, SPLAT, KSPLAT, SPZ et SOG hors ligne. GPL-3.0.</description>
-      <category>gaussian-splatting</category>
-      <category>pipeline</category>
       <category>open-source</category>
     </item>
   </channel>

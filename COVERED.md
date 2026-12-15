@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-15 | SOG Gaussian Splat I/O 0.1.1 | blender-addon, gaussian-splatting | https://github.com/ollihuttunen/blender-sog-io | https://olanlive.github.io/revue-oss-3d/#2026-12-15-sog-gaussian-splat-i-o-0-1-1 |
+| 2026-12-15 | PointPort ver.261214 | gaussian-splatting, photogrammetry | https://tetraface.co.jp/3dgs/point-port/ | https://olanlive.github.io/revue-oss-3d/#2026-12-15-pointport-ver-261214 |
+| 2026-12-15 | Poise | blender-addon, modeling | https://github.com/MaciejStann/poise | https://olanlive.github.io/revue-oss-3d/#2026-12-15-poise |
+| 2026-12-15 | Woodwork 0.1.0 | blender-addon, modeling, procedural | https://github.com/andriitech/blender-woodwork | https://olanlive.github.io/revue-oss-3d/#2026-12-15-woodwork-0-1-0 |
+| 2026-12-15 | RootCause | procedural, terrain | https://github.com/wrong-nebula/rootcause | https://olanlive.github.io/revue-oss-3d/#2026-12-15-rootcause |
 | 2026-12-14 | UV Conform to Box 1.0.0 | blender-addon, uv, texturing | https://extensions.blender.org/add-ons/uv-conform-to-box/ | https://olanlive.github.io/revue-oss-3d/#2026-12-14-uv-conform-to-box-1-0-0 |
 | 2026-12-14 | LightWave Scene Importer 0.5.0 | blender-addon, pipeline, import-export | https://extensions.blender.org/add-ons/lightwave-scene-importer/ | https://olanlive.github.io/revue-oss-3d/#2026-12-14-lightwave-scene-importer-0-5-0 |
 | 2026-12-14 | Foil | uv, open-source, emerging | https://github.com/codepawl/foil | https://olanlive.github.io/revue-oss-3d/#2026-12-14-foil |
