@@ -7,6 +7,12 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-16 | OpenEmber 0.22.0 | vfx, simulation, fire, smoke, vdb | https://github.com/opencodepers/openember | https://olanlive.github.io/revue-oss-3d/#2026-12-16-openember-0-22-0 |
+| 2026-12-16 | Lens FX 1.0.0 | blender, addon, compositing, vfx | https://github.com/lburdier/lens-fx | https://olanlive.github.io/revue-oss-3d/#2026-12-16-lens-fx-1-0-0 |
+| 2026-12-16 | Hardline Lite 1.0.0 | blender, addon, modeling, hard-surface, uv | https://extensions.blender.org/add-ons/hardline-lite/ | https://olanlive.github.io/revue-oss-3d/#2026-12-16-hardline-lite-1-0-0 |
+| 2026-12-16 | Set-Side HDRI to Lights 1.0.2 | blender, addon, lighting, rendering, hdri | https://extensions.blender.org/add-ons/setside-hdri-to-lights/ | https://olanlive.github.io/revue-oss-3d/#2026-12-16-set-side-hdri-to-lights-1-0-2 |
+| 2026-12-16 | PlaneToPBR | blender, addon, texturing, pbr, materials | https://github.com/ScarlettStudios/PlaneToPBR | https://olanlive.github.io/revue-oss-3d/#2026-12-16-planetopbr |
+| 2026-12-16 | Spirula Studio v2026.12.15 | gaussian-splatting, photogrammetry, 360 | https://github.com/harry7557558/spirula-studio | https://olanlive.github.io/revue-oss-3d/#2026-12-16-spirula-studio-v2026-12-15 |
 | 2026-12-15 | SOG Gaussian Splat I/O 0.1.1 | blender-addon, gaussian-splatting | https://github.com/ollihuttunen/blender-sog-io | https://olanlive.github.io/revue-oss-3d/#2026-12-15-sog-gaussian-splat-i-o-0-1-1 |
 | 2026-12-15 | PointPort ver.261214 | gaussian-splatting, photogrammetry | https://tetraface.co.jp/3dgs/point-port/ | https://olanlive.github.io/revue-oss-3d/#2026-12-15-pointport-ver-261214 |
 | 2026-12-15 | Poise | blender-addon, modeling | https://github.com/MaciejStann/poise | https://olanlive.github.io/revue-oss-3d/#2026-12-15-poise |

@@ -5,8 +5,77 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenEmber 0.22.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-16-openember-0-22-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-16-openember-0-22-0</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Simulateur de feu et de fumée temps réel libre (MIT, Rust/wgpu), pensé comme alternative ouverte à EmberGen : graphe de nœuds, solveur GPU, 63 presets, export EXR, VDB pour Blender/Houdini/Unreal. Version 0.22.0 le 16 déc., projet encore jeune.</description>
+      <category>vfx</category>
+      <category>simulation</category>
+      <category>fire</category>
+      <category>smoke</category>
+      <category>vdb</category>
+    </item>
+    <item>
+      <title>Lens FX 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-16-lens-fx-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-16-lens-fx-1-0-0</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender GPL (1.0.0, 16 déc.) : un seul nœud en fin de compositor ajoute bloom, halation, flares, streaks anamorphiques, aberration chromatique, vignettage et grain, en direct dans le viewport. Les sources lumineuses sont détectées seules.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>compositing</category>
+      <category>vfx</category>
+    </item>
+    <item>
+      <title>Hardline Lite 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-16-hardline-lite-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-16-hardline-lite-1-0-0</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender libre (GPL, 1.0.0 du 13 déc.) qui transforme un blockout en coque sci-fi ou cloison modulaire, de façon non destructive : 7 presets, symétrie, masques de faces protégées et UV par coutures avec réparation des chevauchements.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>modeling</category>
+      <category>hard-surface</category>
+      <category>uv</category>
+    </item>
+    <item>
+      <title>Set-Side HDRI to Lights 1.0.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-16-set-side-hdri-to-lights-1-0-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-16-set-side-hdri-to-lights-1-0-2</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender GPL : en un clic, le soleil, les lampes et fenêtres d’une HDRI deviennent de vraies lumières éditables, effacées de l’HDRI pour ne rien éclairer deux fois. Ombres nettes, moins de bruit dans Cycles. 1.0.2 (10 déc.) gère OCIO/ACES.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>lighting</category>
+      <category>rendering</category>
+      <category>hdri</category>
+    </item>
+    <item>
+      <title>PlaneToPBR</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-16-planetopbr</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-16-planetopbr</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender gratuite (GPL) : à partir d’une seule image, elle génère par modèles d’IA les maps diffuse, normal, roughness, profondeur et segmentation, puis crée un plan à la bonne échelle avec son réseau de shaders PBR. Repérée le 16 déc.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>texturing</category>
+      <category>pbr</category>
+      <category>materials</category>
+    </item>
+    <item>
+      <title>Spirula Studio v2026.12.15</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-16-spirula-studio-v2026-12-15</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-16-spirula-studio-v2026-12-15</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Le trainer de gaussian splatting libre (GPL, Vulkan ou CUDA) ajoute le 15 déc. une passe SLAM pour les gros jeux de données et la vidéo 360, ses propres modèles de masquage et de profondeur, et l’export compressé PLY, SPZ, SOG et GLB.</description>
+      <category>gaussian-splatting</category>
+      <category>photogrammetry</category>
+      <category>360</category>
+    </item>
     <item>
       <title>SOG Gaussian Splat I/O 0.1.1</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-15-sog-gaussian-splat-i-o-0-1-1</link>
@@ -974,73 +1043,6 @@
       <category>modeling</category>
       <category>open-source</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>DBS_SceneProjection 0.9.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-25-dbs-sceneprojection-0-9-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-25-dbs-sceneprojection-0-9-0</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>DBS_SceneProjection 0.9.0 (24 nov. 2026) : gizmo Nuke MIT qui, depuis une seule image du plan, construit caméra et géométrie de projection (sol, murs, primitives) via ComfyUI (MoGe 2, SAM 3) et Blender, calées sur ton camera track. Splat optionnel.</description>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>matchmove</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>HueAtlas Lite 1.0.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-23-hueatlas-lite-1-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-23-hueatlas-lite-1-0-1</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0100</pubDate>
-      <description>HueAtlas Lite (1.0.0 le 19 nov., 1.0.1 le 21 nov. 2026) : add-on Blender GPL de texturing par atlas de palette pour kits low-poly. Un matériau, une petite image ; tu assignes une couleur aux faces et changer une couleur met l'image à jour sans toucher aux UV.</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-      <category>uv</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Sculpt Transform Plus 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-23-sculpt-transform-plus-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-23-sculpt-transform-plus-0-1-0</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Sculpt Transform Plus 0.1.0 (20 nov. 2026) : extension Blender 5.3+ GPL qui garde le gizmo de transformation aligné sur le pivot en Sculpt Mode. Pivot posé sur la surface (Shift + clic droit), mémorisé par objet, axes locaux et undo natif.</description>
-      <category>blender-addon</category>
-      <category>sculpt</category>
-      <category>modeling</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Ensō Engine 1.1 beta</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-23-enso-engine-1-1-beta</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-23-enso-engine-1-1-beta</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Ensō Engine 1.1 beta (annoncé le 21 nov. 2026) : build libre et gratuit de Blender 5.3 pour l'anime et le NPR (Windows). Cel shading avec Light Select et For Each Light, lignes d'encre et curvature dans EEVEE, passes de masques pour le compositor.</description>
-      <category>rendering</category>
-      <category>npr</category>
-      <category>blender</category>
-      <category>compositing</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>OVV Orient Vector Viewer 1.0.2</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-23-ovv-orient-vector-viewer-1-0-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-23-ovv-orient-vector-viewer-1-0-2</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0100</pubDate>
-      <description>OVV 1.0.2 (première release publique, 21 nov. 2026) : add-on Blender 5.2+ GPL qui affiche vecteurs et orientations dans Geometry Nodes, façon Houdini. Touche V pour câbler le viewer ; flèches, repères ou cubes, plus des nœuds de maths quaternion et matrice.</description>
-      <category>blender-addon</category>
-      <category>geometry-nodes</category>
-      <category>procedural</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>BlendGit 2.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-23-blendgit-2-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-23-blendgit-2-0-0</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0100</pubDate>
-      <description>BlendGit 2.0.0 (15 nov. 2026) : add-on Blender 5.0+ GPL qui versionne un .blend avec Git depuis la sidebar. Un fichier par objet, mesh ou matériau, donc des commits légers ; historique avec aperçu, retour d'un seul objet, branches et push GitHub.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-      <category>versioning</category>
-      <category>open-source</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,122 @@
 [
   {
+    "date": "2026-12-16",
+    "name": "OpenEmber 0.22.0",
+    "name_en": "OpenEmber 0.22.0",
+    "summary": "Simulateur de feu et de fumée temps réel libre (MIT, Rust/wgpu), pensé comme alternative ouverte à EmberGen : graphe de nœuds, solveur GPU, 63 presets, export EXR, VDB pour Blender/Houdini/Unreal. Version 0.22.0 le 16 déc., projet encore jeune.",
+    "summary_en": "Free real-time fire and smoke simulator (MIT, Rust/wgpu), an open take on EmberGen: node graph, GPU solver, 63 presets, EXR and VDB export for Blender/Houdini/Unreal. Version 0.22.0 out Dec 16; still an early project.",
+    "url": "https://github.com/opencodepers/openember",
+    "tags": [
+      "vfx",
+      "simulation",
+      "fire",
+      "smoke",
+      "vdb"
+    ],
+    "source": {
+      "label": "Web — GitHub topic vfx",
+      "label_en": "Web — GitHub topic vfx",
+      "url": "https://github.com/topics/vfx"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Lens FX 1.0.0",
+    "name_en": "Lens FX 1.0.0",
+    "summary": "Add-on Blender GPL (1.0.0, 16 déc.) : un seul nœud en fin de compositor ajoute bloom, halation, flares, streaks anamorphiques, aberration chromatique, vignettage et grain, en direct dans le viewport. Les sources lumineuses sont détectées seules.",
+    "summary_en": "GPL Blender add-on (1.0.0, Dec 16): one node at the end of the compositor adds bloom, halation, flares, anamorphic streaks, chromatic aberration, vignette and grain, live in the viewport. Bright sources are found automatically.",
+    "url": "https://github.com/lburdier/lens-fx",
+    "tags": [
+      "blender",
+      "addon",
+      "compositing",
+      "vfx"
+    ],
+    "source": {
+      "label": "Web — GitHub topic blender-addon",
+      "label_en": "Web — GitHub topic blender-addon",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Hardline Lite 1.0.0",
+    "name_en": "Hardline Lite 1.0.0",
+    "summary": "Extension Blender libre (GPL, 1.0.0 du 13 déc.) qui transforme un blockout en coque sci-fi ou cloison modulaire, de façon non destructive : 7 presets, symétrie, masques de faces protégées et UV par coutures avec réparation des chevauchements.",
+    "summary_en": "Free extension for Blender (GPL, 1.0.0 from Dec 13) that turns a blockout into a sci-fi hull or modular bulkhead, non-destructively: 7 presets, symmetry, protected face masks and seam-based UVs with overlap repair.",
+    "url": "https://extensions.blender.org/add-ons/hardline-lite/",
+    "tags": [
+      "blender",
+      "addon",
+      "modeling",
+      "hard-surface",
+      "uv"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/search/?sort_by=-date_approved&type=1"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Set-Side HDRI to Lights 1.0.2",
+    "name_en": "Set-Side HDRI to Lights 1.0.2",
+    "summary": "Extension Blender GPL : en un clic, le soleil, les lampes et fenêtres d’une HDRI deviennent de vraies lumières éditables, effacées de l’HDRI pour ne rien éclairer deux fois. Ombres nettes, moins de bruit dans Cycles. 1.0.2 (10 déc.) gère OCIO/ACES.",
+    "summary_en": "GPL Blender extension: in one click, the sun, lamps and windows of an HDRI become real editable lights, painted out of the HDRI so nothing is lit twice. Sharper shadows, less Cycles noise. 1.0.2 (Dec 10) handles OCIO/ACES.",
+    "url": "https://extensions.blender.org/add-ons/setside-hdri-to-lights/",
+    "tags": [
+      "blender",
+      "addon",
+      "lighting",
+      "rendering",
+      "hdri"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/search/?sort_by=-date_approved&type=1"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "PlaneToPBR",
+    "name_en": "PlaneToPBR",
+    "summary": "Extension Blender gratuite (GPL) : à partir d’une seule image, elle génère par modèles d’IA les maps diffuse, normal, roughness, profondeur et segmentation, puis crée un plan à la bonne échelle avec son réseau de shaders PBR. Repérée le 16 déc.",
+    "summary_en": "Free Blender extension (GPL): from a single image it uses AI models to generate diffuse, normal, roughness, depth and segmentation maps, then builds a correctly scaled plane with its PBR shader network. Spotted on Dec 16.",
+    "url": "https://github.com/ScarlettStudios/PlaneToPBR",
+    "tags": [
+      "blender",
+      "addon",
+      "texturing",
+      "pbr",
+      "materials"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2133072128752935303"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Spirula Studio v2026.12.15",
+    "name_en": "Spirula Studio v2026.12.15",
+    "summary": "Le trainer de gaussian splatting libre (GPL, Vulkan ou CUDA) ajoute le 15 déc. une passe SLAM pour les gros jeux de données et la vidéo 360, ses propres modèles de masquage et de profondeur, et l’export compressé PLY, SPZ, SOG et GLB.",
+    "summary_en": "The free Gaussian splatting trainer (GPL, Vulkan or CUDA) adds on Dec 15 a SLAM pass for large datasets and 360 footage, its own masking and depth models, and compressed PLY, SPZ, SOG and GLB export.",
+    "url": "https://github.com/harry7557558/spirula-studio",
+    "tags": [
+      "gaussian-splatting",
+      "photogrammetry",
+      "360"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields",
+      "label_en": "Web — Radiance Fields",
+      "url": "https://radiancefields.com/spirula-studio-v2026-12-15-adds-a-slam-pass-for-360-footage"
+    }
+  },
+  {
     "date": "2026-12-15",
     "name": "SOG Gaussian Splat I/O 0.1.1",
     "name_en": "SOG Gaussian Splat I/O 0.1.1",
