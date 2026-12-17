@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Relay 1.2.0 (Huge Menace)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-relay-1-2-0-huge-menace</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-relay-1-2-0-huge-menace</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The successor to ND, Huge Menace’s non-destructive hard-surface and game asset modeling toolkit, went free and open source (GPL) on Dec 16. Install and update it from their own Blender extensions repository.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>modeling</category>
+      <category>hard-surface</category>
+    </item>
+    <item>
+      <title>UVen 1.5.0 (Huge Menace)</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-uven-1-5-0-huge-menace</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-uven-1-5-0-huge-menace</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Ray-traced map and texture baker with fast GPU UV packing, made free and open source (GPL) on Dec 16 along with all Huge Menace tools. Blender 4.5+, needs Vulkan 1.3 on Windows/Linux.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>uv</category>
+      <category>baking</category>
+      <category>texturing</category>
+    </item>
+    <item>
+      <title>Gaussian Splat Export 1.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-gaussian-splat-export-1-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-gaussian-splat-export-1-1-1</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender 5.3 displays Gaussian splats but its PLY export comes out empty: this GPL extension (1.1.1, Dec 13) exports edited splats to lossless PLY or very compact PlayCanvas SOG, and imports SOG.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>gaussian-splatting</category>
+    </item>
+    <item>
+      <title>Decal Placer Lite 1.1.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-decal-placer-lite-1-1-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-decal-placer-lite-1-1-2</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL Blender extension (1.1.2, Dec 8) to place your own decals (logos, markings, numbers) on a hard-surface model with the mouse, then bake them into its Base Color texture. Ships with 50 CC0 decals.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>texturing</category>
+      <category>decals</category>
+    </item>
+    <item>
+      <title>WHIK Studio</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-whik-studio</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-17-whik-studio</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free (not open source) node-based compositor by Whik Lab for Windows and Linux: BlenderLive and BlenderPasses nodes linked to a running Blender session, Gaussian splats, OCIO/ACES, Cryptomatte, tracking and keying. Featured Dec 16.</description>
+      <category>compositing</category>
+      <category>vfx</category>
+      <category>gaussian-splatting</category>
+      <category>blender</category>
+    </item>
     <item>
       <title>OpenEmber 0.22.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-16-openember-0-22-0</link>
@@ -992,57 +1047,6 @@
       <category>blender-addon</category>
       <category>modeling</category>
       <category>open-source</category>
-    </item>
-    <item>
-      <title>Shrink Patch 1.13.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-26-shrink-patch-1-13-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-26-shrink-patch-1-13-0</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Shrink Patch 1.13.0 (Nov 21, 2026): GPL Blender 5.3 add-on that places modelled details (bosses, rings, sockets, insets) on any surface with no visible seam: base wrapped on, normals transferred, KIT OPS-style automatic cuts for insets. Patches stay live and editable.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Lightning Emperor 0.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-26-lightning-emperor-0-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-26-lightning-emperor-0-1-1</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Lightning Emperor 0.1.1 (Nov 21, 2026): GPL tools to composite CG behind actors shot on green or blue screen: camera distance, self-calibrating key, despill, marker tracking, shadows, matched grain. Python library + CLI, Blender 4.2+ add-on and MCP server.</description>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>blender-addon</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>OpenSplat4D 0.3</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-26-opensplat4d-0-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-26-opensplat4d-0-3</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0100</pubDate>
-      <description>OpenSplat4D 0.3 (Nov 24, 2026): Unreal Engine 5.7–5.9 plugin for real-time 3D and 4D Gaussian splat rendering, now fully open source (Apache-2.0) with Chaos fracture and per-splat shadows. Reads PLY, SPZ, Spacetime Gaussians and Fudan's 4DGS.</description>
-      <category>gaussian-splat</category>
-      <category>open-source</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>SplatPilot</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-25-splatpilot</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-25-splatpilot</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>SplatPilot (featured Nov 23, 2026): GPL Blender extension that renders your scene from many views, trains a Gaussian splat locally on the GPU and brings it back into Blender. Coverage map, PLY/SOG/SPZ export; US$19 on Superhive, source included.</description>
-      <category>blender-addon</category>
-      <category>gaussian-splat</category>
-    </item>
-    <item>
-      <title>FashionCraft 0.2.2</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-25-fashioncraft-0-2-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-25-fashioncraft-0-2-2</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
-      <description>FashionCraft (v0.2.2 on Nov 25, 2026): free MIT app written in Rust for 3D garment design in the Marvelous Designer vein: 2D patterns, sewing, GPU cloth-sim draping on an avatar, then export to Blender. Early alpha.</description>
-      <category>sim</category>
-      <category>modeling</category>
-      <category>open-source</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

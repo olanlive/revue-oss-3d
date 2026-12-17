@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-17",
+    "name": "Relay 1.2.0 (Huge Menace)",
+    "name_en": "Relay 1.2.0 (Huge Menace)",
+    "summary": "Successeur de ND, la boîte à outils de modélisation hard-surface et d’assets de jeu non destructive de Huge Menace, devient libre (GPL) le 16 déc. Installation et mises à jour via leur propre dépôt d’extensions Blender.",
+    "summary_en": "The successor to ND, Huge Menace’s non-destructive hard-surface and game asset modeling toolkit, went free and open source (GPL) on Dec 16. Install and update it from their own Blender extensions repository.",
+    "url": "https://github.com/hugemenace/ext_relay",
+    "tags": [
+      "blender",
+      "addon",
+      "modeling",
+      "hard-surface"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free) — TristoMenace",
+      "label_en": "Blender Artists — Released Add-ons (free) — TristoMenace",
+      "url": "https://blenderartists.org/t/all-of-huge-menaces-blender-extensions-are-now-free-and-open-source/1660743"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "UVen 1.5.0 (Huge Menace)",
+    "name_en": "UVen 1.5.0 (Huge Menace)",
+    "summary": "Baker de maps et textures en ray tracing avec packing UV rapide sur GPU, passé libre (GPL) le 16 déc. avec tous les outils Huge Menace. Blender 4.5+, Vulkan 1.3 requis sous Windows/Linux.",
+    "summary_en": "Ray-traced map and texture baker with fast GPU UV packing, made free and open source (GPL) on Dec 16 along with all Huge Menace tools. Blender 4.5+, needs Vulkan 1.3 on Windows/Linux.",
+    "url": "https://github.com/hugemenace/ext_uven",
+    "tags": [
+      "blender",
+      "addon",
+      "uv",
+      "baking",
+      "texturing"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free) — TristoMenace",
+      "label_en": "Blender Artists — Released Add-ons (free) — TristoMenace",
+      "url": "https://blenderartists.org/t/all-of-huge-menaces-blender-extensions-are-now-free-and-open-source/1660743"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "Gaussian Splat Export 1.1.1",
+    "name_en": "Gaussian Splat Export 1.1.1",
+    "summary": "Blender 5.3 affiche les gaussian splats mais son export PLY sort vide : cette extension GPL (1.1.1, 13 déc.) exporte les splats édités en PLY sans perte ou en SOG PlayCanvas très léger, et importe le SOG.",
+    "summary_en": "Blender 5.3 displays Gaussian splats but its PLY export comes out empty: this GPL extension (1.1.1, Dec 13) exports edited splats to lossless PLY or very compact PlayCanvas SOG, and imports SOG.",
+    "url": "https://extensions.blender.org/add-ons/gaussian-splat-export/",
+    "tags": [
+      "blender",
+      "addon",
+      "gaussian-splatting"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveau)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "Decal Placer Lite 1.1.2",
+    "name_en": "Decal Placer Lite 1.1.2",
+    "summary": "Extension Blender GPL (1.1.2, 8 déc.) pour poser ses propres décalques (logos, marquages, numéros) à la souris sur un modèle hard-surface, puis les cuire dans sa texture Base Color. 50 décalques CC0 fournis.",
+    "summary_en": "GPL Blender extension (1.1.2, Dec 8) to place your own decals (logos, markings, numbers) on a hard-surface model with the mouse, then bake them into its Base Color texture. Ships with 50 CC0 decals.",
+    "url": "https://extensions.blender.org/add-ons/decal-placer-lite/",
+    "tags": [
+      "blender",
+      "addon",
+      "texturing",
+      "decals"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveau)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "WHIK Studio",
+    "name_en": "WHIK Studio",
+    "summary": "Compositeur nodal gratuit (non libre) de Whik Lab, Windows et Linux : nœuds BlenderLive et BlenderPasses reliés à une session Blender en cours, gaussian splats, OCIO/ACES, Cryptomatte, tracking et keying. Présenté le 16 déc.",
+    "summary_en": "Free (not open source) node-based compositor by Whik Lab for Windows and Linux: BlenderLive and BlenderPasses nodes linked to a running Blender session, Gaussian splats, OCIO/ACES, Cryptomatte, tracking and keying. Featured Dec 16.",
+    "url": "https://whiklab.com/en/downloads",
+    "tags": [
+      "compositing",
+      "vfx",
+      "gaussian-splatting",
+      "blender"
+    ],
+    "source": {
+      "label": "Web — BlenderNation",
+      "label_en": "Web — BlenderNation",
+      "url": "https://www.blendernation.com/2026/12/16/whik-studio-a-free-node-based-compositor-with-a-live-blender-link-and-3d-gaussian-splatting/"
+    }
+  },
+  {
     "date": "2026-12-16",
     "name": "OpenEmber 0.22.0",
     "name_en": "OpenEmber 0.22.0",

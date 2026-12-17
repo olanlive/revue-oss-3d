@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-17 | Relay 1.2.0 (Huge Menace) | blender, addon, modeling, hard-surface | https://github.com/hugemenace/ext_relay | https://olanlive.github.io/revue-oss-3d/#2026-12-17-relay-1-2-0-huge-menace |
+| 2026-12-17 | UVen 1.5.0 (Huge Menace) | blender, addon, uv, baking, texturing | https://github.com/hugemenace/ext_uven | https://olanlive.github.io/revue-oss-3d/#2026-12-17-uven-1-5-0-huge-menace |
+| 2026-12-17 | Gaussian Splat Export 1.1.1 | blender, addon, gaussian-splatting | https://extensions.blender.org/add-ons/gaussian-splat-export/ | https://olanlive.github.io/revue-oss-3d/#2026-12-17-gaussian-splat-export-1-1-1 |
+| 2026-12-17 | Decal Placer Lite 1.1.2 | blender, addon, texturing, decals | https://extensions.blender.org/add-ons/decal-placer-lite/ | https://olanlive.github.io/revue-oss-3d/#2026-12-17-decal-placer-lite-1-1-2 |
+| 2026-12-17 | WHIK Studio | compositing, vfx, gaussian-splatting, blender | https://whiklab.com/en/downloads | https://olanlive.github.io/revue-oss-3d/#2026-12-17-whik-studio |
 | 2026-12-16 | OpenEmber 0.22.0 | vfx, simulation, fire, smoke, vdb | https://github.com/opencodepers/openember | https://olanlive.github.io/revue-oss-3d/#2026-12-16-openember-0-22-0 |
 | 2026-12-16 | Lens FX 1.0.0 | blender, addon, compositing, vfx | https://github.com/lburdier/lens-fx | https://olanlive.github.io/revue-oss-3d/#2026-12-16-lens-fx-1-0-0 |
 | 2026-12-16 | Hardline Lite 1.0.0 | blender, addon, modeling, hard-surface, uv | https://extensions.blender.org/add-ons/hardline-lite/ | https://olanlive.github.io/revue-oss-3d/#2026-12-16-hardline-lite-1-0-0 |
