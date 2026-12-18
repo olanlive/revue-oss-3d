@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-18 | DJV 3.8 | vfx, pipeline, viewer, open-source | https://github.com/grizzlypeak3d/DJV | https://olanlive.github.io/revue-oss-3d/#2026-12-18-djv-3-8 |
+| 2026-12-18 | UVW Box Map 1.0.80 | blender, addon, uv, texturing | https://extensions.blender.org/add-ons/uvw-box-map/ | https://olanlive.github.io/revue-oss-3d/#2026-12-18-uvw-box-map-1-0-80 |
+| 2026-12-18 | TexMesh2GS 1.5.0 | blender, addon, gaussian-splatting | https://github.com/CHU-ZP/TexMesh2GS | https://olanlive.github.io/revue-oss-3d/#2026-12-18-texmesh2gs-1-5-0 |
+| 2026-12-18 | Anvil Level Design | blender, addon, modeling, uv, pipeline | https://github.com/alexjhetherington/anvil-level-design | https://olanlive.github.io/revue-oss-3d/#2026-12-18-anvil-level-design |
+| 2026-12-18 | TPMS Lab 1.0.0 | blender, addon, modeling, procedural | https://extensions.blender.org/add-ons/tpms-lab/ | https://olanlive.github.io/revue-oss-3d/#2026-12-18-tpms-lab-1-0-0 |
 | 2026-12-17 | Relay 1.2.0 (Huge Menace) | blender, addon, modeling, hard-surface | https://github.com/hugemenace/ext_relay | https://olanlive.github.io/revue-oss-3d/#2026-12-17-relay-1-2-0-huge-menace |
 | 2026-12-17 | UVen 1.5.0 (Huge Menace) | blender, addon, uv, baking, texturing | https://github.com/hugemenace/ext_uven | https://olanlive.github.io/revue-oss-3d/#2026-12-17-uven-1-5-0-huge-menace |
 | 2026-12-17 | Gaussian Splat Export 1.1.1 | blender, addon, gaussian-splatting | https://extensions.blender.org/add-ons/gaussian-splat-export/ | https://olanlive.github.io/revue-oss-3d/#2026-12-17-gaussian-splat-export-1-1-1 |

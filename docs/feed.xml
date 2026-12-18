@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DJV 3.8</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-18-djv-3-8</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-18-djv-3-8</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Le lecteur open source de séquences d’images VFX (EXR, DPX, OCIO/OTIO, BSD-3) passe en 3.8 (relayé le 17 déc.) : outils d’annotation avec pelure d’oignon et nouveaux moteurs GPU Vulkan/Metal compatibles HDR.</description>
+      <category>vfx</category>
+      <category>pipeline</category>
+      <category>viewer</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>UVW Box Map 1.0.80</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-18-uvw-box-map-1-0-80</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-18-uvw-box-map-1-0-80</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Modificateur Geometry Nodes de projection UV non destructive inspiré de 3ds Max (boîte, plan, sphère, cylindre, tuyau) avec gizmos interactifs. Mise à jour du 17 déc. : mode Édition, init UV auto et perf viewport (GPL).</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>uv</category>
+      <category>texturing</category>
+    </item>
+    <item>
+      <title>TexMesh2GS 1.5.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-18-texmesh2gs-1-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-18-texmesh2gs-1-5-0</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender et CLI CPU/CUDA (GPL-3.0, actif le 18 déc.) convertissant directement des meshes Blender texturés en fichiers PLY 3D Gaussian Splatting sans entraînement, avec relighting PBR.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>gaussian-splatting</category>
+    </item>
+    <item>
+      <title>Anvil Level Design</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-18-anvil-level-design</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-18-anvil-level-design</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender (GPL-3.0) inspiré de TrenchBroom pour le level design : blockout rapide, application auto de matériaux, gestion UV, navigateurs de prefabs et export GLB soigné (repéré le 17 déc.).</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>modeling</category>
+      <category>uv</category>
+      <category>pipeline</category>
+    </item>
+    <item>
+      <title>TPMS Lab 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-18-tpms-lab-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-18-tpms-lab-1-0-0</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender (GPL-3.0, sorti le 15 déc.) générant des surfaces minimales triplement périodiques sculpturales (Gyroid, Schwarz P/D, Neovius…) avec mixage, déformations et raffinement temps réel.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>modeling</category>
+      <category>procedural</category>
+    </item>
     <item>
       <title>Relay 1.2.0 (Huge Menace)</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-17-relay-1-2-0-huge-menace</link>
@@ -997,55 +1052,6 @@
       <category>blender-addon</category>
       <category>procedural</category>
       <category>pipeline</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>FORMLYNX Inventor Import 1.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-27-formlynx-inventor-import-1-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-27-formlynx-inventor-import-1-1-1</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0100</pubDate>
-      <description>FORMLYNX Inventor Import 1.1.1 (23 nov. 2026) : extension Blender GPL qui importe assemblages .iam et pièces .ipt d'Autodesk Inventor en meshes sans Inventor : noms du navigateur, collections ou empties, couleurs par face, meshes partagés, échelle en mm.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-      <category>cad-retopo</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Pre-Selection Highlight 0.3.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-27-pre-selection-highlight-0-3-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-27-pre-selection-highlight-0-3-0</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Pre-Selection Highlight 0.3.0 : add-on Blender 5.0+ gratuit qui surligne en Edit Mode sommets, arêtes et faces avant le clic et colore l'influence de l'édition proportionnelle, rayon au raccourci façon Maya. La 0.3.0 gère la symétrie topologique (article du 27 nov.).</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>Spirula Studio v2026.11.27</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-27-spirula-studio-v2026-11-27</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-27-spirula-studio-v2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Spirula Studio v2026.11.27 (27 nov. 2026) : l'entraîneur Gaussian Splatting GPL (Vulkan ou CUDA, vidéo → splat → mesh) améliore le meshing et les surfaces peu texturées, réduit la VRAM, ajoute un partitionnement Voronoi et l'export PLY Y-up pour SuperSplat.</description>
-      <category>gaussian-splat</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Softimage Importer 0.3.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-26-softimage-importer-0-3-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-26-softimage-importer-0-3-0</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Softimage Importer 0.3.0 (21 nov. 2026) : extension Blender 5.2+ GPL qui importe les fichiers Softimage sans Softimage : dotXSI 3.0–6.0 et scènes/modèles natifs .scn/.emdl. Géométrie, matériaux, textures, squelettes en armatures, skinning et animations convertis.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Spline Maker 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-26-spline-maker-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-26-spline-maker-1-0-0</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Spline Maker 1.0.0 (22 nov. 2026) : extension Blender GPL pour dessiner et éditer des courbes de Bézier natives à l'ancienne : angles et arcs, sélection sommet/segment/spline, gizmos, insertion et soudure de sommets, profil rectangle ou cercle balayé en live le long de la spline.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
       <category>open-source</category>
     </item>
   </channel>

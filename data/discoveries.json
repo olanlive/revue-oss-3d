@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-18",
+    "name": "DJV 3.8",
+    "name_en": "DJV 3.8",
+    "summary": "Le lecteur open source de séquences d’images VFX (EXR, DPX, OCIO/OTIO, BSD-3) passe en 3.8 (relayé le 17 déc.) : outils d’annotation avec pelure d’oignon et nouveaux moteurs GPU Vulkan/Metal compatibles HDR.",
+    "summary_en": "The open-source VFX image sequence viewer (EXR, DPX, OCIO/OTIO, BSD-3) hits 3.8 (covered Dec 17), adding shot annotation tools with onion skinning plus new HDR-capable Vulkan and Metal GPU render engines.",
+    "url": "https://github.com/grizzlypeak3d/DJV",
+    "tags": [
+      "vfx",
+      "pipeline",
+      "viewer",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — CG Channel (free)",
+      "label_en": "Web — CG Channel (free)",
+      "url": "https://www.cgchannel.com/2026/12/get-free-vfx-image-viewer-djv-3-8-and-its-new-79-studio-edition/"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "UVW Box Map 1.0.80",
+    "name_en": "UVW Box Map 1.0.80",
+    "summary": "Modificateur Geometry Nodes de projection UV non destructive inspiré de 3ds Max (boîte, plan, sphère, cylindre, tuyau) avec gizmos interactifs. Mise à jour du 17 déc. : mode Édition, init UV auto et perf viewport (GPL).",
+    "summary_en": "Non-destructive Geometry Nodes UV projection modifier inspired by 3ds Max (box, plane, sphere, cylinder, pipe) with interactive gizmos. Dec 17 update adds Edit Mode support, auto UV map init and viewport speedups (GPL).",
+    "url": "https://extensions.blender.org/add-ons/uvw-box-map/",
+    "tags": [
+      "blender",
+      "addon",
+      "uv",
+      "texturing"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/uvw-box-map/"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "TexMesh2GS 1.5.0",
+    "name_en": "TexMesh2GS 1.5.0",
+    "summary": "Add-on Blender et CLI CPU/CUDA (GPL-3.0, actif le 18 déc.) convertissant directement des meshes Blender texturés en fichiers PLY 3D Gaussian Splatting sans entraînement, avec relighting PBR.",
+    "summary_en": "Blender add-on and CPU/CUDA CLI (GPL-3.0, active Dec 18) that converts textured Blender meshes directly into 3D Gaussian Splatting PLY files without training, with PBR relighting support.",
+    "url": "https://github.com/CHU-ZP/TexMesh2GS",
+    "tags": [
+      "blender",
+      "addon",
+      "gaussian-splatting"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — topic blender-addon",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "Anvil Level Design",
+    "name_en": "Anvil Level Design",
+    "summary": "Add-on Blender (GPL-3.0) inspiré de TrenchBroom pour le level design : blockout rapide, application auto de matériaux, gestion UV, navigateurs de prefabs et export GLB soigné (repéré le 17 déc.).",
+    "summary_en": "TrenchBroom-inspired Blender add-on (GPL-3.0) for game level design: fast blockout, automated material application, UV management, prefab browsers and streamlined GLB export (spotted Dec 17).",
+    "url": "https://github.com/alexjhetherington/anvil-level-design",
+    "tags": [
+      "blender",
+      "addon",
+      "modeling",
+      "uv",
+      "pipeline"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2133683666769637721"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "TPMS Lab 1.0.0",
+    "name_en": "TPMS Lab 1.0.0",
+    "summary": "Add-on Blender (GPL-3.0, sorti le 15 déc.) générant des surfaces minimales triplement périodiques sculpturales (Gyroid, Schwarz P/D, Neovius…) avec mixage, déformations et raffinement temps réel.",
+    "summary_en": "Blender add-on (GPL-3.0, released Dec 15) generating sculptural triply periodic minimal surfaces (Gyroid, Schwarz P/D, Neovius…) with surface blending, space deformations and real-time refinement.",
+    "url": "https://extensions.blender.org/add-ons/tpms-lab/",
+    "tags": [
+      "blender",
+      "addon",
+      "modeling",
+      "procedural"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/tpms-lab/"
+    }
+  },
+  {
     "date": "2026-12-17",
     "name": "Relay 1.2.0 (Huge Menace)",
     "name_en": "Relay 1.2.0 (Huge Menace)",
