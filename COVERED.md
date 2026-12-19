@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-19 | Physika 0.2.1 | blender, addon, simulation, vfx, open-source | https://github.com/voyager-so/physika | https://olanlive.github.io/revue-oss-3d/#2026-12-19-physika-0-2-1 |
+| 2026-12-19 | BQuad Remesher 0.1.1 | blender, addon, modeling, retopology, open-source | https://github.com/kmrxd/bquad-remesher | https://olanlive.github.io/revue-oss-3d/#2026-12-19-bquad-remesher-0-1-1 |
+| 2026-12-19 | Aertak Reality Studio 0.5.6 | gaussian-splatting, photogrammetry, reconstruction, open-source | https://github.com/MiroRavaProj/Aertak-Reality-Studio | https://olanlive.github.io/revue-oss-3d/#2026-12-19-aertak-reality-studio-0-5-6 |
+| 2026-12-19 | Stageloom 0.8.2 | blender, addon, procedural, modeling, pipeline | https://github.com/miscasquel/stageloom | https://olanlive.github.io/revue-oss-3d/#2026-12-19-stageloom-0-8-2 |
+| 2026-12-19 | ReSeam 0.1.0 | uv, texturing, pipeline, open-source | https://github.com/hamsterjiang23/ReSeam-Skill | https://olanlive.github.io/revue-oss-3d/#2026-12-19-reseam-0-1-0 |
 | 2026-12-18 | DJV 3.8 | vfx, pipeline, viewer, open-source | https://github.com/grizzlypeak3d/DJV | https://olanlive.github.io/revue-oss-3d/#2026-12-18-djv-3-8 |
 | 2026-12-18 | UVW Box Map 1.0.80 | blender, addon, uv, texturing | https://extensions.blender.org/add-ons/uvw-box-map/ | https://olanlive.github.io/revue-oss-3d/#2026-12-18-uvw-box-map-1-0-80 |
 | 2026-12-18 | TexMesh2GS 1.5.0 | blender, addon, gaussian-splatting | https://github.com/CHU-ZP/TexMesh2GS | https://olanlive.github.io/revue-oss-3d/#2026-12-18-texmesh2gs-1-5-0 |

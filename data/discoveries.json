@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-19",
+    "name": "Physika 0.2.1",
+    "name_en": "Physika 0.2.1",
+    "summary": "Moteur physique open source de corps rigides, fracture et destruction pour Blender 4.5+ (MIT/Apache-2.0, add-on GPL-3.0, v0.2.1 du 17 déc.) : bake CPU 2,4× à 21,9× plus rapide que Blender natif, aussi pilotable par agents de code.",
+    "summary_en": "Open-source rigid-body, fracture and destruction physics engine for Blender 4.5+ (MIT/Apache-2.0, GPL-3.0 add-on, v0.2.1 on Dec 17): CPU bakes 2.4×–21.9× faster than native Blender, also scriptable by coding agents.",
+    "url": "https://github.com/voyager-so/physika",
+    "tags": [
+      "blender",
+      "addon",
+      "simulation",
+      "vfx",
+      "open-source"
+    ],
+    "source": {
+      "label": "Mastodon — @axylusion",
+      "label_en": "Mastodon — @axylusion",
+      "url": "https://mastodon.social/@axylusion/117807073292118175"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "BQuad Remesher 0.1.1",
+    "name_en": "BQuad Remesher 0.1.1",
+    "summary": "Add-on Blender 5.0+ de retopologie quad en un clic (GPL-3.0, v0.1.1 du 19 déc.) basé sur QuadWild Bi-MDF et QRemeshify : solveur hors processus, cible de quads, symétrie, courbes guides, densité et transfert de données.",
+    "summary_en": "One-click quad remeshing add-on for Blender 5.0+ (GPL-3.0, v0.1.1 on Dec 19) built on QuadWild Bi-MDF and QRemeshify: out-of-process solver, target quad count, symmetry, guide strokes, density control and data transfer.",
+    "url": "https://github.com/kmrxd/bquad-remesher",
+    "tags": [
+      "blender",
+      "addon",
+      "modeling",
+      "retopology",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — topic blender-addon",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Aertak Reality Studio 0.5.6",
+    "name_en": "Aertak Reality Studio 0.5.6",
+    "summary": "Studio open source de photogrammétrie et 3D Gaussian Splatting (BSD-3, v0.5.6 du 19 déc.) transformant photos et vidéos en splats, orthophotos et meshes sur tout GPU Vulkan ou Direct3D 12 (NVIDIA, AMD, Intel), sans CUDA.",
+    "summary_en": "Open-source photogrammetry and 3D Gaussian Splatting studio (BSD-3, v0.5.6 on Dec 19) turning photos and video into splats, orthophotos and surface meshes on any Vulkan or Direct3D 12 GPU (NVIDIA, AMD, Intel), no CUDA needed.",
+    "url": "https://github.com/MiroRavaProj/Aertak-Reality-Studio",
+    "tags": [
+      "gaussian-splatting",
+      "photogrammetry",
+      "reconstruction",
+      "open-source"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2134144192402362608"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Stageloom 0.8.2",
+    "name_en": "Stageloom 0.8.2",
+    "summary": "Extension Blender et plugin Rhino 8/9 Grasshopper via WebSocket local (GPL-3.0, v0.8.2 du 18 déc.) : pilotez des définitions Grasshopper en modificateurs empilables et animables aux côtés des Geometry Nodes (meshes, courbes, SubD, instances).",
+    "summary_en": "Blender extension and Rhino 8/9 Grasshopper plugin over local WebSocket (GPL-3.0, v0.8.2 on Dec 18): run Grasshopper definitions as stackable, keyframeable modifiers alongside Geometry Nodes (meshes, curves, SubD, instances).",
+    "url": "https://github.com/miscasquel/stageloom",
+    "tags": [
+      "blender",
+      "addon",
+      "procedural",
+      "modeling",
+      "pipeline"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — topic blender-addon",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "ReSeam 0.1.0",
+    "name_en": "ReSeam 0.1.0",
+    "summary": "Outil open source en Python / Agent Skill (MIT, v0.1.0 du 18 déc.) qui réorganise les UV fragmentés des modèles 3D générés par IA par parties, optimise le packing des îlots et rebake les textures sur CPU pour faciliter le texturing.",
+    "summary_en": "Open-source Python tool and Agent Skill (MIT, v0.1.0 on Dec 18) that unwraps fragmented UVs on AI-generated 3D models by part, repacks UV islands and rebakes textures on CPU for clean texture painting.",
+    "url": "https://github.com/hamsterjiang23/ReSeam-Skill",
+    "tags": [
+      "uv",
+      "texturing",
+      "pipeline",
+      "open-source"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2134121346733158407"
+    }
+  },
+  {
     "date": "2026-12-18",
     "name": "DJV 3.8",
     "name_en": "DJV 3.8",

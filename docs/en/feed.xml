@@ -5,8 +5,66 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Physika 0.2.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-physika-0-2-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-physika-0-2-1</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source rigid-body, fracture and destruction physics engine for Blender 4.5+ (MIT/Apache-2.0, GPL-3.0 add-on, v0.2.1 on Dec 17): CPU bakes 2.4×–21.9× faster than native Blender, also scriptable by coding agents.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>simulation</category>
+      <category>vfx</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>BQuad Remesher 0.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-bquad-remesher-0-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-bquad-remesher-0-1-1</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>One-click quad remeshing add-on for Blender 5.0+ (GPL-3.0, v0.1.1 on Dec 19) built on QuadWild Bi-MDF and QRemeshify: out-of-process solver, target quad count, symmetry, guide strokes, density control and data transfer.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>modeling</category>
+      <category>retopology</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Aertak Reality Studio 0.5.6</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-aertak-reality-studio-0-5-6</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-aertak-reality-studio-0-5-6</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source photogrammetry and 3D Gaussian Splatting studio (BSD-3, v0.5.6 on Dec 19) turning photos and video into splats, orthophotos and surface meshes on any Vulkan or Direct3D 12 GPU (NVIDIA, AMD, Intel), no CUDA needed.</description>
+      <category>gaussian-splatting</category>
+      <category>photogrammetry</category>
+      <category>reconstruction</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Stageloom 0.8.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-stageloom-0-8-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-stageloom-0-8-2</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender extension and Rhino 8/9 Grasshopper plugin over local WebSocket (GPL-3.0, v0.8.2 on Dec 18): run Grasshopper definitions as stackable, keyframeable modifiers alongside Geometry Nodes (meshes, curves, SubD, instances).</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>procedural</category>
+      <category>modeling</category>
+      <category>pipeline</category>
+    </item>
+    <item>
+      <title>ReSeam 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-reseam-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-19-reseam-0-1-0</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source Python tool and Agent Skill (MIT, v0.1.0 on Dec 18) that unwraps fragmented UVs on AI-generated 3D models by part, repacks UV islands and rebakes textures on CPU for clean texture painting.</description>
+      <category>uv</category>
+      <category>texturing</category>
+      <category>pipeline</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>DJV 3.8</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-18-djv-3-8</link>
@@ -1000,59 +1058,6 @@
       <category>blender-addon</category>
       <category>gaussian-splat</category>
       <category>free</category>
-    </item>
-    <item>
-      <title>Shape Draw 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-28-shape-draw-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-28-shape-draw-0-1-0</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Shape Draw 0.1.0 (Nov 25, 2026): GPL Blender extension, a pen tool for modelling: click out an outline (sharp or curved points) on the ground or any face, then pull it up with the mouse or an exact height, with bevel and a live boolean.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Lightwave Importer (BlenderLight) 2.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-28-lightwave-importer-blenderlight-2-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-28-lightwave-importer-blenderlight-2-0-0</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Lightwave Importer 2.0.0 (published Nov 27, 2026 on extensions.blender.org): imports LightWave LWOB, LWO2 and LWO3 objects into Blender 5.2+: layers, subpatches, UVs, weight maps, morphs, Principled BSDF materials, skelegons to armatures.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
-      <category>import-export</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Animated SOG (.asog)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-28-animated-sog-asog</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-28-animated-sog-asog</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Animated SOG (repo opened Nov 20, 2026, MIT): compact 4D Gaussian splat format (motion, SH, sound) with a Python encoder, a per-frame PLY flip-book pipeline and streaming PlayCanvas/three.js players. 180 PLY frames totalling 3.6 GB fit in 12.4 MB.</description>
-      <category>gaussian-splat</category>
-      <category>4d</category>
-      <category>open-source</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>PERF-GS 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-27-perf-gs-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-27-perf-gs-1-0-0</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0100</pubDate>
-      <description>PERF-GS 1.0.0 (Nov 26, 2026): EA SEED releases a BSD-3 Gaussian Splatting trainer written in Slang, running on Vulkan or D3D12 with no CUDA or PyTorch. A standalone hub runs COLMAP on a photo folder, trains and exports a PLY.</description>
-      <category>gaussian-splat</category>
-      <category>open-source</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>RG Houdini Bridge 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-27-rg-houdini-bridge-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-27-rg-houdini-bridge-1-0-0</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0100</pubDate>
-      <description>RG Houdini Bridge 1.0.0 (Nov 25, 2026): GPL Blender extension that turns Houdini nodes and your own HDAs into live, non-destructive modifiers that update when the mesh changes, with no export step. Needs a local Houdini (tested with Indie, Windows, Blender 5.2).</description>
-      <category>blender-addon</category>
-      <category>procedural</category>
-      <category>pipeline</category>
-      <category>open-source</category>
     </item>
   </channel>
 </rss>
