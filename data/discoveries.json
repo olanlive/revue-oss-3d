@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-12-20",
+    "name": "Vertex Grab Snap 1.0.22",
+    "name_en": "Vertex Grab Snap 1.0.22",
+    "summary": "Extension Blender 4.5+ (GPL-3.0, maj du 18 déc.) pour saisir et aimanter précisément objets, sommets, arêtes, faces et UV à partir d’un point de référence exact — pratique en modélisation et dépliage UV.",
+    "summary_en": "Blender 4.5+ extension (GPL-3.0, updated Dec 18) to grab and snap objects, mesh elements and UVs from an exact reference point — handy for precision modeling and UV layout.",
+    "url": "https://extensions.blender.org/add-ons/vertex-grab-snap",
+    "tags": [
+      "blender",
+      "addon",
+      "modeling",
+      "uv",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Scene Inventory CSV 0.1.0",
+    "name_en": "Scene Inventory CSV 0.1.0",
+    "summary": "Extension Blender 4.2+ (GPL-3.0, publiée le 17 déc.) qui exporte en un clic l’inventaire complet des objets d’une scène en CSV et Markdown pour l’audit d’assets et le suivi de pipeline.",
+    "summary_en": "Blender 4.2+ extension (GPL-3.0, published Dec 17) that exports a complete inventory of every scene object to CSV and Markdown for asset auditing and pipeline tracking.",
+    "url": "https://extensions.blender.org/add-ons/scene-inventory-csv",
+    "tags": [
+      "blender",
+      "addon",
+      "pipeline",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "NeDO Cloth Bridge 0.2.0",
+    "name_en": "NeDO Cloth Bridge 0.2.0",
+    "summary": "Add-on Blender 4.2+ (GPL-3.0, 16 déc.) reliant Blender au solveur neuronal de tissu NeDO (code Apache-2.0, poids pré-entraînés non commerciaux) : simulez un vêtement en un clic sur un personnage animé via cache PC2.",
+    "summary_en": "Blender 4.2+ add-on (GPL-3.0, Dec 16) bridging Blender to the NeDO neural cloth solver (Apache-2.0 code, non-commercial pretrained weights): one-button garment simulation on animated characters returned as a PC2 cache.",
+    "url": "https://github.com/pixelartistry/PixelArtistry-NeDO-Blender",
+    "tags": [
+      "blender",
+      "addon",
+      "simulation",
+      "open-source"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2134553638953742787"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "PixelMatte",
+    "name_en": "PixelMatte",
+    "summary": "Outil open source de détourage alpha VFX (Apache-2.0, 27 nov.) : un transformer de diffusion en espace pixel sans VAE, complété par un High-Pass Refiner, génère un matte haute précision en une seule passe à partir d’une image et d’un trimap.",
+    "summary_en": "Open-source VFX alpha matting tool (Apache-2.0, Nov 27): a VAE-free pixel-space diffusion transformer with a High-Pass Refiner predicts a high-fidelity alpha matte in a single pass from an image and trimap.",
+    "url": "https://github.com/White-YC/pixelmatte",
+    "tags": [
+      "vfx",
+      "compositing",
+      "open-source"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2134212161098441115"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Comfy Tatami",
+    "name_en": "Comfy Tatami",
+    "summary": "Modèle open-weight de Comfy Org (Apache-2.0, usage commercial OK, 16 déc.) générant 5 cartes PBR (base color, normal DirectX, height, roughness, AO) depuis une seule texture, avec nœuds Seamless Tiling natifs dans ComfyUI.",
+    "summary_en": "Comfy Org’s open-weight model (Apache-2.0, commercial use OK, Dec 16) estimating 5 PBR maps (base color, DirectX normal, height, roughness, AO) from a single texture, paired with native Seamless Tiling nodes in ComfyUI.",
+    "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+    "tags": [
+      "texturing",
+      "materials",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — ModelingTechNote",
+      "label_en": "Web — ModelingTechNote",
+      "url": "https://modelingtechnote.com/2026/12/18/comfy-tatami/"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "SoftIcon Splat Viewer 1.1.0",
+    "name_en": "SoftIcon Splat Viewer 1.1.0",
+    "summary": "Plugin WordPress gratuit (v1.1.0 du 18 déc.) pour afficher des scans 3D Gaussian Splatting (.spz, .ply, .splat, .ksplat, .sog) via Spark 2.4 et Three.js, avec visite guidée, règle calibrée, boîte de découpe et zéro tracking.",
+    "summary_en": "Free WordPress plugin (v1.1.0 on Dec 18) displaying 3D Gaussian Splatting scans (.spz, .ply, .splat, .ksplat, .sog) via Spark 2.4 and Three.js, adding guided tours, a calibrated ruler, crop box and zero tracking.",
+    "url": "https://wordpress.org/plugins/softicon-splat-viewer/",
+    "tags": [
+      "gaussian-splatting",
+      "viewer",
+      "web"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields",
+      "label_en": "Web — Radiance Fields",
+      "url": "https://radiancefields.com/softicon-splat-viewer-1-1-adds-measuring-to-wordpress"
+    }
+  },
+  {
     "date": "2026-12-19",
     "name": "Physika 0.2.1",
     "name_en": "Physika 0.2.1",

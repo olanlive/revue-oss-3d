@@ -7,6 +7,12 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-20 | Vertex Grab Snap 1.0.22 | blender, addon, modeling, uv, open-source | https://extensions.blender.org/add-ons/vertex-grab-snap | https://olanlive.github.io/revue-oss-3d/#2026-12-20-vertex-grab-snap-1-0-22 |
+| 2026-12-20 | Scene Inventory CSV 0.1.0 | blender, addon, pipeline, open-source | https://extensions.blender.org/add-ons/scene-inventory-csv | https://olanlive.github.io/revue-oss-3d/#2026-12-20-scene-inventory-csv-0-1-0 |
+| 2026-12-20 | NeDO Cloth Bridge 0.2.0 | blender, addon, simulation, open-source | https://github.com/pixelartistry/PixelArtistry-NeDO-Blender | https://olanlive.github.io/revue-oss-3d/#2026-12-20-nedo-cloth-bridge-0-2-0 |
+| 2026-12-20 | PixelMatte | vfx, compositing, open-source | https://github.com/White-YC/pixelmatte | https://olanlive.github.io/revue-oss-3d/#2026-12-20-pixelmatte |
+| 2026-12-20 | Comfy Tatami | texturing, materials, open-source | https://huggingface.co/Comfy-Org/Comfy-Tatami | https://olanlive.github.io/revue-oss-3d/#2026-12-20-comfy-tatami |
+| 2026-12-20 | SoftIcon Splat Viewer 1.1.0 | gaussian-splatting, viewer, web | https://wordpress.org/plugins/softicon-splat-viewer/ | https://olanlive.github.io/revue-oss-3d/#2026-12-20-softicon-splat-viewer-1-1-0 |
 | 2026-12-19 | Physika 0.2.1 | blender, addon, simulation, vfx, open-source | https://github.com/voyager-so/physika | https://olanlive.github.io/revue-oss-3d/#2026-12-19-physika-0-2-1 |
 | 2026-12-19 | BQuad Remesher 0.1.1 | blender, addon, modeling, retopology, open-source | https://github.com/kmrxd/bquad-remesher | https://olanlive.github.io/revue-oss-3d/#2026-12-19-bquad-remesher-0-1-1 |
 | 2026-12-19 | Aertak Reality Studio 0.5.6 | gaussian-splatting, photogrammetry, reconstruction, open-source | https://github.com/MiroRavaProj/Aertak-Reality-Studio | https://olanlive.github.io/revue-oss-3d/#2026-12-19-aertak-reality-studio-0-5-6 |

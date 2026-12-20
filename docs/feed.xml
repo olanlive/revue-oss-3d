@@ -5,8 +5,72 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vertex Grab Snap 1.0.22</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-20-vertex-grab-snap-1-0-22</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-20-vertex-grab-snap-1-0-22</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender 4.5+ (GPL-3.0, maj du 18 déc.) pour saisir et aimanter précisément objets, sommets, arêtes, faces et UV à partir d’un point de référence exact — pratique en modélisation et dépliage UV.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>modeling</category>
+      <category>uv</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Scene Inventory CSV 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-20-scene-inventory-csv-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-20-scene-inventory-csv-0-1-0</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender 4.2+ (GPL-3.0, publiée le 17 déc.) qui exporte en un clic l’inventaire complet des objets d’une scène en CSV et Markdown pour l’audit d’assets et le suivi de pipeline.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>pipeline</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>NeDO Cloth Bridge 0.2.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-20-nedo-cloth-bridge-0-2-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-20-nedo-cloth-bridge-0-2-0</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender 4.2+ (GPL-3.0, 16 déc.) reliant Blender au solveur neuronal de tissu NeDO (code Apache-2.0, poids pré-entraînés non commerciaux) : simulez un vêtement en un clic sur un personnage animé via cache PC2.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>simulation</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>PixelMatte</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-20-pixelmatte</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-20-pixelmatte</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Outil open source de détourage alpha VFX (Apache-2.0, 27 nov.) : un transformer de diffusion en espace pixel sans VAE, complété par un High-Pass Refiner, génère un matte haute précision en une seule passe à partir d’une image et d’un trimap.</description>
+      <category>vfx</category>
+      <category>compositing</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Comfy Tatami</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-20-comfy-tatami</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-20-comfy-tatami</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Modèle open-weight de Comfy Org (Apache-2.0, usage commercial OK, 16 déc.) générant 5 cartes PBR (base color, normal DirectX, height, roughness, AO) depuis une seule texture, avec nœuds Seamless Tiling natifs dans ComfyUI.</description>
+      <category>texturing</category>
+      <category>materials</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>SoftIcon Splat Viewer 1.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-20-softicon-splat-viewer-1-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-20-softicon-splat-viewer-1-1-0</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Plugin WordPress gratuit (v1.1.0 du 18 déc.) pour afficher des scans 3D Gaussian Splatting (.spz, .ply, .splat, .ksplat, .sog) via Spark 2.4 et Three.js, avec visite guidée, règle calibrée, boîte de découpe et zéro tracking.</description>
+      <category>gaussian-splatting</category>
+      <category>viewer</category>
+      <category>web</category>
+    </item>
     <item>
       <title>Physika 0.2.1</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-19-physika-0-2-1</link>
@@ -995,69 +1059,6 @@
       <category>modeling</category>
       <category>retopology</category>
       <category>open-source</category>
-    </item>
-    <item>
-      <title>Smart Anchor UV 1.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-30-smart-anchor-uv-1-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-30-smart-anchor-uv-1-1-0</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Smart Anchor UV 1.1.0 (28 nov. 2026, GPL) : extension Blender 4.2+ qui déforme la géométrie à partir d’éditions UV, pour retoucher textures et dimensions UV en lot ou réduire un LOD sans trous. La 1.1.0 (bêta) sort du seul cas des boîtes à six quads.</description>
-      <category>blender-addon</category>
-      <category>uv</category>
-      <category>modeling</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Topology Patches 1.5.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-29-topology-patches-1-5-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-29-topology-patches-1-5-0</guid>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Topology Patches 1.5.0 (23 nov. 2026, GPL) : add-on Blender 5.3 qui remplace des faces d’un mesh par un « patch » étiré pour que son bord tombe sur les vertices existants, puis soudé. Pour kitbasher trous, grilles et panneaux sans booléens ni casser le flux d’arêtes.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Light Data Extractor 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-29-light-data-extractor-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-29-light-data-extractor-1-0-0</guid>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Light Data Extractor 1.0.0 (27 nov. 2026, GPL) : add-on Blender gratuit dont les lumières prennent couleur et intensité d’une zone de votre plan (fenêtre, écran, feu), image par image, en live ou bakées en keyframes. Panneau After Effects et pont LDE Bridge en option.</description>
-      <category>blender-addon</category>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>GSplatKit 0.9.9</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-29-gsplatkit-0-9-9</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-29-gsplatkit-0-9-9</guid>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate>
-      <description>GSplatKit 0.9.9 (28 nov. 2026, MIT) : plugin gratuit qui amène les splats 3DGS (.ply) dans Foundry Modo : vrais gaussiens dans le viewport, nettoyage live puis bake en PLY, déformation via les déformeurs Modo et lien vers le nœud Gaussian Splat d’Octane.</description>
-      <category>gaussian-splat</category>
-      <category>open-source</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Industrial CG Platform 5.3.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-28-industrial-cg-platform-5-3-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-28-industrial-cg-platform-5-3-0</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Industrial CG Platform 5.3.0 (23 nov. 2026) : fork libre de Blender orienté VFX film (Deep EXR, overscan, light groups) recalé sur Blender 5.3.0. Le Deep EXR de Cycles gère désormais le World Volume natif, avec un échantillon lointain pour le brouillard infini.</description>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>rendering</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Better Gaussian Splat Importer 0.9.0 (KIRI Engine)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-11-28-better-gaussian-splat-importer-0-9-0-kiri-engine</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-11-28-better-gaussian-splat-importer-0-9-0-kiri-engine</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Better Gaussian Splat Importer 0.9.0 (25 nov. 2026) : add-on gratuit de KIRI Engine pour Blender 5.3 qui ajoute à File &gt; Import les splats SOG, SPLAT, KSPLAT, PLY compressé et XGRIDS LCC/LCC2, convertis localement en splats natifs Blender.</description>
-      <category>blender-addon</category>
-      <category>gaussian-splat</category>
-      <category>free</category>
     </item>
   </channel>
 </rss>
