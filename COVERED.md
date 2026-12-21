@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-21 | Blenda 4D 1.0.11 | blender, addon, procedural, simulation, open-source | https://github.com/recon007jf/Blenda4D | https://olanlive.github.io/revue-oss-3d/#2026-12-21-blenda-4d-1-0-11 |
+| 2026-12-21 | OxyBrush 5.6.0 | sculpt, modeling, open-source | https://github.com/crisprintsstuff/OxyBrush | https://olanlive.github.io/revue-oss-3d/#2026-12-21-oxybrush-5-6-0 |
+| 2026-12-21 | ModuleModo 0.29.0 | blender, addon, modeling, procedural, open-source | https://extensions.blender.org/add-ons/house-modules | https://olanlive.github.io/revue-oss-3d/#2026-12-21-modulemodo-0-29-0 |
+| 2026-12-21 | Import .KRA as Mesh Planes 1.0.1 | blender, addon, texturing, pipeline, open-source | https://extensions.blender.org/add-ons/import-kra-as-mesh-planes | https://olanlive.github.io/revue-oss-3d/#2026-12-21-import-kra-as-mesh-planes-1-0-1 |
+| 2026-12-21 | NOP (Houdini Network Viewer) 0.1.0-alpha.8 | vfx, pipeline, web, open-source | https://github.com/emil-judin/nop-houdini-network-viewer | https://olanlive.github.io/revue-oss-3d/#2026-12-21-nop-houdini-network-viewer-0-1-0-alpha-8 |
 | 2026-12-20 | Vertex Grab Snap 1.0.22 | blender, addon, modeling, uv, open-source | https://extensions.blender.org/add-ons/vertex-grab-snap | https://olanlive.github.io/revue-oss-3d/#2026-12-20-vertex-grab-snap-1-0-22 |
 | 2026-12-20 | Scene Inventory CSV 0.1.0 | blender, addon, pipeline, open-source | https://extensions.blender.org/add-ons/scene-inventory-csv | https://olanlive.github.io/revue-oss-3d/#2026-12-20-scene-inventory-csv-0-1-0 |
 | 2026-12-20 | NeDO Cloth Bridge 0.2.0 | blender, addon, simulation, open-source | https://github.com/pixelartistry/PixelArtistry-NeDO-Blender | https://olanlive.github.io/revue-oss-3d/#2026-12-20-nedo-cloth-bridge-0-2-0 |

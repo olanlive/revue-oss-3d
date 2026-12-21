@@ -1,5 +1,102 @@
 [
   {
+    "date": "2026-12-21",
+    "name": "Blenda 4D 1.0.11",
+    "name_en": "Blenda 4D 1.0.11",
+    "summary": "Add-on Blender 5.2+ (GPL-3.0, sortie 1.0 relayée le 20 déc.) offrant un espace de travail motion design avec particules, dynamiques, volumes, 17 primitives éditables et un lecteur .c4d natif en lecture seule.",
+    "summary_en": "Blender 5.2+ add-on (GPL-3.0, 1.0 release covered Dec 20) bringing a motion design workspace with particles, dynamics, volumes, 17 editable primitives and a read-only .c4d scene reader built from scratch.",
+    "url": "https://github.com/recon007jf/Blenda4D",
+    "tags": [
+      "blender",
+      "addon",
+      "procedural",
+      "simulation",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — BlenderNation",
+      "label_en": "Web — BlenderNation",
+      "url": "https://www.blendernation.com/2026/12/20/blenda-4d-1-0-released-free-motion-design-add-on-adds-particles-dynamics-and-volumes/"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "OxyBrush 5.6.0",
+    "name_en": "OxyBrush 5.6.0",
+    "summary": "Logiciel open source de sculpture numérique 3D écrit en Rust (MIT/Apache-2.0, v5.6.0 du 18 déc.) pour Windows, Linux et macOS : interface épurée, 16 brosses et sculpture réactive sur maillages denses.",
+    "summary_en": "Open-source 3D digital sculpting app written in Rust (MIT/Apache-2.0, v5.6.0 on Dec 18) for Windows, Linux and macOS: minimal canvas-first UI, 16 brushes and responsive sculpting on dense meshes.",
+    "url": "https://github.com/crisprintsstuff/OxyBrush",
+    "tags": [
+      "sculpt",
+      "modeling",
+      "open-source"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2134785923669807530"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "ModuleModo 0.29.0",
+    "name_en": "ModuleModo 0.29.0",
+    "summary": "Extension Blender 5.2+ (GPL-3.0, publiée le 17 déc.) générant des modules de murs low-poly procéduraux avec ouvertures de fenêtres et de portes paramétrables — idéal pour prototyper vite des bâtiments.",
+    "summary_en": "Blender 5.2+ extension (GPL-3.0, published Dec 17) generating procedural low-poly wall modules with configurable window and door openings — handy for fast architectural blockouts.",
+    "url": "https://extensions.blender.org/add-ons/house-modules",
+    "tags": [
+      "blender",
+      "addon",
+      "modeling",
+      "procedural",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Import .KRA as Mesh Planes 1.0.1",
+    "name_en": "Import .KRA as Mesh Planes 1.0.1",
+    "summary": "Extension Blender 4.2+ (GPL-3.0, publiée le 18 déc.) permettant d’importer directement des fichiers projet Krita (.kra) en plans texturés dans la scène 3D — pratique entre peinture 2D et textures Blender.",
+    "summary_en": "Blender 4.2+ extension (GPL-3.0, published Dec 18) that imports Krita .kra project files directly as textured mesh planes — handy for bridging 2D concept painting and Blender texturing workflows.",
+    "url": "https://extensions.blender.org/add-ons/import-kra-as-mesh-planes",
+    "tags": [
+      "blender",
+      "addon",
+      "texturing",
+      "pipeline",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "NOP (Houdini Network Viewer) 0.1.0-alpha.8",
+    "name_en": "NOP (Houdini Network Viewer) 0.1.0-alpha.8",
+    "summary": "Visionneuse web interactive open source (MIT, alpha 0.1.0-alpha.8, maj du 21 déc.) pour réseaux nodaux SideFX Houdini : exportez en JSON via l’outil shelf et partagez graphes, sous-réseaux, paramètres et code VEX.",
+    "summary_en": "Open-source interactive web viewer (MIT, v0.1.0-alpha.8, updated Dec 21) for SideFX Houdini node networks: export JSON via the Houdini shelf tool and embed zoomable graphs, subnetworks, parameters and VEX code.",
+    "url": "https://github.com/emil-judin/nop-houdini-network-viewer",
+    "tags": [
+      "vfx",
+      "pipeline",
+      "web",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic vfx",
+      "label_en": "GitHub — topic vfx",
+      "url": "https://github.com/topics/vfx"
+    }
+  },
+  {
     "date": "2026-12-20",
     "name": "Vertex Grab Snap 1.0.22",
     "name_en": "Vertex Grab Snap 1.0.22",

@@ -5,8 +5,65 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Blenda 4D 1.0.11</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-blenda-4d-1-0-11</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-blenda-4d-1-0-11</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender 5.2+ add-on (GPL-3.0, 1.0 release covered Dec 20) bringing a motion design workspace with particles, dynamics, volumes, 17 editable primitives and a read-only .c4d scene reader built from scratch.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>procedural</category>
+      <category>simulation</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>OxyBrush 5.6.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-oxybrush-5-6-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-oxybrush-5-6-0</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source 3D digital sculpting app written in Rust (MIT/Apache-2.0, v5.6.0 on Dec 18) for Windows, Linux and macOS: minimal canvas-first UI, 16 brushes and responsive sculpting on dense meshes.</description>
+      <category>sculpt</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>ModuleModo 0.29.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-modulemodo-0-29-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-modulemodo-0-29-0</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender 5.2+ extension (GPL-3.0, published Dec 17) generating procedural low-poly wall modules with configurable window and door openings — handy for fast architectural blockouts.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>modeling</category>
+      <category>procedural</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Import .KRA as Mesh Planes 1.0.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-import-kra-as-mesh-planes-1-0-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-import-kra-as-mesh-planes-1-0-1</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender 4.2+ extension (GPL-3.0, published Dec 18) that imports Krita .kra project files directly as textured mesh planes — handy for bridging 2D concept painting and Blender texturing workflows.</description>
+      <category>blender</category>
+      <category>addon</category>
+      <category>texturing</category>
+      <category>pipeline</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>NOP (Houdini Network Viewer) 0.1.0-alpha.8</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-nop-houdini-network-viewer-0-1-0-alpha-8</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-21-nop-houdini-network-viewer-0-1-0-alpha-8</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source interactive web viewer (MIT, v0.1.0-alpha.8, updated Dec 21) for SideFX Houdini node networks: export JSON via the Houdini shelf tool and embed zoomable graphs, subnetworks, parameters and VEX code.</description>
+      <category>vfx</category>
+      <category>pipeline</category>
+      <category>web</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>Vertex Grab Snap 1.0.22</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-20-vertex-grab-snap-1-0-22</link>
@@ -1003,61 +1060,6 @@
       <category>blender-addon</category>
       <category>modeling</category>
       <category>procedural</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>DBS_SplatTrain 0.3.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-01-dbs-splattrain-0-3-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-01-dbs-splattrain-0-3-0</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
-      <description>DBS_SplatTrain 0.3.0 (Nov 30, 2026, MIT): Nuke 17 node that trains a Gaussian splat from an already-tracked shot and brings it back aligned to the track camera. 0.3.0 adds open-source Spirula Studio as a third trainer, after Postshot in 0.2.0 and Brush.</description>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>nuke</category>
-      <category>gaussian-splat</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>spark-shadow 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-01-spark-shadow-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-01-spark-shadow-0-1-0</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
-      <description>spark-shadow 0.1.0 (Nov 30, 2026, MIT): npm package adding real-time shadows to Gaussian splats rendered with Spark/three.js (directional, spot and point lights), with self-shadowing and splat↔mesh shadows, no proxy mesh.</description>
-      <category>gaussian-splat</category>
-      <category>web</category>
-      <category>rendering</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>NURBS Proto 0.13.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-30-nurbs-proto-0-13-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-30-nurbs-proto-0-13-0</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
-      <description>NURBS Proto 0.13.0 (Nov 28, 2026, GPL): Blender 5.0+ add-on for Class-A NURBS surface modeling on NVIDIA’s open-source USD BRep kernel: construction history, booleans, fillets, zebra, STEP export. 0.13.0 adds measuring (length, area, volume, mass) and an F tool menu.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>cad-retopo</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>ZOZO's Contact Solver — Blender add-on 1.0.16</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-30-zozo-s-contact-solver-add-on-blender-1-0-16</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-30-zozo-s-contact-solver-add-on-blender-1-0-16</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
-      <description>ZOZO's Contact Solver (Apache-2.0): open-source contact solver for cloth/shells, solids, rods, rigid bodies and sand. Its Blender add-on 1.0.16 (Nov 28, 2026 build) sets up and runs sims from Blender against a local or remote solver, even from a Mac.</description>
-      <category>blender-addon</category>
-      <category>sim</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>openclare 0.26.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-11-30-openclare-0-26-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-11-30-openclare-0-26-0</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
-      <description>openclare 0.26.0 (Nov 26, 2026, GPL): automatic field-aligned quad retopology, Rust engine plus a Blender 4.2+ add-on (Community edition, installable from an extension repo). Benchmarked against QuadriFlow and AutoRemesher; 0.26.0 pushes multires work forward.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>retopology</category>
       <category>open-source</category>
     </item>
   </channel>
