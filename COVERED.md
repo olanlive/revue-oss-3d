@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-23 | Paintopo 1.2.2 | blender, blender-addon, modeling, cad-retopo, open-source | https://extensions.blender.org/add-ons/paintopo | https://olanlive.github.io/revue-oss-3d/#2026-12-23-paintopo-1-2-2 |
+| 2026-12-23 | Tiling Preview 1.0.1 | blender, blender-addon, uv, texturing, open-source | https://extensions.blender.org/add-ons/tiling-preview | https://olanlive.github.io/revue-oss-3d/#2026-12-23-tiling-preview-1-0-1 |
+| 2026-12-23 | metal-gauss 0.3.0 | gaussian-splat, rendering, open-source | https://github.com/nandometzger/metal-gauss | https://olanlive.github.io/revue-oss-3d/#2026-12-23-metal-gauss-0-3-0 |
+| 2026-12-23 | mini-mesh 0.7.0 | photogrammetry, modeling, open-source | https://github.com/hummat/mini-mesh | https://olanlive.github.io/revue-oss-3d/#2026-12-23-mini-mesh-0-7-0 |
+| 2026-12-23 | VFX Forge | vfx, procedural, web, open-source | https://github.com/kevintngo/vfx-forge | https://olanlive.github.io/revue-oss-3d/#2026-12-23-vfx-forge |
 | 2026-12-21 | Blenda 4D 1.0.11 | blender, addon, procedural, simulation, open-source | https://github.com/recon007jf/Blenda4D | https://olanlive.github.io/revue-oss-3d/#2026-12-21-blenda-4d-1-0-11 |
 | 2026-12-21 | OxyBrush 5.6.0 | sculpt, modeling, open-source | https://github.com/crisprintsstuff/OxyBrush | https://olanlive.github.io/revue-oss-3d/#2026-12-21-oxybrush-5-6-0 |
 | 2026-12-21 | ModuleModo 0.29.0 | blender, addon, modeling, procedural, open-source | https://extensions.blender.org/add-ons/house-modules | https://olanlive.github.io/revue-oss-3d/#2026-12-21-modulemodo-0-29-0 |

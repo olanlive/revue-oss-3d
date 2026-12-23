@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Paintopo 1.2.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-23-paintopo-1-2-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-23-paintopo-1-2-2</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender 5.2+ de retopologie (GPL-3.0+, v1.2.2 du 22 déc.) permettant de dessiner la topologie low-poly sur un maillage high-poly en mode Point (façon Maya Quad Draw) ou Face avec remplissage automatique de quads.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>cad-retopo</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Tiling Preview 1.0.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-23-tiling-preview-1-0-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-23-tiling-preview-1-0-1</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender 5.0+ (GPL-3.0+, v1.0.1 du 20 déc.) affichant la répétition de textures dans l'UV Editor (toutes directions, U ou V), avec décalage d'une demi-tuile pour repérer les raccords et accès rapide aux maps PBR.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>uv</category>
+      <category>texturing</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>metal-gauss 0.3.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-23-metal-gauss-0-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-23-metal-gauss-0-3-0</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Outil 3D Gaussian Splatting natif Metal pour Apple Silicon (MIT, v0.3.0 du 22 déc.) : rasteriseur différentiable forward/backward sur PyTorch MPS sans CUDA ni Xcode, désormais installable via PyPI.</description>
+      <category>gaussian-splat</category>
+      <category>rendering</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>mini-mesh 0.7.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-23-mini-mesh-0-7-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-23-mini-mesh-0-7-0</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Pipeline open source de photogrammétrie (MIT, v0.7.0 du 18 déc., mis à jour le 23 déc.) qui reconstruit un maillage 3D détaillé et texturé à partir d'une courte vidéo smartphone, prêt à lancer via Docker sur GPU NVIDIA.</description>
+      <category>photogrammetry</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>VFX Forge</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-23-vfx-forge</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-23-vfx-forge</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Moteur WebGL2/GLSL open source d'effets visuels procéduraux (MIT, mis en ligne le 22 déc.) proposant 15 scènes temps réel (feu, givre, portails, météore) calculées uniquement par shaders, sans textures ni modèles 3D.</description>
+      <category>vfx</category>
+      <category>procedural</category>
+      <category>web</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>Blenda 4D 1.0.11</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-21-blenda-4d-1-0-11</link>
@@ -1004,62 +1059,6 @@
       <category>blender-addon</category>
       <category>gaussian-splat</category>
       <category>geometry-nodes</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>DLSSR 1.2.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-02-dlssr-1-2-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-02-dlssr-1-2-0</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender 5.3+ GPL qui applique la DLSS Ray Reconstruction de NVIDIA (réservée au viewport) aux rendus finaux Cycles : images, animations, passes et compositeur conservés, file de rendu. La 1.2.0 (26 nov. 2026) rend dans la session ouverte, comme F12. GPU RTX requis.</description>
-      <category>blender-addon</category>
-      <category>rendering</category>
-      <category>cycles</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>AmbientCG Browser 1.1.2</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-02-ambientcg-browser-1-1-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-02-ambientcg-browser-1-1-2</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Extension Blender 4.2+ GPL (non officielle) qui cherche dans ambientCG depuis la sidebar et ajoute matériaux CC0 (1K à 16K, UV ou projection Box/Sphere/Tube) et HDRI, avec cache hors ligne et API Python. 1.1.2 le 20 nov. 2026.</description>
-      <category>blender-addon</category>
-      <category>textures</category>
-      <category>assets</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Polygraph 1.0.3</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-02-polygraph-1-0-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-02-polygraph-1-0-3</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Extension Blender GPL publiée le 22 nov. 2026 (1.0.3 le 1er déc.) : compte les vertices tels que glTF, Unreal ou Unity les recevront, compare à des budgets (Quest 3, Roblox, mobile…), 21 vérifications de mesh, LOD, heatmap de triangles et rapport HTML.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>game-assets</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>QuadForge 0.21.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-01-quadforge-0-21-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-01-quadforge-0-21-0</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
-      <description>QuadForge 0.21.0 (1er déc. 2026, GPL) : add-on Blender de remaillage quads/triangles piloté par FORGE, son moteur Rust, pour sculpts et pièces CAO. La 0.21.0 ajoute un mode Sculpt (remesh rapide sur place, Face Sets et masque conservés) et corrige une fuite mémoire.</description>
-      <category>blender-addon</category>
-      <category>cad-retopo</category>
-      <category>modeling</category>
-      <category>sculpt</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Tech Cables 1.5.2</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-01-tech-cables-1-5-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-01-tech-cables-1-5-2</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Tech Cables 1.5.2 (18 nov. 2026, GPL) : extension Blender 4.2+ qui enroule un mesh de faisceaux de câbles sci-fi éditables (11 presets, boîtes de zone, sortie en splines, UV prêtes pour le jeu). La 1.5.2 supprime l’évaluation automatique au profit d’un bouton Update Cables.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>procedural</category>
       <category>open-source</category>
     </item>
   </channel>
