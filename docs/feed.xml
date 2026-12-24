@@ -5,8 +5,68 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DirectDim 1.2.3</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-24-directdim-1-2-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-24-directdim-1-2-3</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender 4.2–5.3+ (GPL-3.0+, approuvé fin déc.) apportant l'édition numérique directe façon Rhino dans le Viewport 3D : cliquez sur une cote live (arête, angle, chanfrein, cercle, épaisseur) et tapez la valeur sans passer par le panneau N.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>cad-retopo</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Node Cleanup 1.0.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-24-node-cleanup-1-0-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-24-node-cleanup-1-0-2</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender 5.1+ (GPL-3.0+, approuvé fin déc.) réorganisant en un clic tout graphe de Geometry Nodes, shaders ou compositing en colonnes compactes et lisibles, tout en préservant les frames, en routant les longs liens et en fusionnant les doublons.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>geometry-nodes</category>
+      <category>compositing</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Flexora 1.10.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-24-flexora-1-10-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-24-flexora-1-10-0</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender de simulation textile (Apache-2.0, v1.10.0 du 24 déc.) dédié aux déchirures, mailles tricotées et filets cassables : anime les points de prise, simule les brins couche par couche et bake vers des caches de maillage natifs.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>sim</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>InstantGS</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-24-instantgs</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-24-instantgs</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Implémentation officielle open source (Apache-2.0, code publié le 22 déc., mis à jour le 24 déc.) d'InstantGS, qui repense l'entraînement de 3D Gaussian Splatting pour reconstruire des scènes en moins d'une seconde.</description>
+      <category>gaussian-splat</category>
+      <category>gaussian-splatting</category>
+      <category>rendering</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>mesh-2-hair</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-24-mesh-2-hair</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-24-mesh-2-hair</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Application WebGPU open source (MIT, repérée le 24 déc.) convertissant les cheveux bakés d'un portrait GLB en courbes 3D coiffables (brosses peigner, couper, lisser), avec reconstruction de la peau et export Alembic UE5/MetaHuman, OBJ, JSON et GLB.</description>
+      <category>modeling</category>
+      <category>web</category>
+      <category>pipeline</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Paintopo 1.2.2</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-23-paintopo-1-2-2</link>
@@ -1007,58 +1067,6 @@
       <description>Nouvelle extension Blender GPL, à prix libre dès 0 $ (2 déc. 2026) : plusieurs looks d'une scène dans un seul .blend (lumières, caméra, monde, réglages de rendu, entrées Geometry Nodes), bascule en un clic et file de rendu de toutes les variantes, aussi en ligne de commande.</description>
       <category>blender-addon</category>
       <category>pipeline</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Splat Stage 2.0.0 Beta</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-splat-stage-2-0-0-beta</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-splat-stage-2-0-0-beta</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender 5.3 (code GPL, 39 $ sur Superhive) qui transforme une capture gaussian splat recadrée en asset mesh. La 2.0.0 Beta (1er déc. 2026) ajoute une brosse d'effacement réversible, un mode quads hard surface, 3 LOD avec bakes et un proxy de collision, export GLB/FBX/OBJ.</description>
-      <category>gaussian-splat</category>
-      <category>blender-addon</category>
-      <category>modeling</category>
-    </item>
-    <item>
-      <title>mrv2 1.8.7</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-mrv2-1-8-7</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-mrv2-1-8-7</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Lecteur et outil de review open source pour la VFX et l'animation (calques EXR, annotations, review à distance). La 1.8.7 (2 déc. 2026) ajoute un backend WebGPU expérimental dans le navigateur, un calque vidéo par clip et accélère lecture et lecture EXR.</description>
-      <category>pipeline</category>
-      <category>vfx</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Makeflow CAD 1.33.3 (bêta gratuite)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-03-makeflow-cad-1-33-3-beta-gratuite</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-03-makeflow-cad-1-33-3-beta-gratuite</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Extension Blender 5.2/5.3 gratuite (bêta, Windows) de modélisation solide B-Rep basée sur OpenCASCADE : extrusion push-pull, congés et chanfreins analytiques, filetages, coupe en direct, mesure, export STEP/STL au millimètre. Repérée le 30 nov. 2026 ; la page propose la 1.33.3.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>cad-retopo</category>
-    </item>
-    <item>
-      <title>SuperSplat 3.10.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-02-supersplat-3-10-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-02-supersplat-3-10-0</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Éditeur web open source de gaussian splats (PlayCanvas, MIT). La 3.10.0 (1er déc. 2026) ajoute une fenêtre Render qui prévisualise profondeur de champ et flou de mouvement avant export, un seul moteur GPU pour images et vidéos, et le support des harmoniques sphériques de degré 4.</description>
-      <category>gaussian-splat</category>
-      <category>web</category>
-      <category>rendering</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Splat Rig 0.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-02-splat-rig-0-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-02-splat-rig-0-1-1</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Nouvel add-on Blender GPL (0.1.0 et 0.1.1 le 1er déc. 2026) qui déforme des gaussian splats avec une armature via Geometry Nodes, harmoniques sphériques comprises ; splats natifs de Blender 5.3 ou KIRI 3DGS Render, export PLY posé ou séquence 4D.</description>
-      <category>blender-addon</category>
-      <category>gaussian-splat</category>
-      <category>geometry-nodes</category>
       <category>open-source</category>
     </item>
   </channel>

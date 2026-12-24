@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-24",
+    "name": "DirectDim 1.2.3",
+    "name_en": "DirectDim 1.2.3",
+    "summary": "Add-on Blender 4.2–5.3+ (GPL-3.0+, approuvé fin déc.) apportant l'édition numérique directe façon Rhino dans le Viewport 3D : cliquez sur une cote live (arête, angle, chanfrein, cercle, épaisseur) et tapez la valeur sans passer par le panneau N.",
+    "summary_en": "Blender 4.2–5.3+ add-on (GPL-3.0+, approved late Dec) bringing Rhino-style direct numerical editing to the 3D Viewport: click any live dimension badge (edge, angle, bevel arc, circle, wall thickness) and type a value with no N-panel.",
+    "url": "https://extensions.blender.org/add-ons/direct-dim",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "modeling",
+      "cad-retopo",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Node Cleanup 1.0.2",
+    "name_en": "Node Cleanup 1.0.2",
+    "summary": "Add-on Blender 5.1+ (GPL-3.0+, approuvé fin déc.) réorganisant en un clic tout graphe de Geometry Nodes, shaders ou compositing en colonnes compactes et lisibles, tout en préservant les frames, en routant les longs liens et en fusionnant les doublons.",
+    "summary_en": "Blender 5.1+ add-on (GPL-3.0+, approved late Dec) arranging Geometry Nodes, shader, and compositing trees into compact, low-overlap columns in one click, preserving frames, routing long links, and merging duplicate nodes.",
+    "url": "https://extensions.blender.org/add-ons/node-cleanup",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "geometry-nodes",
+      "compositing",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Flexora 1.10.0",
+    "name_en": "Flexora 1.10.0",
+    "summary": "Add-on Blender de simulation textile (Apache-2.0, v1.10.0 du 24 déc.) dédié aux déchirures, mailles tricotées et filets cassables : anime les points de prise, simule les brins couche par couche et bake vers des caches de maillage natifs.",
+    "summary_en": "Blender cloth simulation add-on (Apache-2.0, v1.10.0 on Dec 24) for tearing, knitted loops, and breakable fishnets: animates grips, simulates individual yarn plies across layers, and bakes to native mesh caches.",
+    "url": "https://github.com/recode2025/Flexora",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "sim",
+      "modeling",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — blender-addon topic",
+      "url": "https://github.com/topics/blender-addon?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "InstantGS",
+    "name_en": "InstantGS",
+    "summary": "Implémentation officielle open source (Apache-2.0, code publié le 22 déc., mis à jour le 24 déc.) d'InstantGS, qui repense l'entraînement de 3D Gaussian Splatting pour reconstruire des scènes en moins d'une seconde.",
+    "summary_en": "Official open-source code (Apache-2.0, released Dec 22, updated Dec 24) for InstantGS, redesigning 3D Gaussian Splatting training to reconstruct scenes in under a second.",
+    "url": "https://github.com/jonggul2/InstantGS",
+    "tags": [
+      "gaussian-splat",
+      "gaussian-splatting",
+      "rendering",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic gaussian-splatting",
+      "label_en": "GitHub — gaussian-splatting topic",
+      "url": "https://github.com/topics/gaussian-splatting?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "name": "mesh-2-hair",
+    "name_en": "mesh-2-hair",
+    "summary": "Application WebGPU open source (MIT, repérée le 24 déc.) convertissant les cheveux bakés d'un portrait GLB en courbes 3D coiffables (brosses peigner, couper, lisser), avec reconstruction de la peau et export Alembic UE5/MetaHuman, OBJ, JSON et GLB.",
+    "summary_en": "Open-source WebGPU app (MIT, spotted Dec 24) converting baked hair on GLB character portraits into groomable 3D curves (comb, cut, smooth brushes) with skin reconstruction and Alembic (UE5/MetaHuman), OBJ, JSON, and GLB export.",
+    "url": "https://github.com/vibegameengine/mesh-2-hair",
+    "tags": [
+      "modeling",
+      "web",
+      "pipeline",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2135903282619097289"
+    }
+  },
+  {
     "date": "2026-12-23",
     "name": "Paintopo 1.2.2",
     "name_en": "Paintopo 1.2.2",

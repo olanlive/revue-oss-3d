@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-24 | DirectDim 1.2.3 | blender, blender-addon, modeling, cad-retopo, open-source | https://extensions.blender.org/add-ons/direct-dim | https://olanlive.github.io/revue-oss-3d/#2026-12-24-directdim-1-2-3 |
+| 2026-12-24 | Node Cleanup 1.0.2 | blender, blender-addon, geometry-nodes, compositing, open-source | https://extensions.blender.org/add-ons/node-cleanup | https://olanlive.github.io/revue-oss-3d/#2026-12-24-node-cleanup-1-0-2 |
+| 2026-12-24 | Flexora 1.10.0 | blender, blender-addon, sim, modeling, open-source | https://github.com/recode2025/Flexora | https://olanlive.github.io/revue-oss-3d/#2026-12-24-flexora-1-10-0 |
+| 2026-12-24 | InstantGS | gaussian-splat, gaussian-splatting, rendering, open-source, emerging | https://github.com/jonggul2/InstantGS | https://olanlive.github.io/revue-oss-3d/#2026-12-24-instantgs |
+| 2026-12-24 | mesh-2-hair | modeling, web, pipeline, open-source, emerging | https://github.com/vibegameengine/mesh-2-hair | https://olanlive.github.io/revue-oss-3d/#2026-12-24-mesh-2-hair |
 | 2026-12-23 | Paintopo 1.2.2 | blender, blender-addon, modeling, cad-retopo, open-source | https://extensions.blender.org/add-ons/paintopo | https://olanlive.github.io/revue-oss-3d/#2026-12-23-paintopo-1-2-2 |
 | 2026-12-23 | Tiling Preview 1.0.1 | blender, blender-addon, uv, texturing, open-source | https://extensions.blender.org/add-ons/tiling-preview | https://olanlive.github.io/revue-oss-3d/#2026-12-23-tiling-preview-1-0-1 |
 | 2026-12-23 | metal-gauss 0.3.0 | gaussian-splat, rendering, open-source | https://github.com/nandometzger/metal-gauss | https://olanlive.github.io/revue-oss-3d/#2026-12-23-metal-gauss-0-3-0 |
