@@ -5,8 +5,67 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CAD Workbench 0.4.47</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-cad-workbench-0-4-47</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-cad-workbench-0-4-47</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Hybrid CAD add-on for Blender (GPL-3.0, v0.4.47 on Dec 24) built on Open CASCADE (OCCT): combines Plasticity-inspired direct modeling (edges/faces, fillets, push/pull) with editable parametric history, exact B-rep geometry, and STEP import/export.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>cad-retopo</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>OM3D Retopo Draw 0.9.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-om3d-retopo-draw-0-9-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-om3d-retopo-draw-0-9-0</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Quad-Draw-style retopology add-on for Blender 4.2–5.3 (GPL-3.0, v0.9.0 on Dec 25) directly over a high-poly reference mesh: drop dots, fill quads, extend borders, insert loops, and relax while staying snapped to the surface.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>cad-retopo</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>ZIPP</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-zipp</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-zipp</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source tool (MIT, released Dec 23, Univ. of Tokyo / RIKEN) for fast pixel-precise 3D reconstruction refinement: aligns points via a lightweight CNN, refines cameras, intrinsics, and 3D points with bundle adjustment, and exports COLMAP models for 3DGS.</description>
+      <category>3d-reconstruction</category>
+      <category>gaussian-splatting</category>
+      <category>photogrammetry</category>
+      <category>pipeline</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Even Divider 0.3.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-even-divider-0-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-even-divider-0-3-0</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender modeling extension (GPL-3.0+, v0.3.0 on Dec 23) that splits meshes into equal bays with exact divider thickness; v0.3.0 adds an always-visible sidebar in both Object and Edit Mode plus F3 search integration.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>AtlasPaint 1.3.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-atlaspaint-1-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-25-atlaspaint-1-3-0</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender texturing/UV extension (GPL-3.0+, v1.3.0 on Dec 16, newly approved) for creating color and gradient texture atlases directly tailored to mesh UVs.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>texturing</category>
+      <category>uv</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>DirectDim 1.2.3</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-24-directdim-1-2-3</link>
@@ -1014,59 +1073,6 @@
       <category>lighting</category>
       <category>rendering</category>
       <category>blender</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Falling Leaves 1.8.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-falling-leaves-1-8-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-falling-leaves-1-8-0</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL) Blender extension: one click creates an emitter, particle leaves and a collision ground so leaves fall and pile up; wind, baking, leaves made from an image, Geometry Nodes assets of scattered leaves. Featured by ModelingTechNote on Dec 3, 2026.</description>
-      <category>simulation</category>
-      <category>geometry-nodes</category>
-      <category>blender</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>TrackLab 0.6.7 beta (Nuke)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-tracklab-0-6-7-beta-nuke</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-04-tracklab-0-6-7-beta-nuke</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free public beta (not open source) for Nuke on Apple Silicon Macs: AI 2D tracking (CoTracker3), camera solve, deforming-surface tracking and one-click Gaussian splat training of the shot (Nuke 17). v0.6.7-beta released Dec 2, 2026.</description>
-      <category>vfx</category>
-      <category>nuke</category>
-      <category>gaussian-splatting</category>
-      <category>tracking</category>
-    </item>
-    <item>
-      <title>OpenDefocus 0.2.3</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-03-opendefocus-0-2-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-03-opendefocus-0-2-3</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (EUPL) OpenFX defocus plugin for Natron and other OFX hosts: GPU-accelerated 2D or depth-based blur (Vulkan/Metal), custom bokeh, cat's eye, astigmatism. 0.2.3 (Dec 3, 2026) speeds up rendering with multithreaded loops and removes background artifacts.</description>
-      <category>vfx</category>
-      <category>compositing</category>
-      <category>natron</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Blender — new FBX exporter (experimental, ufbx_write)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-03-blender-nouvel-exportateur-fbx-experimental-ufbx-write</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-03-blender-nouvel-exportateur-fbx-experimental-ufbx-write</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Aras Pranckevičius opened testing (Dec 2, 2026) of a C++ FBX exporter based on ufbx_write, in 5.4 alpha builds: 2–4× faster, binary or ASCII, correct default scale in Unity, Unreal and Godot, one take per action.</description>
-      <category>pipeline</category>
-      <category>blender</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Scene Variants 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-03-scene-variants-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-03-scene-variants-1-0-0</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
-      <description>New GPL Blender extension, pay what you want from $0 (Dec 2, 2026): several looks of one scene in a single .blend (lights, camera, world, render settings, Geometry Nodes inputs), one-click switching and a render queue for all variants, also from the command line.</description>
-      <category>blender-addon</category>
-      <category>pipeline</category>
       <category>open-source</category>
     </item>
   </channel>

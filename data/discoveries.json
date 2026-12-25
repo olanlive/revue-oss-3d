@@ -1,5 +1,104 @@
 [
   {
+    "date": "2026-12-25",
+    "name": "CAD Workbench 0.4.47",
+    "name_en": "CAD Workbench 0.4.47",
+    "summary": "Add-on CAD hybride pour Blender (GPL-3.0, v0.4.47 du 24 déc.) basé sur Open CASCADE (OCCT) : combine modélisation directe façon Plasticity (arêtes/faces, congés, push/pull) et historique paramétrique éditable, avec géométrie B-rep exacte et import/export STEP.",
+    "summary_en": "Hybrid CAD add-on for Blender (GPL-3.0, v0.4.47 on Dec 24) built on Open CASCADE (OCCT): combines Plasticity-inspired direct modeling (edges/faces, fillets, push/pull) with editable parametric history, exact B-rep geometry, and STEP import/export.",
+    "url": "https://github.com/gromovsky84/CAD-Workbench",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "modeling",
+      "cad-retopo",
+      "open-source"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free)",
+      "label_en": "Blender Artists — Released Add-ons (free)",
+      "url": "https://blenderartists.org/t/cad-workbench/1661712"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "OM3D Retopo Draw 0.9.0",
+    "name_en": "OM3D Retopo Draw 0.9.0",
+    "summary": "Add-on Blender 4.2–5.3 de retopologie façon Quad Draw (GPL-3.0, v0.9.0 du 25 déc.) directement sur un maillage high-poly : pose de points, remplissage de quads, extension de bordures, insertion de boucles et relaxation collés à la surface.",
+    "summary_en": "Quad-Draw-style retopology add-on for Blender 4.2–5.3 (GPL-3.0, v0.9.0 on Dec 25) directly over a high-poly reference mesh: drop dots, fill quads, extend borders, insert loops, and relax while staying snapped to the surface.",
+    "url": "https://github.com/onmars3d-dev/om3d-retopo-draw",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "modeling",
+      "cad-retopo",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — blender-addon topic",
+      "url": "https://github.com/topics/blender-addon?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "ZIPP",
+    "name_en": "ZIPP",
+    "summary": "Outil open source (MIT, publié le 23 déc., Univ. de Tokyo / RIKEN) de raffinement au pixel près des reconstructions 3D : aligne les points par CNN, ajuste caméras, intrinsèques et nuage par bundle adjustment et exporte en COLMAP pour le 3D Gaussian Splatting.",
+    "summary_en": "Open-source tool (MIT, released Dec 23, Univ. of Tokyo / RIKEN) for fast pixel-precise 3D reconstruction refinement: aligns points via a lightweight CNN, refines cameras, intrinsics, and 3D points with bundle adjustment, and exports COLMAP models for 3DGS.",
+    "url": "https://github.com/xth430/zipp",
+    "tags": [
+      "3d-reconstruction",
+      "gaussian-splatting",
+      "photogrammetry",
+      "pipeline",
+      "open-source"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2136326071922700411"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Even Divider 0.3.0",
+    "name_en": "Even Divider 0.3.0",
+    "summary": "Extension Blender de modélisation (GPL-3.0+, v0.3.0 du 23 déc.) qui découpe un volume en travées égales avec une épaisseur de séparateur exacte ; la 0.3.0 ajoute un panneau latéral permanent en modes Objet et Édition ainsi que l'accès via la recherche F3.",
+    "summary_en": "Blender modeling extension (GPL-3.0+, v0.3.0 on Dec 23) that splits meshes into equal bays with exact divider thickness; v0.3.0 adds an always-visible sidebar in both Object and Edit Mode plus F3 search integration.",
+    "url": "https://extensions.blender.org/add-ons/even-divider",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "modeling",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "AtlasPaint 1.3.0",
+    "name_en": "AtlasPaint 1.3.0",
+    "summary": "Extension Blender de texturing/UV (GPL-3.0+, v1.3.0 du 16 déc., approuvée récemment) dédiée à la création rapide d'atlas de textures couleurs et de dégradés directement adaptés aux dépliages UV de vos maillages.",
+    "summary_en": "Blender texturing/UV extension (GPL-3.0+, v1.3.0 on Dec 16, newly approved) for creating color and gradient texture atlases directly tailored to mesh UVs.",
+    "url": "https://extensions.blender.org/add-ons/atlas-paint",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "texturing",
+      "uv",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
     "date": "2026-12-24",
     "name": "DirectDim 1.2.3",
     "name_en": "DirectDim 1.2.3",

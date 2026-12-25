@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-25 | CAD Workbench 0.4.47 | blender, blender-addon, modeling, cad-retopo, open-source | https://github.com/gromovsky84/CAD-Workbench | https://olanlive.github.io/revue-oss-3d/#2026-12-25-cad-workbench-0-4-47 |
+| 2026-12-25 | OM3D Retopo Draw 0.9.0 | blender, blender-addon, modeling, cad-retopo, open-source | https://github.com/onmars3d-dev/om3d-retopo-draw | https://olanlive.github.io/revue-oss-3d/#2026-12-25-om3d-retopo-draw-0-9-0 |
+| 2026-12-25 | ZIPP | 3d-reconstruction, gaussian-splatting, photogrammetry, pipeline, open-source | https://github.com/xth430/zipp | https://olanlive.github.io/revue-oss-3d/#2026-12-25-zipp |
+| 2026-12-25 | Even Divider 0.3.0 | blender, blender-addon, modeling, open-source | https://extensions.blender.org/add-ons/even-divider | https://olanlive.github.io/revue-oss-3d/#2026-12-25-even-divider-0-3-0 |
+| 2026-12-25 | AtlasPaint 1.3.0 | blender, blender-addon, texturing, uv, open-source | https://extensions.blender.org/add-ons/atlas-paint | https://olanlive.github.io/revue-oss-3d/#2026-12-25-atlaspaint-1-3-0 |
 | 2026-12-24 | DirectDim 1.2.3 | blender, blender-addon, modeling, cad-retopo, open-source | https://extensions.blender.org/add-ons/direct-dim | https://olanlive.github.io/revue-oss-3d/#2026-12-24-directdim-1-2-3 |
 | 2026-12-24 | Node Cleanup 1.0.2 | blender, blender-addon, geometry-nodes, compositing, open-source | https://extensions.blender.org/add-ons/node-cleanup | https://olanlive.github.io/revue-oss-3d/#2026-12-24-node-cleanup-1-0-2 |
 | 2026-12-24 | Flexora 1.10.0 | blender, blender-addon, sim, modeling, open-source | https://github.com/recode2025/Flexora | https://olanlive.github.io/revue-oss-3d/#2026-12-24-flexora-1-10-0 |
