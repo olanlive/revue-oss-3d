@@ -7,6 +7,12 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-26 | Stream 0.5.0 | procedural, modeling, sim, open-source, emerging | https://github.com/opencodepers/Stream | https://olanlive.github.io/revue-oss-3d/#2026-12-26-stream-0-5-0 |
+| 2026-12-26 | DMap 0.1.0 | photogrammetry, pipeline, open-source, emerging | https://github.com/cvg/dmap | https://olanlive.github.io/revue-oss-3d/#2026-12-26-dmap-0-1-0 |
+| 2026-12-26 | Landform Terrain Sculpt Tools 1.1.1 | blender, blender-addon, sculpt, modeling, open-source | https://extensions.blender.org/add-ons/landform-terrain-tools | https://olanlive.github.io/revue-oss-3d/#2026-12-26-landform-terrain-sculpt-tools-1-1-1 |
+| 2026-12-26 | Stair Builder 1.13.0 | blender, blender-addon, modeling, procedural, open-source | https://extensions.blender.org/add-ons/stair-builder | https://olanlive.github.io/revue-oss-3d/#2026-12-26-stair-builder-1-13-0 |
+| 2026-12-26 | Video to Grease Pencil 0.5.21 | blender, blender-addon, vfx, compositing, open-source | https://github.com/PepeSchoolLand/video-to-grease-pencil | https://olanlive.github.io/revue-oss-3d/#2026-12-26-video-to-grease-pencil-0-5-21 |
+| 2026-12-26 | ShramkoGSFPV | gaussian-splatting, web, viewer, sim, open-source | https://github.com/AndriiShramko/ShramkoGSFPV | https://olanlive.github.io/revue-oss-3d/#2026-12-26-shramkogsfpv |
 | 2026-12-25 | CAD Workbench 0.4.47 | blender, blender-addon, modeling, cad-retopo, open-source | https://github.com/gromovsky84/CAD-Workbench | https://olanlive.github.io/revue-oss-3d/#2026-12-25-cad-workbench-0-4-47 |
 | 2026-12-25 | OM3D Retopo Draw 0.9.0 | blender, blender-addon, modeling, cad-retopo, open-source | https://github.com/onmars3d-dev/om3d-retopo-draw | https://olanlive.github.io/revue-oss-3d/#2026-12-25-om3d-retopo-draw-0-9-0 |
 | 2026-12-25 | ZIPP | 3d-reconstruction, gaussian-splatting, photogrammetry, pipeline, open-source | https://github.com/xth430/zipp | https://olanlive.github.io/revue-oss-3d/#2026-12-25-zipp |

@@ -1,5 +1,124 @@
 [
   {
+    "date": "2026-12-26",
+    "name": "Stream 0.5.0",
+    "name_en": "Stream 0.5.0",
+    "summary": "Éditeur 3D procédural open source en Rust (MIT, v0.5.0 du 26 déc.) inspiré des graphes de nœuds Houdini (SOP, DOP, POP, FEM, VOP, LOP, COP) avec viewport wgpu, terrain/érosion, tissu, fluide SPH, fracture Voronoi/RBD et scripting VEX.",
+    "summary_en": "Open-source Rust procedural 3D editor (MIT, v0.5.0 on Dec 26) modeled after Houdini node graphs (SOP, DOP, POP, FEM, VOP, LOP, COP), featuring a wgpu viewport, terrain erosion, cloth, SPH fluids, Voronoi fracture/RBD, and VEX scripting.",
+    "url": "https://github.com/opencodepers/Stream",
+    "tags": [
+      "procedural",
+      "modeling",
+      "sim",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2136507271135846677"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "DMap 0.1.0",
+    "name_en": "DMap 0.1.0",
+    "summary": "Outil de reconstruction 3D dense par l'ETH Zurich CVG (Apache-2.0, v0.1.0 du 23 déc.) combinant appariement dense et bundle adjustment GPU sur photos ou vidéos pour sortir des modèles COLMAP et nuages de points PLY fusionnés.",
+    "summary_en": "Dense 3D reconstruction tool by ETH Zurich CVG (Apache-2.0, v0.1.0 on Dec 23) combining dense pixel matching and GPU bundle adjustment from photos or video to output COLMAP models and fused PLY point clouds.",
+    "url": "https://github.com/cvg/dmap",
+    "tags": [
+      "photogrammetry",
+      "pipeline",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2136597872728830463"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Landform Terrain Sculpt Tools 1.1.1",
+    "name_en": "Landform Terrain Sculpt Tools 1.1.1",
+    "summary": "Brosses de sculpture de terrain en champ de hauteur pour Blender 5.0+ (GPL-3.0, v1.1.1 du 25 déc.) : déplace les sommets uniquement en vertical pour préserver les UV et la topologie, avec outils pente, terrasse, rampe, rivière et érosion thermique.",
+    "summary_en": "Heightfield terrain sculpting brushes for Blender 5.0+ (GPL-3.0, v1.1.1 on Dec 25): moves vertices strictly along the world up axis to preserve UVs and vertex count, with slope, terrace, ramp, river, and thermal erosion tools.",
+    "url": "https://extensions.blender.org/add-ons/landform-terrain-tools",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "sculpt",
+      "modeling",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Stair Builder 1.13.0",
+    "name_en": "Stair Builder 1.13.0",
+    "summary": "Extension Blender (GPL-3.0, v1.13.0 du 25 déc.) pour créer et éditer des escaliers droits, courbes, circulaires ou concentriques directement dans le viewport 3D grâce à des poignées interactives.",
+    "summary_en": "Blender modeling extension (GPL-3.0, v1.13.0 on Dec 25) for creating and editing flat, curved, circular, and concentric stairs directly in the 3D viewport with interactive handles.",
+    "url": "https://extensions.blender.org/add-ons/stair-builder",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "modeling",
+      "procedural",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — extensions.blender.org (nouveautés)",
+      "label_en": "Web — extensions.blender.org (new)",
+      "url": "https://extensions.blender.org/add-ons/?sort_by=-date_approved"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "Video to Grease Pencil 0.5.21",
+    "name_en": "Video to Grease Pencil 0.5.21",
+    "summary": "Add-on Blender open source (GPL-3.0, v0.5.21 beta du 26 déc.) qui convertit vidéos 2D, séquences d'images et visuels fixes en traits Grease Pencil éditables dans Blender.",
+    "summary_en": "Open-source Blender add-on (GPL-3.0, v0.5.21 beta on Dec 26) that converts 2D video, image sequences, and still images into editable Grease Pencil drawings in Blender.",
+    "url": "https://github.com/PepeSchoolLand/video-to-grease-pencil",
+    "tags": [
+      "blender",
+      "blender-addon",
+      "vfx",
+      "compositing",
+      "open-source"
+    ],
+    "source": {
+      "label": "Web — CGPress",
+      "label_en": "Web — CGPress",
+      "url": "https://cgpress.org/archives/video-to-grease-pencil.html"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "name": "ShramkoGSFPV",
+    "name_en": "ShramkoGSFPV",
+    "summary": "Simulateur FPV open source dans le navigateur pour scans 3D Gaussian Splatting SuperSplat (MIT, maj 26 déc.) en WebGPU + PlayCanvas : physique quadcopter Betaflight, collisions voxels et support radio EdgeTX/DJI RC 2 (v1.1.0 du 24 déc.).",
+    "summary_en": "Open-source browser FPV drone simulator for SuperSplat 3D Gaussian Splatting scans (MIT, updated Dec 26) built on WebGPU + PlayCanvas: Betaflight physics, swept voxel collisions, and EdgeTX/DJI RC 2 controller setup (v1.1.0 on Dec 24).",
+    "url": "https://github.com/AndriiShramko/ShramkoGSFPV",
+    "tags": [
+      "gaussian-splatting",
+      "web",
+      "viewer",
+      "sim",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic gaussian-splatting",
+      "label_en": "GitHub — gaussian-splatting topic",
+      "url": "https://github.com/topics/gaussian-splatting"
+    }
+  },
+  {
     "date": "2026-12-25",
     "name": "CAD Workbench 0.4.47",
     "name_en": "CAD Workbench 0.4.47",

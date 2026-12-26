@@ -5,8 +5,79 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Stream 0.5.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-26-stream-0-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-26-stream-0-5-0</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Éditeur 3D procédural open source en Rust (MIT, v0.5.0 du 26 déc.) inspiré des graphes de nœuds Houdini (SOP, DOP, POP, FEM, VOP, LOP, COP) avec viewport wgpu, terrain/érosion, tissu, fluide SPH, fracture Voronoi/RBD et scripting VEX.</description>
+      <category>procedural</category>
+      <category>modeling</category>
+      <category>sim</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>DMap 0.1.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-26-dmap-0-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-26-dmap-0-1-0</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Outil de reconstruction 3D dense par l'ETH Zurich CVG (Apache-2.0, v0.1.0 du 23 déc.) combinant appariement dense et bundle adjustment GPU sur photos ou vidéos pour sortir des modèles COLMAP et nuages de points PLY fusionnés.</description>
+      <category>photogrammetry</category>
+      <category>pipeline</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Landform Terrain Sculpt Tools 1.1.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-26-landform-terrain-sculpt-tools-1-1-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-26-landform-terrain-sculpt-tools-1-1-1</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Brosses de sculpture de terrain en champ de hauteur pour Blender 5.0+ (GPL-3.0, v1.1.1 du 25 déc.) : déplace les sommets uniquement en vertical pour préserver les UV et la topologie, avec outils pente, terrasse, rampe, rivière et érosion thermique.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>sculpt</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Stair Builder 1.13.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-26-stair-builder-1-13-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-26-stair-builder-1-13-0</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender (GPL-3.0, v1.13.0 du 25 déc.) pour créer et éditer des escaliers droits, courbes, circulaires ou concentriques directement dans le viewport 3D grâce à des poignées interactives.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>procedural</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Video to Grease Pencil 0.5.21</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-26-video-to-grease-pencil-0-5-21</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-26-video-to-grease-pencil-0-5-21</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Add-on Blender open source (GPL-3.0, v0.5.21 beta du 26 déc.) qui convertit vidéos 2D, séquences d'images et visuels fixes en traits Grease Pencil éditables dans Blender.</description>
+      <category>blender</category>
+      <category>blender-addon</category>
+      <category>vfx</category>
+      <category>compositing</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>ShramkoGSFPV</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-26-shramkogsfpv</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-26-shramkogsfpv</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Simulateur FPV open source dans le navigateur pour scans 3D Gaussian Splatting SuperSplat (MIT, maj 26 déc.) en WebGPU + PlayCanvas : physique quadcopter Betaflight, collisions voxels et support radio EdgeTX/DJI RC 2 (v1.1.0 du 24 déc.).</description>
+      <category>gaussian-splatting</category>
+      <category>web</category>
+      <category>viewer</category>
+      <category>sim</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>CAD Workbench 0.4.47</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-25-cad-workbench-0-4-47</link>
@@ -1011,69 +1082,6 @@
       <category>gaussian-splat</category>
       <category>blender-addon</category>
       <category>import-export</category>
-    </item>
-    <item>
-      <title>Splat Walkthrough</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-05-splat-walkthrough</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-05-splat-walkthrough</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Skill open source (Apache-2.0) pour agents de code IA : à partir d'un scan en gaussian splats (.ply), il planifie un parcours, simule une caméra de téléphone tenue à la main et rend une vidéo jusqu'en 8K via Remotion, HyperFrames ou PlayCanvas. Publié le 4 déc. 2026.</description>
-      <category>gaussian-splat</category>
-      <category>rendering</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Plume ALFATORA Bronze 3.49.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-05-plume-alfatora-bronze-3-49-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-05-plume-alfatora-bronze-3-49-0</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Plume façon Illustrator dans Blender : chemins de Bézier convertis en contour, surface, tube, chaînes, cordes ou cotte de mailles, tout reste éditable. La 3.49.0 (2 déc. 2026) ajoute un Pathfinder (unir, soustraire…) et le dessin sur une sculpture.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>curves</category>
-    </item>
-    <item>
-      <title>Curve Forge 1.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-05-curve-forge-1-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-05-curve-forge-1-1-0</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on GPL pour travailler les courbes plus vite : biseau interactif des coins (Ctrl+B), fusion et glissement de points, conversion d'arêtes en courbes épaisses. La 1.1.0 (17 nov. 2026) étend tout cela aux courbes NURBS en gardant leurs poids.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>curves</category>
-    </item>
-    <item>
-      <title>Collada (.dae) Import/Export 1.5.8 (likeBloodMoon)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-04-collada-dae-import-export-1-5-8-likebloodmoon</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-04-collada-dae-import-export-1-5-8-likebloodmoon</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Extension Blender GPL qui ramène l'import/export Collada (.dae) retiré de Blender 5 : portage Python de l'I/O de la 4.5.1 (mêmes opérateurs), skinning, shape keys, animation, exports deux fois plus légers, et le format .cdae de BeamNG.drive. Présentée le 3 déc. 2026.</description>
-      <category>pipeline</category>
-      <category>import-export</category>
-      <category>blender</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Blender OpenSKP 0.5.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-04-blender-openskp-0-5-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-04-blender-openskp-0-5-0</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Import et export natifs des fichiers SketchUp (.skp) dans Blender, sans SDK Trimble, grâce à OpenSKP (GPL). La 0.5.0 (4 déc. 2026) partage un seul groupe de nœuds de shader par matériau SketchUp et trouve le BSDF par type plutôt que par son nom anglais.</description>
-      <category>pipeline</category>
-      <category>import-export</category>
-      <category>blender</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>Catchlight 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-04-catchlight-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-04-catchlight-0-1-0</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender libre (GPL) d'éclairage studio, 1re version publique le 3 déc. 2026 : 27 flashs réels (Godox, Profoto, Aputure, ARRI…), 64 modificateurs, flashmètre au 1/10 de diaph, caméra réglée en ISO/ouverture/vitesse, 12 studios. macOS seulement pour l'instant.</description>
-      <category>lighting</category>
-      <category>rendering</category>
-      <category>blender</category>
-      <category>open-source</category>
     </item>
   </channel>
 </rss>
