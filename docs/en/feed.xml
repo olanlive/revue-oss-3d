@@ -5,8 +5,83 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FDMfier 1.2.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-fdmfier-1-2-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-fdmfier-1-2-0</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free GPL add-on that makes a model look FDM 3D printed using real geometry: adjustable layers, walls and infill, animatable printing, and flaws such as stringing and drooping. Featured by BlenderNation on Dec 27.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>procedural</category>
+      <category>3d-print</category>
+    </item>
+    <item>
+      <title>Power Select Plus 1.0.5</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-power-select-plus-1-0-5</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-power-select-plus-1-0-5</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free GPL modeling tool: hover, then drag a vertex, edge or face without switching selection modes, with Auto Merge welding, Bézier handles and UV Editor support. A fork of Power Select, presented on Dec 27.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>SimpleBevel 1.3.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-simplebevel-1-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-simplebevel-1-3-0</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL add-on for shader-based bevels built for baking normal maps: per-edge width, chamfers where parts meet, bevel groups, 16-bit TIFF baking. Cycles and EEVEE, Blender 3.6 to 5.3; v1.3.0 released Dec 25.</description>
+      <category>blender-addon</category>
+      <category>texturing</category>
+      <category>modeling</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>SG Curve Extrude 0.1.8</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-sg-curve-extrude-0-1-8</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-sg-curve-extrude-0-1-8</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL extension (Blender 5.0+) that extrudes selected edges or faces along a curve, with taper, widening and twist; the geometry becomes part of the mesh, no modifier. Spotted among new extensions on Dec 27.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+    </item>
+    <item>
+      <title>Web Preview Exporter 1.5.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-web-preview-exporter-1-5-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-web-preview-exporter-1-5-2</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0100</pubDate>
+      <description>GPL extension (Blender 4.2+/5.x) that exports web previews from a single panel: interactive .glb meshes and 360° .mp4 turntables, without modifying the .blend. Handy for portfolios and Three.js; spotted on Dec 27.</description>
+      <category>blender-addon</category>
+      <category>pipeline</category>
+      <category>import-export</category>
+      <category>web</category>
+    </item>
+    <item>
+      <title>OpenPersonGS 0.2.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-openpersongs-0-2-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-openpersongs-0-2-0</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source (MIT) pipeline that builds a Gaussian-splat human from a single photo, via a generated turnaround, on a single GPU, with a QA sweep and an offline WebGL viewer. v0.2.0 released Dec 24.</description>
+      <category>gaussian-splat</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>mote</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-mote</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-27-mote</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open-source (MIT) WebGPU project that draws whole worlds as Gaussian splats generated straight from a density field, with no capture. Created on Dec 19, already over 400 GitHub stars.</description>
+      <category>gaussian-splat</category>
+      <category>procedural</category>
+      <category>rendering</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Stream 0.5.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-26-stream-0-5-0</link>
@@ -1011,77 +1086,6 @@
       <category>cycles</category>
       <category>archviz</category>
       <category>open-source</category>
-    </item>
-    <item>
-      <title>lodsmith 0.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-lodsmith-0-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-07-lodsmith-0-1-0</guid>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (Apache-2.0) Blender add-on that builds low-poly indie game props locally from JSON recipes: 136 recipes in 18 sets, named parts, known triangle budgets, GLB export, no cloud API. First release on Dec 2, featured Dec 6, 2026.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>procedural</category>
-      <category>game-assets</category>
-    </item>
-    <item>
-      <title>B-PASS 0.1.2</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-b-pass-0-1-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-b-pass-0-1-2</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL) Blender add-on for compositing: creates the File Output node in one click, wired to every pass, with your own layer names, presets and optional Denoise on the Light passes and Light Groups. Version 0.1.2 from Dec 3, 2026.</description>
-      <category>blender-addon</category>
-      <category>compositing</category>
-      <category>render-passes</category>
-    </item>
-    <item>
-      <title>Max Importer 2.1.1 (BlenderMax)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-max-importer-2-1-1-blendermax</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-max-importer-2-1-1-blendermax</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free, open-source 3ds Max (.max) importer for Blender 5.2+, with materials and animation, accelerated by NumPy. Version 2.1.1 from Dec 3, 2026 restores missing UVs on legacy Editable Mesh objects.</description>
-      <category>blender-addon</category>
-      <category>import-export</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Mesh Saver</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-mesh-saver</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-mesh-saver</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (pay-what-you-want) Blender add-on by FencerDevLog: exports every mesh in a .blend to its own file in one click (GLB, glTF, FBX, OBJ, USD or STL), with an optional Godot scene with a collision body. Blender 4.2+. Featured Dec 5, 2026.</description>
-      <category>blender-addon</category>
-      <category>import-export</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>IsoSketch 3D 1.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-isosketch-3d-1-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-06-isosketch-3d-1-1-1</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL) Blender extension for SketchUp-style direct modeling for 3D printing: coplanar 2D drawing with auto face split, push-pull with through-cuts, mm snapping, numeric input and 1:1 3MF/STL export. v1.1.1 from Dec 3, 2026.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>3d-printing</category>
-    </item>
-    <item>
-      <title>AC9 Cloth Sim 0.6.0 (alpha)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-ac9-cloth-sim-0-6-0-alpha</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-ac9-cloth-sim-0-6-0-alpha</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free, open-source Blender add-on from OpenFashion: draw flat sewing patterns, set seams, and the simulation (NVIDIA Newton engine, GPU) sews and drapes the garment on an avatar. CLO, DXF/SVG import. First public release on Dec 4, 2026.</description>
-      <category>blender-addon</category>
-      <category>sim</category>
-      <category>open-source</category>
-    </item>
-    <item>
-      <title>SplatPort</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-splatport</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-05-splatport</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free add-on for Blender 5.3: imports numbered PLY or SPZ Gaussian splat sequences as one animated object (preloaded or streamed from disk) and exports standard 3DGS PLY, one file per frame. Featured Dec 4, 2026.</description>
-      <category>gaussian-splat</category>
-      <category>blender-addon</category>
-      <category>import-export</category>
     </item>
   </channel>
 </rss>

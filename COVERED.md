@@ -7,6 +7,13 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-27 | FDMfier 1.2.0 | blender-addon, modeling, procedural, 3d-print | https://extensions.blender.org/add-ons/fdmfier/ | https://olanlive.github.io/revue-oss-3d/#2026-12-27-fdmfier-1-2-0 |
+| 2026-12-27 | Power Select Plus 1.0.5 | blender-addon, modeling, open-source | https://github.com/OZazello/Power-Select-Plus | https://olanlive.github.io/revue-oss-3d/#2026-12-27-power-select-plus-1-0-5 |
+| 2026-12-27 | SimpleBevel 1.3.0 | blender-addon, texturing, modeling, open-source, emerging | https://github.com/IuriiKruglov/SimpleBevel | https://olanlive.github.io/revue-oss-3d/#2026-12-27-simplebevel-1-3-0 |
+| 2026-12-27 | SG Curve Extrude 0.1.8 | blender-addon, modeling | https://extensions.blender.org/add-ons/sg-curve-extrude/ | https://olanlive.github.io/revue-oss-3d/#2026-12-27-sg-curve-extrude-0-1-8 |
+| 2026-12-27 | Web Preview Exporter 1.5.2 | blender-addon, pipeline, import-export, web | https://extensions.blender.org/add-ons/web-preview-exporter/ | https://olanlive.github.io/revue-oss-3d/#2026-12-27-web-preview-exporter-1-5-2 |
+| 2026-12-27 | OpenPersonGS 0.2.0 | gaussian-splat, open-source, emerging | https://github.com/justianbuilds/OpenPersonGS | https://olanlive.github.io/revue-oss-3d/#2026-12-27-openpersongs-0-2-0 |
+| 2026-12-27 | mote | gaussian-splat, procedural, rendering, open-source, emerging | https://github.com/3merillon/mote | https://olanlive.github.io/revue-oss-3d/#2026-12-27-mote |
 | 2026-12-26 | Stream 0.5.0 | procedural, modeling, sim, open-source, emerging | https://github.com/opencodepers/Stream | https://olanlive.github.io/revue-oss-3d/#2026-12-26-stream-0-5-0 |
 | 2026-12-26 | DMap 0.1.0 | photogrammetry, pipeline, open-source, emerging | https://github.com/cvg/dmap | https://olanlive.github.io/revue-oss-3d/#2026-12-26-dmap-0-1-0 |
 | 2026-12-26 | Landform Terrain Sculpt Tools 1.1.1 | blender, blender-addon, sculpt, modeling, open-source | https://extensions.blender.org/add-ons/landform-terrain-tools | https://olanlive.github.io/revue-oss-3d/#2026-12-26-landform-terrain-sculpt-tools-1-1-1 |
