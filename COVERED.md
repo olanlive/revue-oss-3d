@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-28 | GoboCraft Lite 1.0.0 | blender-addon, lighting, rendering, open-source | https://github.com/PolyForgeWorks/GoboCraft-Lite | https://olanlive.github.io/revue-oss-3d/#2026-12-28-gobocraft-lite-1-0-0 |
+| 2026-12-28 | Granularity 0.3.5 | vfx, sim, blender-addon, open-source, emerging | https://github.com/msa206/Granularity | https://olanlive.github.io/revue-oss-3d/#2026-12-28-granularity-0-3-5 |
+| 2026-12-28 | STAGES Lens Lab 1.2.0 | blender-addon, camera, compositing, rendering, open-source | https://github.com/STAGES-AI/lens-lab | https://olanlive.github.io/revue-oss-3d/#2026-12-28-stages-lens-lab-1-2-0 |
+| 2026-12-28 | Rust3D 0.1.0 | modeling, rendering, compositing, open-source, emerging | https://github.com/eedali/Rust3D | https://olanlive.github.io/revue-oss-3d/#2026-12-28-rust3d-0-1-0 |
 | 2026-12-27 | FDMfier 1.2.0 | blender-addon, modeling, procedural, 3d-print | https://extensions.blender.org/add-ons/fdmfier/ | https://olanlive.github.io/revue-oss-3d/#2026-12-27-fdmfier-1-2-0 |
 | 2026-12-27 | Power Select Plus 1.0.5 | blender-addon, modeling, open-source | https://github.com/OZazello/Power-Select-Plus | https://olanlive.github.io/revue-oss-3d/#2026-12-27-power-select-plus-1-0-5 |
 | 2026-12-27 | SimpleBevel 1.3.0 | blender-addon, texturing, modeling, open-source, emerging | https://github.com/IuriiKruglov/SimpleBevel | https://olanlive.github.io/revue-oss-3d/#2026-12-27-simplebevel-1-3-0 |

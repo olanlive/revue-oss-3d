@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-28",
+    "name": "GoboCraft Lite 1.0.0",
+    "name_en": "GoboCraft Lite 1.0.0",
+    "summary": "Extension Blender libre (GPL-3.0) : des gobos lumineux procéduraux et animés (stores vénitiens façon film noir, feuillage qui ondule au vent) aux ombres nettes dans EEVEE comme dans Cycles, sans pack de textures. Sortie le 26 déc.",
+    "summary_en": "Free GPL-3.0 Blender extension: procedural, animated light gobos (film-noir Venetian blinds, leaves swaying in the wind) with sharp shadows in both EEVEE and Cycles, no texture packs needed. Released on Dec 26.",
+    "url": "https://github.com/PolyForgeWorks/GoboCraft-Lite",
+    "tags": [
+      "blender-addon",
+      "lighting",
+      "rendering",
+      "open-source"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free)",
+      "label_en": "Blender Artists — Released Add-ons (free)",
+      "url": "https://blenderartists.org/t/free-gpl-3-0-gobocraft-lite-v1-0-0-procedural-animated-light-gobos-eevee-cycles-5-3/1662038"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Granularity 0.3.5",
+    "name_en": "Granularity 0.3.5",
+    "summary": "Simulateur de particules GPU libre (GPL-3.0) pour le VFX : sable, tissu, corps mous et destruction par millions de grains sur carte NVIDIA ou AMD, en appli Windows ou add-on Blender, avec export vers Blender. Version 0.3.5 (alpha) le 27 déc.",
+    "summary_en": "Free GPL-3.0 GPU particle simulator for VFX: sand, cloth, soft bodies and destruction with millions of grains on NVIDIA or AMD cards, as a Windows app or Blender add-on, with export to Blender. Version 0.3.5 (alpha) on Dec 27.",
+    "url": "https://github.com/msa206/Granularity",
+    "tags": [
+      "vfx",
+      "sim",
+      "blender-addon",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic vfx",
+      "label_en": "GitHub — vfx topic",
+      "url": "https://github.com/topics/vfx?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "STAGES Lens Lab 1.2.0",
+    "name_en": "STAGES Lens Lab 1.2.0",
+    "summary": "Add-on Blender libre (GPL-3.0) : rigs de caméra, 69 formats, 441 objectifs et 147 profils de pellicule et tirage, appliqués d’un clic et suivis jusque dans le compositeur. Version 1.2.0 avec recherche le 24 déc.",
+    "summary_en": "Free GPL-3.0 Blender add-on: camera rigs, 69 formats, 441 lenses and 147 film, print and digital profiles, applied in one click and carried through into the compositor. Version 1.2.0 with search on Dec 24.",
+    "url": "https://github.com/STAGES-AI/lens-lab",
+    "tags": [
+      "blender-addon",
+      "camera",
+      "compositing",
+      "rendering",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic compositing",
+      "label_en": "GitHub — compositing topic",
+      "url": "https://github.com/topics/compositing?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Rust3D 0.1.0",
+    "name_en": "Rust3D 0.1.0",
+    "summary": "Nouveau studio 3D libre (Apache-2.0) écrit en Rust : modélisation, sculpt, matériaux, rendu path tracing (viewport = rendu final) et compositing ; ses 925 commandes sont pilotables par Python ou MCP. Première version Windows le 24 déc.",
+    "summary_en": "New free Apache-2.0 3D studio written in Rust: modeling, sculpting, materials, path-traced rendering (viewport = final render) and compositing; its 925 commands can be driven from Python or MCP. First Windows release on Dec 24.",
+    "url": "https://github.com/eedali/Rust3D",
+    "tags": [
+      "modeling",
+      "rendering",
+      "compositing",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2137050853118792048"
+    }
+  },
+  {
     "date": "2026-12-27",
     "name": "FDMfier 1.2.0",
     "name_en": "FDMfier 1.2.0",
