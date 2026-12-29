@@ -7,6 +7,12 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-29 | DecalForge Lite 1.0.0 | blender-addon, modeling, hard-surface, open-source | https://github.com/PolyForgeWorks/DecalForge-Lite | https://olanlive.github.io/revue-oss-3d/#2026-12-29-decalforge-lite-1-0-0 |
+| 2026-12-29 | Handmade Beads | blender-addon, modeling, procedural, open-source | https://quvix.gumroad.com/l/handmade-beads | https://olanlive.github.io/revue-oss-3d/#2026-12-29-handmade-beads |
+| 2026-12-29 | SplatImpostor 0.2.0 | blender-addon, gaussian-splatting, lod, open-source | https://github.com/DanAzanza/SplatImpostor | https://olanlive.github.io/revue-oss-3d/#2026-12-29-splatimpostor-0-2-0 |
+| 2026-12-29 | FlashSfM 0.2.0 | gaussian-splatting, photogrammetry, 3d-reconstruction, open-source | https://github.com/harryzhangzhx/FlashSfM | https://olanlive.github.io/revue-oss-3d/#2026-12-29-flashsfm-0-2-0 |
+| 2026-12-29 | MapSynth | textures, pbr, procedural, open-source | https://github.com/xirtus/Mapsynth | https://olanlive.github.io/revue-oss-3d/#2026-12-29-mapsynth |
+| 2026-12-29 | BloodSpatial | gaussian-splatting, 3d-reconstruction, open-source | https://github.com/Skeegan123/bloodspatial | https://olanlive.github.io/revue-oss-3d/#2026-12-29-bloodspatial |
 | 2026-12-28 | GoboCraft Lite 1.0.0 | blender-addon, lighting, rendering, open-source | https://github.com/PolyForgeWorks/GoboCraft-Lite | https://olanlive.github.io/revue-oss-3d/#2026-12-28-gobocraft-lite-1-0-0 |
 | 2026-12-28 | Granularity 0.3.5 | vfx, sim, blender-addon, open-source, emerging | https://github.com/msa206/Granularity | https://olanlive.github.io/revue-oss-3d/#2026-12-28-granularity-0-3-5 |
 | 2026-12-28 | STAGES Lens Lab 1.2.0 | blender-addon, camera, compositing, rendering, open-source | https://github.com/STAGES-AI/lens-lab | https://olanlive.github.io/revue-oss-3d/#2026-12-28-stages-lens-lab-1-2-0 |

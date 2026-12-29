@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-29",
+    "name": "DecalForge Lite 1.0.0",
+    "name_en": "DecalForge Lite 1.0.0",
+    "summary": "Extension Blender libre (GPL-3.0) pour le hard-surface : 6 décalques procéduraux (vis, grilles d’aération, trappes, joints de panneaux) à tamponner d’un clic sur des surfaces courbes, avec Shrinkwrap et transfert de normales automatiques. Sortie le 28 déc.",
+    "summary_en": "Free GPL-3.0 Blender extension for hard-surface work: 6 procedural decals (bolts, vent slots, hatches, panel seams) you stamp with one click onto curved surfaces, with automatic Shrinkwrap and normal transfer. Released on Dec 28.",
+    "url": "https://github.com/PolyForgeWorks/DecalForge-Lite",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "hard-surface",
+      "open-source"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free)",
+      "label_en": "Blender Artists — Released Add-ons (free)",
+      "url": "https://blenderartists.org/t/free-gpl-3-0-decalforge-lite-v1-0-0-curved-surface-procedural-decals-blender-4-2-5-3/1662140"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "name": "Handmade Beads",
+    "name_en": "Handmade Beads",
+    "summary": "Add-on Blender gratuit et libre (GPL-3.0, prix libre dès 0 $) de Quvix : recouvre un mesh de perles brillantes en un clic, taille, densité et couleurs réglables, avec une animation de pousse. Blender 4.5+. Présenté le 29 déc.",
+    "summary_en": "Free GPL-3.0 Blender add-on by Quvix (pay what you want from $0): covers a mesh in glossy beads with one click, with adjustable size, coverage and colors, plus a grow animation. Blender 4.5+. Featured on Dec 29.",
+    "url": "https://quvix.gumroad.com/l/handmade-beads",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "procedural",
+      "open-source"
+    ],
+    "source": {
+      "label": "Mastodon — @blendernation@mastodon.online",
+      "label_en": "Mastodon — @blendernation@mastodon.online",
+      "url": "https://mastodon.online/@blendernation/117868540855211300"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "name": "SplatImpostor 0.2.0",
+    "name_en": "SplatImpostor 0.2.0",
+    "summary": "Extension Blender 5.3+ libre (GPL-3.0) qui convertit n’importe quel mesh ou asset de végétation en LOD de Gaussian splats hiérarchiques (LOD1 à LOD3), ré-éclairables, sans harmoniques sphériques ni IA. Créée le 28 déc.",
+    "summary_en": "Free GPL-3.0 Blender 5.3+ extension that turns any mesh or vegetation asset into hierarchical, relightable Gaussian splat LODs (LOD1 to LOD3), with no spherical harmonics or ML. Created on Dec 28.",
+    "url": "https://github.com/DanAzanza/SplatImpostor",
+    "tags": [
+      "blender-addon",
+      "gaussian-splatting",
+      "lod",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic gaussian-splatting",
+      "label_en": "GitHub — gaussian-splatting topic",
+      "url": "https://github.com/topics/gaussian-splatting?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "name": "FlashSfM 0.2.0",
+    "name_en": "FlashSfM 0.2.0",
+    "summary": "Structure-from-motion libre (Apache-2.0) écrit en CUDA, sans COLMAP ni IA : des photos aux poses de caméra en une fraction de seconde, puis à un modèle 3D Gaussian Splatting entraîné en environ une seconde (InstantGS intégré). v0.2.0 le 29 déc.",
+    "summary_en": "Free Apache-2.0 structure-from-motion pipeline in CUDA, with no COLMAP and no learned parts: from photos to camera poses in a fraction of a second, then to a trained 3D Gaussian Splatting model in about a second (InstantGS built in). v0.2.0 on Dec 29.",
+    "url": "https://github.com/harryzhangzhx/FlashSfM",
+    "tags": [
+      "gaussian-splatting",
+      "photogrammetry",
+      "3d-reconstruction",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic 3d-reconstruction",
+      "label_en": "GitHub — 3d-reconstruction topic",
+      "url": "https://github.com/topics/3d-reconstruction?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "name": "MapSynth",
+    "name_en": "MapSynth",
+    "summary": "Générateur libre (MPL-2.0, Rust) de matériaux PBR procéduraux : il simule la formation d’une surface (écorce, roche, sol forestier, boue et feuilles) puis exporte des textures raccordables albédo, normale OpenGL, rugosité et hauteur. Repéré le 28 déc.",
+    "summary_en": "Free MPL-2.0 Rust generator of procedural PBR materials: it simulates how a surface formed (bark, rock, forest floor, mud and leaves), then exports tileable albedo, OpenGL normal, roughness and height maps. Spotted on Dec 28.",
+    "url": "https://github.com/xirtus/Mapsynth",
+    "tags": [
+      "textures",
+      "pbr",
+      "procedural",
+      "open-source"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2137503830115860961"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "name": "BloodSpatial",
+    "name_en": "BloodSpatial",
+    "summary": "Outil libre (MIT) qui reconstruit une scène 3D à partir de photos ou d’une vidéo 360° non assemblée, permet d’inspecter les caméras et entraîne des Gaussian splats en local (Apple Silicon, Windows). Très tôt en développement. Repéré le 29 déc.",
+    "summary_en": "Free MIT tool that reconstructs a 3D scene from photos or an unstitched 360° video, lets you inspect camera paths and trains Gaussian splats locally (Apple silicon, Windows). Very early development. Spotted on Dec 29.",
+    "url": "https://github.com/Skeegan123/bloodspatial",
+    "tags": [
+      "gaussian-splatting",
+      "3d-reconstruction",
+      "open-source"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2137715236266545195"
+    }
+  },
+  {
     "date": "2026-12-28",
     "name": "GoboCraft Lite 1.0.0",
     "name_en": "GoboCraft Lite 1.0.0",
