@@ -5,8 +5,52 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UV Constraint Kit 1.9.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-30-uv-constraint-kit-1-9-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-30-uv-constraint-kit-1-9-1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Extension Blender libre (GPL-3.0) qui ajoute des contraintes UV persistantes à la RizomUV : arêtes horizontales/verticales, boucles circularisées ou rectifiées, îlots quadrifiés, avec solveur C++ (CUDA en option). Présentée le 29 déc.</description>
+      <category>blender-addon</category>
+      <category>uv</category>
+      <category>texturing</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Gausswerk 0.8.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-30-gausswerk-0-8-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-30-gausswerk-0-8-0</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Boîte à outils libre (MIT) pour visualiser, nettoyer et éditer des gaussian splats à côté de maillages classiques, avec plugins, sur Windows, macOS, Linux et dans le navigateur. Version 0.8.0 sortie le 29 déc.</description>
+      <category>gaussian-splatting</category>
+      <category>viewer</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Gossamer 0.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-30-gossamer-0-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-30-gossamer-0-2</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>App macOS libre (Apache-2.0, Swift + Metal) qui entraîne des gaussian splats sur Mac Apple Silicon à partir de photos ou d’une vidéo, avec splats animés expérimentaux à partir de plusieurs vidéos. Version 0.2 du 28 déc.</description>
+      <category>gaussian-splatting</category>
+      <category>photogrammetry</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Reevee 0.2</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-30-reevee-0-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-30-reevee-0-2</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Moteur de rendu libre (MIT) pour Blender sur Mac Apple Silicon, écrit en Rust et Metal : 30 types de nœuds de matériaux, réflexions, rebonds de lumière en cache, flou de mouvement et profondeur de champ, sortie JPEG ou EXR. Version 0.2 du 28 déc.</description>
+      <category>rendering</category>
+      <category>blender-addon</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>DecalForge Lite 1.0.0</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2026-12-29-decalforge-lite-1-0-0</link>
@@ -1050,47 +1094,6 @@
       <category>blender-addon</category>
       <category>vfx</category>
       <category>tracking</category>
-    </item>
-    <item>
-      <title>WindowGen Lite 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-windowgen-lite-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-windowgen-lite-1-0-0</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender libre (GPL-3.0) qui génère en Geometry Nodes des fenêtres PVC à battant au vrai profil 70 mm : ouverture animable, pose dans une face de mur avec découpe, UV procéduraux automatiques. Sortie le 23 nov. 2026, vu le 9 déc.</description>
-      <category>blender-addon</category>
-      <category>geometry-nodes</category>
-      <category>modeling</category>
-      <category>architecture</category>
-    </item>
-    <item>
-      <title>Bento UV (bêta ouverte)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-bento-uv-beta-ouverte</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-bento-uv-beta-ouverte</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Dépliage et packing UV sur GPU pour maillages très lourds (scans, Nanite, testé jusqu’à 20 M tris), avec pont Blender en un clic. Gratuit en bêta sous Windows, mais pas open source. Annoncé le 8 déc. 2026.</description>
-      <category>uv</category>
-      <category>blender-addon</category>
-      <category>texturing</category>
-    </item>
-    <item>
-      <title>Click Joints 0.1.6</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-click-joints-0-1-6</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-click-joints-0-1-6</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender libre (GPL-3.0) qui découpe des rotules imprimables dans une figurine là où on clique, en deux pièces étanches, avec l’angle de flexion mesuré. Depuis la 0.1.4, la rotule se cale au milieu du membre ; 0.1.6 le 8 déc. 2026.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>3d-printing</category>
-    </item>
-    <item>
-      <title>Stencil Widget 2.2.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-09-stencil-widget-2-2-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-09-stencil-widget-2-2-0</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender gratuit de pochoirs texture/masque pour la peinture de textures, le sculpt et le vertex paint, remis à jour pour Blender 5.0+. La 2.2.0 (2 déc. 2026) permet de changer les raccourcis des trois modes.</description>
-      <category>blender-addon</category>
-      <category>texturing</category>
-      <category>painting</category>
     </item>
   </channel>
 </rss>

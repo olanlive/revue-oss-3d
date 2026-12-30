@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-30",
+    "name": "UV Constraint Kit 1.9.1",
+    "name_en": "UV Constraint Kit 1.9.1",
+    "summary": "Extension Blender libre (GPL-3.0) qui ajoute des contraintes UV persistantes à la RizomUV : arêtes horizontales/verticales, boucles circularisées ou rectifiées, îlots quadrifiés, avec solveur C++ (CUDA en option). Présentée le 29 déc.",
+    "summary_en": "Free GPL-3.0 Blender extension adding persistent, RizomUV-style UV constraints: horizontal/vertical edges, circularized or rectified loops, quadrified islands, with a native C++ solver (optional CUDA). Presented on Dec 29.",
+    "url": "https://github.com/goushi-1/uv-constraint-kit",
+    "tags": [
+      "blender-addon",
+      "uv",
+      "texturing",
+      "open-source"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free)",
+      "label_en": "Blender Artists — Released Add-ons (free)",
+      "url": "https://blenderartists.org/t/uv-constraint-kit-persistent-uv-edge-and-shape-constraints-inside-blender-free-gpl/1662157"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Gausswerk 0.8.0",
+    "name_en": "Gausswerk 0.8.0",
+    "summary": "Boîte à outils libre (MIT) pour visualiser, nettoyer et éditer des gaussian splats à côté de maillages classiques, avec plugins, sur Windows, macOS, Linux et dans le navigateur. Version 0.8.0 sortie le 29 déc.",
+    "summary_en": "Free MIT toolbox to view, clean up and edit Gaussian splats alongside regular meshes, with plugins, on Windows, macOS, Linux and in the browser. Version 0.8.0 released on Dec 29.",
+    "url": "https://github.com/Mistale/gausswerk",
+    "tags": [
+      "gaussian-splatting",
+      "viewer",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic gaussian-splatting",
+      "label_en": "GitHub — gaussian-splatting topic",
+      "url": "https://github.com/topics/gaussian-splatting?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Gossamer 0.2",
+    "name_en": "Gossamer 0.2",
+    "summary": "App macOS libre (Apache-2.0, Swift + Metal) qui entraîne des gaussian splats sur Mac Apple Silicon à partir de photos ou d’une vidéo, avec splats animés expérimentaux à partir de plusieurs vidéos. Version 0.2 du 28 déc.",
+    "summary_en": "Free Apache-2.0 macOS app (Swift + Metal) that trains Gaussian splats on Apple Silicon Macs from photos or a movie, with experimental moving splats from several videos. Version 0.2 from Dec 28.",
+    "url": "https://github.com/Fabric-Project/Gossamer",
+    "tags": [
+      "gaussian-splatting",
+      "photogrammetry",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic gaussian-splatting",
+      "label_en": "GitHub — gaussian-splatting topic",
+      "url": "https://github.com/topics/gaussian-splatting?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Reevee 0.2",
+    "name_en": "Reevee 0.2",
+    "summary": "Moteur de rendu libre (MIT) pour Blender sur Mac Apple Silicon, écrit en Rust et Metal : 30 types de nœuds de matériaux, réflexions, rebonds de lumière en cache, flou de mouvement et profondeur de champ, sortie JPEG ou EXR. Version 0.2 du 28 déc.",
+    "summary_en": "Free MIT render engine for Blender on Apple Silicon Macs, written in Rust and Metal: 30 material node types, reflections, cached bounced light, motion blur and depth of field, JPEG or EXR output. Version 0.2 from Dec 28.",
+    "url": "https://github.com/Lacuno/reevee",
+    "tags": [
+      "rendering",
+      "blender-addon",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2138077618754949608"
+    }
+  },
+  {
     "date": "2026-12-29",
     "name": "DecalForge Lite 1.0.0",
     "name_en": "DecalForge Lite 1.0.0",

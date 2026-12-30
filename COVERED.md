@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-30 | UV Constraint Kit 1.9.1 | blender-addon, uv, texturing, open-source | https://github.com/goushi-1/uv-constraint-kit | https://olanlive.github.io/revue-oss-3d/#2026-12-30-uv-constraint-kit-1-9-1 |
+| 2026-12-30 | Gausswerk 0.8.0 | gaussian-splatting, viewer, open-source, emerging | https://github.com/Mistale/gausswerk | https://olanlive.github.io/revue-oss-3d/#2026-12-30-gausswerk-0-8-0 |
+| 2026-12-30 | Gossamer 0.2 | gaussian-splatting, photogrammetry, open-source, emerging | https://github.com/Fabric-Project/Gossamer | https://olanlive.github.io/revue-oss-3d/#2026-12-30-gossamer-0-2 |
+| 2026-12-30 | Reevee 0.2 | rendering, blender-addon, open-source, emerging | https://github.com/Lacuno/reevee | https://olanlive.github.io/revue-oss-3d/#2026-12-30-reevee-0-2 |
 | 2026-12-29 | DecalForge Lite 1.0.0 | blender-addon, modeling, hard-surface, open-source | https://github.com/PolyForgeWorks/DecalForge-Lite | https://olanlive.github.io/revue-oss-3d/#2026-12-29-decalforge-lite-1-0-0 |
 | 2026-12-29 | Handmade Beads | blender-addon, modeling, procedural, open-source | https://quvix.gumroad.com/l/handmade-beads | https://olanlive.github.io/revue-oss-3d/#2026-12-29-handmade-beads |
 | 2026-12-29 | SplatImpostor 0.2.0 | blender-addon, gaussian-splatting, lod, open-source | https://github.com/DanAzanza/SplatImpostor | https://olanlive.github.io/revue-oss-3d/#2026-12-29-splatimpostor-0-2-0 |
