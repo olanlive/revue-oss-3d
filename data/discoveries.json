@@ -1,5 +1,99 @@
 [
   {
+    "date": "2026-12-31",
+    "name": "artifactgen",
+    "name_en": "artifactgen",
+    "summary": "Générateur procédural libre (MIT) de rochers, murs, arbres, mousse, herbe et champignons : une graine et des réglages donnent un maillage avec textures PBR, sans scan ni IA. Add-on Blender 4.2+, export GLB, démo WebGPU. Dépôt créé le 26 déc.",
+    "summary_en": "Free MIT procedural generator for rocks, walls, trees, moss, grass and mushrooms: a seed and settings produce a mesh with PBR textures, no scans or AI. Blender 4.2+ add-on, GLB export, WebGPU demo. Repo created on Dec 26.",
+    "url": "https://github.com/NikhilVerma/artifactgen",
+    "tags": [
+      "blender-addon",
+      "procedural",
+      "texturing",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — blender-addon topic",
+      "url": "https://github.com/topics/blender-addon?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Spectral 1.0.0",
+    "name_en": "Spectral 1.0.0",
+    "summary": "Éditeur libre (MIT) de gaussian splats dans le navigateur, piloté en GLSL : changer matériaux, remplacer des objets, rééclairer une scène scannée, puis exporter en PLY, SPLAT ou SPZ. Version 1.0.0 du 20 déc., mise à jour le 30 déc.",
+    "summary_en": "Free MIT in-browser Gaussian splat editor driven by GLSL: change materials, replace objects, relight a scanned scene, then export to PLY, SPLAT or SPZ. Version 1.0.0 from Dec 20, updated on Dec 30.",
+    "url": "https://github.com/gokayfem/spectral",
+    "tags": [
+      "gaussian-splatting",
+      "shading",
+      "open-source",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic gaussian-splatting",
+      "label_en": "GitHub — gaussian-splatting topic",
+      "url": "https://github.com/topics/gaussian-splatting?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "name": "openSculpt",
+    "name_en": "openSculpt",
+    "summary": "Moteur de sculpt 3D sans interface (GPL-3.0) pour agents IA : pièces biseautées par script, brosses, masques et symétrie, ajustement à une image de référence, retopo et export GLB, via CLI ou serveur MCP. Ouvert le 28 déc. par Zetta 3D.",
+    "summary_en": "Headless 3D sculpting engine (GPL-3.0) for AI agents: scripted bevelled parts, brushes, masks and symmetry, fitting to a reference image, retopo and GLB export, via CLI or MCP server. Open-sourced by Zetta 3D on Dec 28.",
+    "url": "https://github.com/ig-shadow-walker/openSculpt",
+    "tags": [
+      "sculpt",
+      "modeling",
+      "ai",
+      "open-source"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2138455105242579323"
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Mundus Dev",
+    "name_en": "Mundus Dev",
+    "summary": "Modèle de monde 3D de Speridlabs qui génère des scènes explorables en gaussian splats à partir de texte, de photos ou de panoramas, en local sur un GPU de 24 Go. Code sur GitHub, poids ouverts sous licence maison (non OSI). Sorti le 29 déc.",
+    "summary_en": "Speridlabs' 3D world model that generates explorable Gaussian splat scenes from text, photos or panoramas, locally on a 24 GB GPU. Code on GitHub, open weights under a custom (non-OSI) license. Released on Dec 29.",
+    "url": "https://github.com/speridlabs/mundus-dev",
+    "tags": [
+      "gaussian-splatting",
+      "ai",
+      "emerging"
+    ],
+    "source": {
+      "label": "Web — Radiance Fields",
+      "label_en": "Web — Radiance Fields",
+      "url": "https://radiancefields.com/"
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Celtic3d Knotwork Free",
+    "name_en": "Celtic3d Knotwork Free",
+    "summary": "Add-on Blender 5.2 en Geometry Nodes qui trace des entrelacs celtiques sur une grille de points (coupures éditables, tissage, relief) et exporte en solide ou SVG en mm pour laser et CNC. Version Free gratuite sans limite de durée, non libre. Annoncé le 31 déc.",
+    "summary_en": "Blender 5.2 Geometry Nodes add-on that draws Celtic interlace on a dot grid (editable breaks, weave, relief) and exports solids or millimetre SVG for laser and CNC. Free edition with no expiry, not open source. Announced on Dec 31.",
+    "url": "https://www.celtic3d.com/celtic3d-knotwork/",
+    "tags": [
+      "blender-addon",
+      "geometry-nodes",
+      "procedural",
+      "free"
+    ],
+    "source": {
+      "label": "Mastodon — @blendernation@mastodon.online",
+      "label_en": "Mastodon — @blendernation@mastodon.online",
+      "url": "https://mastodon.online/@blendernation/117879865453528170"
+    }
+  },
+  {
     "date": "2026-12-30",
     "name": "UV Constraint Kit 1.9.1",
     "name_en": "UV Constraint Kit 1.9.1",

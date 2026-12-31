@@ -5,8 +5,62 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>artifactgen</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-artifactgen</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-artifactgen</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free MIT procedural generator for rocks, walls, trees, moss, grass and mushrooms: a seed and settings produce a mesh with PBR textures, no scans or AI. Blender 4.2+ add-on, GLB export, WebGPU demo. Repo created on Dec 26.</description>
+      <category>blender-addon</category>
+      <category>procedural</category>
+      <category>texturing</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Spectral 1.0.0</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-spectral-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-spectral-1-0-0</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Free MIT in-browser Gaussian splat editor driven by GLSL: change materials, replace objects, relight a scanned scene, then export to PLY, SPLAT or SPZ. Version 1.0.0 from Dec 20, updated on Dec 30.</description>
+      <category>gaussian-splatting</category>
+      <category>shading</category>
+      <category>open-source</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>openSculpt</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-opensculpt</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-opensculpt</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Headless 3D sculpting engine (GPL-3.0) for AI agents: scripted bevelled parts, brushes, masks and symmetry, fitting to a reference image, retopo and GLB export, via CLI or MCP server. Open-sourced by Zetta 3D on Dec 28.</description>
+      <category>sculpt</category>
+      <category>modeling</category>
+      <category>ai</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Mundus Dev</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-mundus-dev</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-mundus-dev</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Speridlabs' 3D world model that generates explorable Gaussian splat scenes from text, photos or panoramas, locally on a 24 GB GPU. Code on GitHub, open weights under a custom (non-OSI) license. Released on Dec 29.</description>
+      <category>gaussian-splatting</category>
+      <category>ai</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Celtic3d Knotwork Free</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-celtic3d-knotwork-free</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-celtic3d-knotwork-free</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Blender 5.2 Geometry Nodes add-on that draws Celtic interlace on a dot grid (editable breaks, weave, relief) and exports solids or millimetre SVG for laser and CNC. Free edition with no expiry, not open source. Announced on Dec 31.</description>
+      <category>blender-addon</category>
+      <category>geometry-nodes</category>
+      <category>procedural</category>
+      <category>free</category>
+    </item>
     <item>
       <title>UV Constraint Kit 1.9.1</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-30-uv-constraint-kit-1-9-1</link>
@@ -1044,56 +1098,6 @@
       <category>blender-addon</category>
       <category>uv</category>
       <category>texturing</category>
-    </item>
-    <item>
-      <title>Normal Align 1.2.6</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-normal-align-1-2-6</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-normal-align-1-2-6</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL-3.0) Blender add-on to drag an object across surfaces while it aligns live to the surface normal: handy for placing details or dressing a scene. Published Dec 5, 2026, version 1.2.6 on Dec 7.</description>
-      <category>blender-addon</category>
-      <category>modeling</category>
-      <category>layout</category>
-    </item>
-    <item>
-      <title>yw-look 0.5.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-yw-look-0-5-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-yw-look-0-5-1</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (not open source, Windows) 3D viewer to check an FBX, glTF or USD file without opening a DCC: hierarchy, UVs, materials, missing textures, normals, USD variants. Version 0.5.1 on Dec 9, 2026.</description>
-      <category>pipeline</category>
-      <category>viewer</category>
-      <category>usd</category>
-    </item>
-    <item>
-      <title>MEMO (A Mesh for Every Moment)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-memo-a-mesh-for-every-moment</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-memo-a-mesh-for-every-moment</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (Apache-2.0) research code that rebuilds a dynamic scene filmed from several views with Gaussian splatting and extracts a watertight mesh at every frame. Heavy: a 40 GB NVIDIA GPU is recommended. Spotted on Dec 10, 2026.</description>
-      <category>gaussian-splatting</category>
-      <category>reconstruction</category>
-      <category>mesh</category>
-    </item>
-    <item>
-      <title>splat-viewer (MicroPasts)</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-splat-viewer-micropasts</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-splat-viewer-micropasts</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (MIT, React) web viewer for Gaussian splats built for heritage and archaeology: physical scale, capture metadata, views shared by link and PNG export. Spotted on Dec 10, 2026.</description>
-      <category>gaussian-splatting</category>
-      <category>viewer</category>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Witness Solver 1.0.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-09-witness-solver-1-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-09-witness-solver-1-0-1</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL-3.0) Blender add-on for multi-camera tracking: it rebuilds the 3D path of a point tracked in several synchronized views, and a prop's position/rotation (Rigid Body) so you can attach a CG object to it. Version 1.0.1 on Dec 3, 2026.</description>
-      <category>blender-addon</category>
-      <category>vfx</category>
-      <category>tracking</category>
     </item>
   </channel>
 </rss>

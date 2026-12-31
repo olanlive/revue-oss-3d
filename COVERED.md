@@ -7,6 +7,11 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-31 | artifactgen | blender-addon, procedural, texturing, open-source | https://github.com/NikhilVerma/artifactgen | https://olanlive.github.io/revue-oss-3d/#2026-12-31-artifactgen |
+| 2026-12-31 | Spectral 1.0.0 | gaussian-splatting, shading, open-source, emerging | https://github.com/gokayfem/spectral | https://olanlive.github.io/revue-oss-3d/#2026-12-31-spectral-1-0-0 |
+| 2026-12-31 | openSculpt | sculpt, modeling, ai, open-source | https://github.com/ig-shadow-walker/openSculpt | https://olanlive.github.io/revue-oss-3d/#2026-12-31-opensculpt |
+| 2026-12-31 | Mundus Dev | gaussian-splatting, ai, emerging | https://github.com/speridlabs/mundus-dev | https://olanlive.github.io/revue-oss-3d/#2026-12-31-mundus-dev |
+| 2026-12-31 | Celtic3d Knotwork Free | blender-addon, geometry-nodes, procedural, free | https://www.celtic3d.com/celtic3d-knotwork/ | https://olanlive.github.io/revue-oss-3d/#2026-12-31-celtic3d-knotwork-free |
 | 2026-12-30 | UV Constraint Kit 1.9.1 | blender-addon, uv, texturing, open-source | https://github.com/goushi-1/uv-constraint-kit | https://olanlive.github.io/revue-oss-3d/#2026-12-30-uv-constraint-kit-1-9-1 |
 | 2026-12-30 | Gausswerk 0.8.0 | gaussian-splatting, viewer, open-source, emerging | https://github.com/Mistale/gausswerk | https://olanlive.github.io/revue-oss-3d/#2026-12-30-gausswerk-0-8-0 |
 | 2026-12-30 | Gossamer 0.2 | gaussian-splatting, photogrammetry, open-source, emerging | https://github.com/Fabric-Project/Gossamer | https://olanlive.github.io/revue-oss-3d/#2026-12-30-gossamer-0-2 |
