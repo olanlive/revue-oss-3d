@@ -5,8 +5,52 @@
     <link>https://olanlive.github.io/revue-oss-3d/en/</link>
     <description>Open source 3D, VFX and video watch.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PS1 Look</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-ps1-look</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-ps1-look</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Free Python script (any use, no credit needed) that makes a Blender scene render like a PlayStation 1 game: 320×240 in EEVEE, vertex snapping via Geometry Nodes, textures without perspective correction, 15-bit dithering in the compositor. Featured on Dec 31.</description>
+      <category>rendering</category>
+      <category>geometry-nodes</category>
+      <category>compositing</category>
+      <category>free</category>
+    </item>
+    <item>
+      <title>film-river</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-film-river</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-film-river</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Free MIT scripts and a Claude skill to simulate a realistic river on a single NVIDIA card (FLIP solver on Warp, foam, drops, finer water around an animal), then render it in Blender. Repo published on Dec 29.</description>
+      <category>simulation</category>
+      <category>fluids</category>
+      <category>blender</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Mesh Forge</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-mesh-forge</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-mesh-forge</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Free GPL-3.0 Blender add-on that audits game-ready meshes before export: geometry, material rules, contacts, GLB inspection, with conservative repairs made on copies. Public RC6 from Dec 17, announced on Dec 31.</description>
+      <category>blender-addon</category>
+      <category>modeling</category>
+      <category>asset-qa</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>MISH Effects 0.2.0-rc.1</title>
+      <link>https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-mish-effects-0-2-0-rc-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2027-01-01-mish-effects-0-2-0-rc-1</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Free GPL-3.0 compositing and motion graphics app (Rust, alpha) for macOS, Linux and Windows: layers, masks, tracking, effects. 0.2.0-rc.1 (Jan 1) adds roto masks that follow the subject and Cryptomatte object mattes.</description>
+      <category>compositing</category>
+      <category>vfx</category>
+      <category>roto</category>
+      <category>open-source</category>
+    </item>
     <item>
       <title>artifactgen</title>
       <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-31-artifactgen</link>
@@ -1058,46 +1102,6 @@
       <description>Free (GPL-3.0) Blender add-on that generates large procedural environments: terrain, curved roads, buildings, forests, distant mountains and a day-to-night animated sky, with an exclusion zone. Published on Blender Extensions on Dec 7, 2026.</description>
       <category>blender-addon</category>
       <category>procedural</category>
-    </item>
-    <item>
-      <title>Output Versioning System 0.1.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-output-versioning-system-0-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-output-versioning-system-0-1-1</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL-3.0) Blender add-on that versions render outputs: Version Up/Down buttons on File Output nodes and the output path, plus a red warning before overwriting an existing version. Published on Blender Extensions on Dec 9, 2026.</description>
-      <category>blender-addon</category>
-      <category>compositing</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>Escher Tiles 1.0.1</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-escher-tiles-1-0-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-escher-tiles-1-0-1</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL-3.0) Blender add-on that covers a sphere with identical interlocking tiles in the style of M. C. Escher: five random styles, hand-drawn tiles in Edit Mode, seven symmetries. Published Dec 4, 2026, v1.0.1 on Dec 5.</description>
-      <category>blender-addon</category>
-      <category>modelisation</category>
-      <category>procedural</category>
-    </item>
-    <item>
-      <title>Nebula</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-nebula</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-11-nebula</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (MIT) tool for making Gaussian splats with Blender Geometry Nodes: a 5.3+ extension with viewport preview, PLY export and a library of node groups (Gaussian, Gaussian Line…). Latest updates on Dec 4, 2026.</description>
-      <category>gaussian-splatting</category>
-      <category>geometry-nodes</category>
-      <category>blender-addon</category>
-    </item>
-    <item>
-      <title>Intelligent UV 1.0.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-intelligent-uv-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/en/#2026-12-10-intelligent-uv-1-0-0</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Free (GPL-3.0) Blender add-on for automatic UV unwrapping: curvature-based seams, shape clustering, global texel density, UDIM and a RizomUV bridge. First stable release 1.0.0 on Dec 7, 2026.</description>
-      <category>blender-addon</category>
-      <category>uv</category>
-      <category>texturing</category>
     </item>
   </channel>
 </rss>

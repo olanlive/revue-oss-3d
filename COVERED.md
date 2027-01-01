@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2027-01-01 | PS1 Look | rendering, geometry-nodes, compositing, free | https://noham677.github.io/psx-tools/blender-ps1-look/ | https://olanlive.github.io/revue-oss-3d/#2027-01-01-ps1-look |
+| 2027-01-01 | film-river | simulation, fluids, blender, open-source | https://github.com/jackspiluttini/film-river | https://olanlive.github.io/revue-oss-3d/#2027-01-01-film-river |
+| 2027-01-01 | Mesh Forge | blender-addon, modeling, asset-qa, open-source | https://github.com/desechohDesHumumano25-code/Mesh-Forge | https://olanlive.github.io/revue-oss-3d/#2027-01-01-mesh-forge |
+| 2027-01-01 | MISH Effects 0.2.0-rc.1 | compositing, vfx, roto, open-source | https://github.com/SANYECHKA-DEVELOPMENT/mish-effects | https://olanlive.github.io/revue-oss-3d/#2027-01-01-mish-effects-0-2-0-rc-1 |
 | 2026-12-31 | artifactgen | blender-addon, procedural, texturing, open-source | https://github.com/NikhilVerma/artifactgen | https://olanlive.github.io/revue-oss-3d/#2026-12-31-artifactgen |
 | 2026-12-31 | Spectral 1.0.0 | gaussian-splatting, shading, open-source, emerging | https://github.com/gokayfem/spectral | https://olanlive.github.io/revue-oss-3d/#2026-12-31-spectral-1-0-0 |
 | 2026-12-31 | openSculpt | sculpt, modeling, ai, open-source | https://github.com/ig-shadow-walker/openSculpt | https://olanlive.github.io/revue-oss-3d/#2026-12-31-opensculpt |

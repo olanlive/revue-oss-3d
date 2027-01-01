@@ -1,5 +1,81 @@
 [
   {
+    "date": "2027-01-01",
+    "name": "PS1 Look",
+    "name_en": "PS1 Look",
+    "summary": "Script Python gratuit (libre d’usage, sans crédit) qui fait rendre une scène Blender comme un jeu PlayStation 1 : 320×240 en EEVEE, vertex snapping en Geometry Nodes, textures sans correction de perspective, dithering 15 bits au compositing. Présenté le 31 déc.",
+    "summary_en": "Free Python script (any use, no credit needed) that makes a Blender scene render like a PlayStation 1 game: 320×240 in EEVEE, vertex snapping via Geometry Nodes, textures without perspective correction, 15-bit dithering in the compositor. Featured on Dec 31.",
+    "url": "https://noham677.github.io/psx-tools/blender-ps1-look/",
+    "tags": [
+      "rendering",
+      "geometry-nodes",
+      "compositing",
+      "free"
+    ],
+    "source": {
+      "label": "Web — BlenderNation (31 déc.)",
+      "label_en": "Web — BlenderNation (Dec 31)",
+      "url": "https://www.blendernation.com/2026/12/31/ps1-look-turns-blender-scenes-into-playstation-style-renders/"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "name": "film-river",
+    "name_en": "film-river",
+    "summary": "Scripts libres (MIT) et skill Claude pour simuler une rivière réaliste sur une seule carte NVIDIA (solveur FLIP sous Warp, écume, gouttes, eau plus fine autour d’un animal), puis la rendre dans Blender. Dépôt publié le 29 déc.",
+    "summary_en": "Free MIT scripts and a Claude skill to simulate a realistic river on a single NVIDIA card (FLIP solver on Warp, foam, drops, finer water around an animal), then render it in Blender. Repo published on Dec 29.",
+    "url": "https://github.com/jackspiluttini/film-river",
+    "tags": [
+      "simulation",
+      "fluids",
+      "blender",
+      "open-source"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2138749540794597615"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "name": "Mesh Forge",
+    "name_en": "Mesh Forge",
+    "summary": "Add-on Blender libre (GPL-3.0) qui audite les maillages game-ready avant export : géométrie, règles de matériaux, contacts, inspection GLB, avec des réparations prudentes faites sur des copies. Version RC6 publique du 17 déc., annoncée le 31 déc.",
+    "summary_en": "Free GPL-3.0 Blender add-on that audits game-ready meshes before export: geometry, material rules, contacts, GLB inspection, with conservative repairs made on copies. Public RC6 from Dec 17, announced on Dec 31.",
+    "url": "https://github.com/desechohDesHumumano25-code/Mesh-Forge",
+    "tags": [
+      "blender-addon",
+      "modeling",
+      "asset-qa",
+      "open-source"
+    ],
+    "source": {
+      "label": "X — @saxbuilds",
+      "label_en": "X — @saxbuilds",
+      "url": "https://x.com/saxbuilds/status/2138626064997838878"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "name": "MISH Effects 0.2.0-rc.1",
+    "name_en": "MISH Effects 0.2.0-rc.1",
+    "summary": "Logiciel libre (GPL-3.0, Rust, alpha) de compositing et motion design sur macOS, Linux et Windows : calques, masques, tracking, effets. La 0.2.0-rc.1 du 1er janv. ajoute masques de roto qui suivent le sujet et détourage par Cryptomatte.",
+    "summary_en": "Free GPL-3.0 compositing and motion graphics app (Rust, alpha) for macOS, Linux and Windows: layers, masks, tracking, effects. 0.2.0-rc.1 (Jan 1) adds roto masks that follow the subject and Cryptomatte object mattes.",
+    "url": "https://github.com/SANYECHKA-DEVELOPMENT/mish-effects",
+    "tags": [
+      "compositing",
+      "vfx",
+      "roto",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic compositing",
+      "label_en": "GitHub — compositing topic",
+      "url": "https://github.com/topics/compositing?o=desc&s=updated"
+    }
+  },
+  {
     "date": "2026-12-31",
     "name": "artifactgen",
     "name_en": "artifactgen",
