@@ -5,8 +5,49 @@
     <link>https://olanlive.github.io/revue-oss-3d/</link>
     <description>Veille open source 3D, VFX et vidéo.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-oss-3d/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tambora</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2027-01-02-tambora</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2027-01-02-tambora</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Moteur de rendu libre (GPL-3.0) pour Blender 5.3 en pur Vulkan : peu de rayons par pixel, lumière réutilisée comme dans un jeu et débruitage IA. Reprend matériaux et lumières Cycles, sur cartes NVIDIA et AMD à ray tracing. v0.1.5 le 2 janv.</description>
+      <category>rendering</category>
+      <category>blender</category>
+      <category>vulkan</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>BlendToys</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2027-01-02-blendtoys</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2027-01-02-blendtoys</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Add-on libre (GPL-3.0) de modélisation : Merge &amp; Fix fusionne les sommets sans casser le shading (normales, faces en double, arêtes vives gardées) et un outil sélectionne les parties similaires ou les faces cachées. v2.2.1 le 30 déc.</description>
+      <category>modeling</category>
+      <category>blender-addon</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>DEYES</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2027-01-02-deyes</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2027-01-02-deyes</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Débruiteur libre (Apache-2.0) pour rendus Monte Carlo : un ConvNeXt DINOv3 prédit des noyaux de filtre à partir de l’image bruitée, de la profondeur, des normales et de l’albédo. Deux modèles publiés, dont un interactif, et une démo WebGPU. Repéré le 1er janv.</description>
+      <category>rendering</category>
+      <category>denoising</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>Character Sheet</title>
+      <link>https://olanlive.github.io/revue-oss-3d/#2027-01-02-character-sheet</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2027-01-02-character-sheet</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Add-on libre (GPL), en bêta, qui crée en un clic une planche de présentation de personnage : vues gauche, face, droite, 3/4, dos et filaire, palette de couleurs, nombre de polygones, titre et signature, en Cycles ou EEVEE. Publié le 1er janv.</description>
+      <category>rendering</category>
+      <category>blender-addon</category>
+      <category>free</category>
+    </item>
     <item>
       <title>PS1 Look</title>
       <link>https://olanlive.github.io/revue-oss-3d/#2027-01-01-ps1-look</link>
@@ -1064,44 +1105,6 @@
       <category>exr</category>
       <category>viewer</category>
       <category>pipeline</category>
-    </item>
-    <item>
-      <title>HandOff 0.8.1 alpha</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-12-handoff-0-8-1-alpha</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-12-handoff-0-8-1-alpha</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender libre (GPL-3.0) qui étend le nœud File Output du Compositor : au rendu, il exporte d’un coup des PSD en calques, des SVG, de l’OCA et des projets .blend. Présenté le 11 déc. 2026 (v0.8.1 alpha).</description>
-      <category>blender-addon</category>
-      <category>compositing</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>hullyeah 0.4.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-12-hullyeah-0-4-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-12-hullyeah-0-4-0</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Outil libre (MIT/Apache-2.0) en Rust sans dépendance qui nettoie les meshes de scans ou d’IA (.glb, .obj, .stl) : rend étanche, décime (QEM), crée atlas UV et LOD, bake les PBR et génère des coques de collision. Repéré le 11 déc. 2026.</description>
-      <category>modelisation</category>
-      <category>uv</category>
-      <category>pipeline</category>
-    </item>
-    <item>
-      <title>BeamLab 1.1.0</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-12-beamlab-1-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-12-beamlab-1-1-0</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender libre (GPL-3.0) pour façonner la lumière dans Cycles : profils procéduraux, dégradés, gobos (images ou vidéos) et presets. La v1.1.0 du 8 déc. 2026 ajoute le bake des gobos en image.</description>
-      <category>blender-addon</category>
-      <category>lighting</category>
-    </item>
-    <item>
-      <title>CITY_PRO 2.5.4</title>
-      <link>https://olanlive.github.io/revue-oss-3d/#2026-12-12-city-pro-2-5-4</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-oss-3d/#2026-12-12-city-pro-2-5-4</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
-      <description>Add-on Blender libre (GPL-3.0) qui génère de grands décors procéduraux : terrain, routes courbes, bâtiments, forêts, montagnes au loin et ciel animé du jour à la nuit, avec zone d’exclusion. Publié sur Blender Extensions le 7 déc. 2026.</description>
-      <category>blender-addon</category>
-      <category>procedural</category>
     </item>
   </channel>
 </rss>

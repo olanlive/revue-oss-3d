@@ -7,6 +7,10 @@ Hors périmètre / déjà couvert ailleurs : animation, rigging et mocap (voir `
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2027-01-02 | Tambora | rendering, blender, vulkan, open-source | https://github.com/ZDisket/Tambora | https://olanlive.github.io/revue-oss-3d/#2027-01-02-tambora |
+| 2027-01-02 | BlendToys | modeling, blender-addon, open-source | https://github.com/Laconleth/blendtoys | https://olanlive.github.io/revue-oss-3d/#2027-01-02-blendtoys |
+| 2027-01-02 | DEYES | rendering, denoising, open-source | https://github.com/vibe007/DEYES | https://olanlive.github.io/revue-oss-3d/#2027-01-02-deyes |
+| 2027-01-02 | Character Sheet | rendering, blender-addon, free | https://drive.google.com/file/d/1oH9oXZ9vA6sDaV2HacH5dAJyv50a3wy7/view | https://olanlive.github.io/revue-oss-3d/#2027-01-02-character-sheet |
 | 2027-01-01 | PS1 Look | rendering, geometry-nodes, compositing, free | https://noham677.github.io/psx-tools/blender-ps1-look/ | https://olanlive.github.io/revue-oss-3d/#2027-01-01-ps1-look |
 | 2027-01-01 | film-river | simulation, fluids, blender, open-source | https://github.com/jackspiluttini/film-river | https://olanlive.github.io/revue-oss-3d/#2027-01-01-film-river |
 | 2027-01-01 | Mesh Forge | blender-addon, modeling, asset-qa, open-source | https://github.com/desechohDesHumumano25-code/Mesh-Forge | https://olanlive.github.io/revue-oss-3d/#2027-01-01-mesh-forge |

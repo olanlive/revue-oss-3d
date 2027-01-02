@@ -1,5 +1,78 @@
 [
   {
+    "date": "2027-01-02",
+    "name": "Tambora",
+    "name_en": "Tambora",
+    "summary": "Moteur de rendu libre (GPL-3.0) pour Blender 5.3 en pur Vulkan : peu de rayons par pixel, lumière réutilisée comme dans un jeu et débruitage IA. Reprend matériaux et lumières Cycles, sur cartes NVIDIA et AMD à ray tracing. v0.1.5 le 2 janv.",
+    "summary_en": "Free GPL-3.0 render engine for Blender 5.3 in pure Vulkan: a few rays per pixel, light reused the way games do, and AI denoising. Works with Cycles materials and lights, on NVIDIA and AMD ray-tracing cards. v0.1.5 on Jan 2.",
+    "url": "https://github.com/ZDisket/Tambora",
+    "tags": [
+      "rendering",
+      "blender",
+      "vulkan",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — blender-addon topic",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "BlendToys",
+    "name_en": "BlendToys",
+    "summary": "Add-on libre (GPL-3.0) de modélisation : Merge & Fix fusionne les sommets sans casser le shading (normales, faces en double, arêtes vives gardées) et un outil sélectionne les parties similaires ou les faces cachées. v2.2.1 le 30 déc.",
+    "summary_en": "Free GPL-3.0 modeling add-on: Merge & Fix merges vertices without breaking the shading (normals, duplicate faces, sharp edges kept), and a tool selects similar parts or hidden faces. v2.2.1 on Dec 30.",
+    "url": "https://github.com/Laconleth/blendtoys",
+    "tags": [
+      "modeling",
+      "blender-addon",
+      "open-source"
+    ],
+    "source": {
+      "label": "GitHub — topic blender-addon",
+      "label_en": "GitHub — blender-addon topic",
+      "url": "https://github.com/topics/blender-addon"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "DEYES",
+    "name_en": "DEYES",
+    "summary": "Débruiteur libre (Apache-2.0) pour rendus Monte Carlo : un ConvNeXt DINOv3 prédit des noyaux de filtre à partir de l’image bruitée, de la profondeur, des normales et de l’albédo. Deux modèles publiés, dont un interactif, et une démo WebGPU. Repéré le 1er janv.",
+    "summary_en": "Free Apache-2.0 denoiser for Monte Carlo renders: a DINOv3 ConvNeXt predicts filter kernels from the noisy image, depth, normals and albedo. Two models released, including an interactive one, plus a WebGPU demo. Spotted on Jan 1.",
+    "url": "https://github.com/vibe007/DEYES",
+    "tags": [
+      "rendering",
+      "denoising",
+      "open-source"
+    ],
+    "source": {
+      "label": "X — @dextune",
+      "label_en": "X — @dextune",
+      "url": "https://x.com/dextune/status/2139059083340652966"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Character Sheet",
+    "name_en": "Character Sheet",
+    "summary": "Add-on libre (GPL), en bêta, qui crée en un clic une planche de présentation de personnage : vues gauche, face, droite, 3/4, dos et filaire, palette de couleurs, nombre de polygones, titre et signature, en Cycles ou EEVEE. Publié le 1er janv.",
+    "summary_en": "Free GPL add-on, in beta, that builds a character presentation sheet in one click: left, front, right, 3/4, back and wireframe views, a color palette, polygon counts, title and signature, in Cycles or EEVEE. Released on Jan 1.",
+    "url": "https://drive.google.com/file/d/1oH9oXZ9vA6sDaV2HacH5dAJyv50a3wy7/view",
+    "tags": [
+      "rendering",
+      "blender-addon",
+      "free"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons (free)",
+      "label_en": "Blender Artists — Released Add-ons (free)",
+      "url": "https://blenderartists.org/t/character-sheet-one-click-presentation-sheets-for-your-characters-beta-free/1662593"
+    }
+  },
+  {
     "date": "2027-01-01",
     "name": "PS1 Look",
     "name_en": "PS1 Look",
